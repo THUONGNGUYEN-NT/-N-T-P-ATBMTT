@@ -875,301 +875,301 @@ window.QUIZ_CHAPTERS.push({
     {
       id: "c4_q44",
       level: "hard",
-      tag: "Thực tiễn",
-      question: "Một nhân viên bàn trợ giúp nhận được cuộc gọi từ người tự xưng thuộc phòng marketing: 'Tôi sắp thuyết trình dự án quảng cáo lớn, quên mật khẩu rồi, nếu không vào kịp sếp sẽ đuổi việc tôi mất, làm ơn đặt lại giúp ngay!'. Phân tích tình huống này, kẻ gọi điện đang khai thác cơ chế tâm lý nào và rủi ro gì sẽ xảy ra nếu nhân viên đồng ý?",
+      tag: "Human-based",
+      question: "Xét hai tình huống xâm nhập vật lý tại khu vực kiểm soát thẻ từ: (X) Kẻ lạ bê thùng tài liệu nặng, nhờ nhân viên quẹt thẻ giữ cửa mở với lý do 'quên thẻ ID ở nhà'; (Y) Kẻ lạ đeo thẻ giả và lặng lẽ bám sát đi qua cửa ngay trước khi khóa tự động đóng mà nhân viên phía trước không hay biết. Phân loại chính xác nhất theo giáo trình là gì?",
       options: [
-        "Khai thác lòng thương cảm và sự khẩn cấp; hậu quả là vô tình mở lối truy cập trái phép vào mạng nội bộ doanh nghiệp",
-        "Khai thác lỗi cấu hình định tuyến BGP; hậu quả là sập trang web thương mại điện tử",
-        "Khai thác lỗ hổng phần cứng bàn phím; hậu quả là hỏng thiết bị đầu cuối",
-        "Khai thác sai sót trong hợp đồng lao động; hậu quả là giảm năng suất làm việc của phòng marketing"
+        "(X) là Tailgating do có yếu tố giả mạo nhân viên nội bộ; (Y) là Piggybacking do bám sát ngay sau lưng người đi trước",
+        "(X) là Reverse Social Engineering do nạn nhân chủ động mở cửa; (Y) là Tailgating do sử dụng thẻ định danh giả mạo",
+        "(X) là Piggybacking do có sự tiếp tay giữ cửa của người có thẩm quyền; (Y) là Tailgating do lẻn vào không được phép",
+        "(X) là Piggybacking do lợi dụng thẻ từ của khách vãng lai; (Y) là Eavesdropping do tiếp cận vật lý khu vực hạn chế"
       ],
-      correct: 0,
-      explanation: "Tình huống lấy từ ví dụ kinh điển trong tài liệu: kẻ tấn công viện lý do bị đuổi việc để đánh vào lòng trắc ẩn và áp lực thời gian, khiến nhân viên bàn trợ giúp bỏ qua quy trình xác minh danh tính.",
+      correct: 2,
+      explanation: "Điểm phân biệt cốt lõi là sự đồng thuận/tiếp tay của người có thẩm quyền: Piggybacking có người hợp lệ giữ cửa mở cho kẻ gian, còn Tailgating là lẻn bám theo hoặc dùng thẻ giả mà không được cho phép.",
       optionExplanations: [
-        "ĐÚNG: Kẻ tấn công dùng cảm xúc tội nghiệp kết hợp áp lực khẩn cấp để khiến Help Desk đặt lại mật khẩu, tạo lối vào mạng nội bộ.",
-        "SAI: Không có bất kỳ thao tác kỹ thuật nào lên giao thức định tuyến BGP trong tình huống này.",
-        "SAI: Tình huống không liên quan đến lỗi phần cứng thiết bị.",
-        "SAI: Hậu quả cốt lõi ở đây là lộ lọt quyền truy cập hệ thống thông tin, không phải vấn đề hợp đồng lao động."
+        "SAI: Đảo ngược bản chất hai khái niệm; tình huống có người giữ cửa giúp phải là Piggybacking.",
+        "SAI: Reverse SE đòi hỏi chuỗi phá hoại – tiếp thị – hỗ trợ để nạn nhân tự tìm đến nhờ giúp đỡ.",
+        "ĐÚNG: (X) có sự tiếp tay vô tình của người có thẩm quyền (Piggybacking), (Y) là lẻn vào trái phép (Tailgating).",
+        "SAI: Eavesdropping là hành vi nghe lén hoặc chặn đọc hội thoại/kênh truyền, không phải lẻn qua cửa kiểm soát."
       ]
     },
     {
       id: "c4_q45",
       level: "hard",
-      tag: "Kinh tế - Xã hội",
-      question: "Trong làn sóng lừa đảo 'việc nhẹ lương cao' (tuyển cộng tác viên chốt đơn thương mại điện tử, nghe nhạc nhận hoa hồng) tại Việt Nam, thủ đoạn tâm lý nào tương đồng trực tiếp với các hành vi dễ bị tấn công trong lý thuyết Social Engineering?",
+      tag: "Human-based",
+      question: "Xét các nhận định sau về Kỹ nghệ xã hội đảo ngược (Reverse Social Engineering) so với Mạo danh thông thường:\n(1) Kẻ tấn công chủ động tạo ra sự cố kỹ thuật (phá hoại) trước khi quảng bá mình là đơn vị hỗ trợ.\n(2) Chiều tiếp cận bị đảo ngược: nạn nhân tự tìm đến kẻ tấn công để nhờ xử lý và tự cung cấp thông tin.\n(3) Kẻ tấn công bắt buộc phải viện dẫn tên lãnh đạo cấp cao (bên ủy quyền thứ ba) để ép nạn nhân làm theo.\n(4) Quy trình chuẩn gồm 3 bước liên hoàn: Phá hoại (Sabotage), Tiếp thị (Marketing) và Hỗ trợ (Support).\nTổ hợp các nhận định ĐÚNG là:",
       options: [
-        "Đe dọa cắt nguồn điện và đường truyền Internet của doanh nghiệp nếu không hợp tác",
-        "Thu hút nạn nhân bằng lợi ích đầy hứa hẹn ban đầu, xây dựng lòng tin bằng khoản thưởng nhỏ rồi khai thác số tiền lớn",
-        "Sử dụng kỹ thuật nghe lén vật lý tại trụ sở ngân hàng để lấy mã xác thực",
-        "Khai thác lỗi tràn bộ đệm trong ứng dụng ngân hàng di động của nạn nhân"
+        "Các nhận định (1), (2) và (3)",
+        "Các nhận định (1), (2) và (4)",
+        "Các nhận định (2), (3) và (4)",
+        "Các nhận định (1), (2), (3), (4)"
       ],
       correct: 1,
-      explanation: "Kẻ lừa đảo vận dụng đúng chu trình SE: nghiên cứu nhu cầu tìm thêm thu nhập -> tạo hứa hẹn hấp dẫn -> phát triển lòng tin (trả hoa hồng thật vài lần đầu) -> khai thác tài chính quy mô lớn.",
+      explanation: "Reverse SE vận hành theo 3 bước Phá hoại → Tiếp thị → Hỗ trợ, khiến nạn nhân chủ động liên hệ kẻ tấn công mà không cần viện dẫn bên ủy quyền thứ ba.",
       optionExplanations: [
-        "SAI: Lừa đảo cộng tác viên không dùng hình thức đe dọa cắt hạ tầng điện/mạng.",
-        "ĐÚNG: Đây là sự vận dụng trực tiếp yếu tố 'thu hút bằng lời hứa hẹn' kết hợp giai đoạn 'phát triển mối quan hệ rồi khai thác'.",
-        "SAI: Thủ đoạn diễn ra trên không gian mạng/nhóm chat, không phải nghe lén vật lý tại ngân hàng.",
-        "SAI: Nạn nhân tự nguyện chuyển khoản do bị thao túng tâm lý chứ không phải bị khai thác lỗi phần mềm."
+        "SAI: Nhận định (3) mô tả kỹ thuật Third-party authorization, không phải điều kiện bắt buộc của Reverse SE.",
+        "ĐÚNG: Cả (1), (2) và (4) đều phản ánh chính xác bản chất và 3 giai đoạn của Reverse Social Engineering.",
+        "SAI: Nhận định (3) sai vì Reverse SE dựa trên vị thế người hỗ trợ được nạn nhân tự tìm tới.",
+        "SAI: Chứa nhận định sai (3) vì Reverse SE không yêu cầu viện dẫn bên ủy quyền thứ ba."
       ]
     },
     {
       id: "c4_q46",
       level: "hard",
-      tag: "Kinh tế - Xã hội",
-      question: "Tội phạm mạng gần đây kết hợp công nghệ Deepfake (giả giọng nói, khuôn mặt qua cuộc gọi video ngắn mờ, chập chờn) để mạo danh người thân hoặc giám đốc yêu cầu chuyển tiền gấp. Tại sao hình thức này làm tăng mạnh tỷ lệ thành công của Social Engineering?",
+      tag: "Human-based",
+      question: "Nhận định nào sau đây SAI khi phân biệt cơ chế hoạt động và biện pháp phòng ngừa giữa Eavesdropping, Shoulder Surfing và Dumpster Diving?",
       options: [
-        "Vì Deepfake có thể tự động vượt qua tường lửa và giải mã giao dịch ngân hàng",
-        "Vì cuộc gọi video khiến ngân hàng tự động bỏ qua bước xác thực sinh trắc học",
-        "Vì nó phá vỡ cơ chế kiểm chứng trực giác bằng hình ảnh/âm thanh quen thuộc, khuếch đại niềm tin và áp lực khẩn cấp",
-        "Vì người dùng không thể ngắt cuộc gọi video một khi kẻ xấu đã kết nối"
+        "Dumpster Diving đòi hỏi tiếp cận trực tiếp nạn nhân đang thao tác để quan sát mật khẩu hoặc mã PIN",
+        "Shoulder Surfing có thể thực hiện từ xa bằng ống nhòm hoặc camera để nhìn trộm màn hình và bàn phím",
+        "Eavesdropping bao gồm cả nghe lén hội thoại trực tiếp lẫn chặn đọc trái phép email, tin nhắn tức thời",
+        "Cắt nhỏ tài liệu nhạy cảm trước khi hủy giải quyết trực tiếp rủi ro Dumpster Diving nhưng không ngăn Shoulder Surfing"
       ],
-      correct: 2,
-      explanation: "Trước đây người dùng tin rằng 'nhìn thấy mặt, nghe thấy giọng' là đủ xác thực; Deepfake vô hiệu hóa niềm tin trực giác đó, đòi hỏi phải xác minh lại bằng kênh độc lập hoặc câu hỏi bí mật.",
+      correct: 0,
+      explanation: "Dumpster Diving là lục tìm thông tin trong tài liệu đã bị vứt bỏ (thùng rác, thùng máy in), không phải quan sát trực tiếp nạn nhân đang nhập mật khẩu.",
       optionExplanations: [
-        "SAI: Deepfake là công nghệ tổng hợp nội dung truyền thông, không giải mã được giao dịch ngân hàng.",
-        "SAI: Ngân hàng vẫn giữ nguyên cơ chế xác thực; chính nạn nhân tự thực hiện chuyển tiền.",
-        "ĐÚNG: Deepfake đánh trực diện vào cảm giác tin cậy từ khuôn mặt/giọng nói quen thuộc, kết hợp kịch bản khẩn cấp khiến nạn nhân mất cảnh giác.",
-        "SAI: Người dùng hoàn toàn có thể cúp máy và gọi lại qua số điện thoại chính thức để kiểm chứng."
+        "ĐÚNG: Đây là nhận định SAI vì hành vi quan sát nạn nhân đang thao tác để lấy mật khẩu/PIN là Shoulder Surfing.",
+        "SAI: Nhận định này đúng; Shoulder Surfing không chỉ đứng sát sau lưng mà còn có thể dùng thiết bị quang học từ xa.",
+        "SAI: Nhận định này đúng; Eavesdropping bao phủ nghe trộm âm thanh, video, đường dây điện thoại và tin nhắn.",
+        "SAI: Nhận định này đúng; máy hủy giấy chỉ bảo vệ tài liệu thải loại, còn Shoulder Surfing cần kính lọc nhìn trộm và ý thức che chắn."
       ]
     },
     {
       id: "c4_q47",
       level: "hard",
-      tag: "Human-based",
-      question: "Một đối tượng cố tình làm hỏng nhẹ máy in mạng của một phòng ban, sau đó gửi danh thiếp quảng cáo dịch vụ sửa chữa nội bộ giá ưu đãi/hỗ trợ nhanh. Khi nhân viên phòng ban tự gọi điện nhờ khắc phục và cung cấp thông tin đăng nhập máy tính theo yêu cầu 'kiểm tra cấu hình', đối tượng đã thực hiện trọn vẹn 3 bước của kỹ thuật nào?",
+      tag: "Computer-based",
+      question: "Xét 4 nhận định phân loại các kỹ thuật Computer-based Social Engineering:\n(1) Hoax là email cảnh báo giả về virus/trojan nhằm gây hoang mang và khiến người dùng làm theo hướng dẫn sai lệch.\n(2) Chain Letters hứa hẹn quà tặng miễn phí kèm điều kiện người nhận phải chuyển tiếp thư cho nhiều người khác.\n(3) Fake SMS Spying Tool lợi dụng sự tò mò muốn đọc trộm tin nhắn để dụ cài đặt tệp thực thi độc hại.\n(4) Smishing là kỹ thuật chèn cửa sổ Pop-up trên trình duyệt máy tính để ghi lại thao tác bàn phím.\nTổ hợp các nhận định ĐÚNG là:",
       options: [
-        "Tailgating (Bám đuôi vật lý)",
-        "Dumpster Diving (Lục tìm rác thải)",
-        "Chain Letters (Thư dây chuyền)",
-        "Reverse Social Engineering (Phá hoại → Tiếp thị → Hỗ trợ)"
+        "Các nhận định (1), (2), (3), (4)",
+        "Các nhận định (1), (3) và (4)",
+        "Các nhận định (2), (3) và (4)",
+        "Các nhận định (1), (2) và (3)"
       ],
       correct: 3,
-      explanation: "Đây là mô hình 3 bước chuẩn của Reverse Social Engineering: chủ động gây sự cố (phá hoại), quảng bá mình là người giải quyết (tiếp thị) và thu thập thông tin khi nạn nhân tự tìm đến (hỗ trợ).",
+      explanation: "Hoax, Chain Letters và Fake SMS Spying Tool được mô tả chính xác ở (1), (2), (3); còn Smishing là lừa đảo qua tin nhắn SMS, không phải Pop-up trình duyệt.",
       optionExplanations: [
-        "SAI: Tailgating là lẻn qua cửa kiểm soát vật lý, không gồm chuỗi phá hoại – tiếp thị – hỗ trợ.",
-        "SAI: Dumpster Diving là tìm thông tin trong thùng rác.",
-        "SAI: Chain Letters là email yêu cầu chuyển tiếp để nhận quà.",
-        "ĐÚNG: Tình huống phản ánh đầy đủ ba yếu tố của Reverse Social Engineering là phá hoại, tiếp thị và hỗ trợ công nghệ."
+        "SAI: Chứa nhận định sai (4) vì Smishing thực hiện qua tin nhắn SMS, không phải cửa sổ Pop-up trên trình duyệt.",
+        "SAI: Thiếu (2) và chứa nhận định sai (4) về bản chất của Smishing.",
+        "SAI: Thiếu (1) và chứa nhận định sai (4) khi đánh đồng Smishing với Pop-up.",
+        "ĐÚNG: Ba nhận định (1), (2) và (3) phản ánh đúng đặc trưng kỹ thuật của từng dạng tấn công Computer-based."
       ]
     },
     {
       id: "c4_q48",
       level: "hard",
-      tag: "Mạng xã hội",
-      question: "Một doanh nghiệp không ban hành quy định sử dụng mạng xã hội cho nhân viên. Nhân viên thường xuyên đăng ảnh góc làm việc (lộ giấy nhớ dán màn hình), chia sẻ tên phần mềm quản trị đang dùng và kết bạn với tài khoản lạ tự xưng là 'đồng nghiệp chi nhánh mới'. Bốn rủi ro mạng xã hội nào đối với mạng doanh nghiệp trong tài liệu đang đồng thời xuất hiện?",
+      tag: "Quy trình tấn công",
+      question: "Trong một chiến dịch tấn công có mục tiêu, kẻ xấu thu thập sơ đồ nhân sự qua mạng xã hội (Hành động A), lọc ra một chuyên viên nhân sự hay phàn nàn về chế độ lương (Hành động B), trò chuyện đồng cảm suốt 3 tuần để tạo thân thiết (Hành động C), rồi khéo léo xin file danh sách tài khoản nội bộ (Hành động D). Nhận định nào sau đây mô tả đúng mối liên hệ giữa 4 hành động và 4 giai đoạn tấn công SE?",
       options: [
-        "Ăn cắp dữ liệu, vô tình rò rỉ thông tin nhạy cảm, bị thăm dò phục vụ tấn công có mục tiêu và phơi bày lỗ hổng hệ thống",
-        "Mất điện lưới văn phòng, hỏng ổ cứng máy chủ, chậm mạng LAN và hết dung lượng lưu trữ",
-        "Vi phạm bản quyền phông chữ, tăng chi phí in ấn, giảm tương tác tiếp thị và lỗi hiển thị web",
-        "Đóng băng tài khoản ngân hàng, mất quyền sử dụng tên miền, lỗi phần mềm kế toán và hỏng máy in"
+        "A thuộc Lựa chọn nạn nhân; B thuộc Nghiên cứu công ty mục tiêu; C thuộc Khai thác; D thuộc Phát triển mối quan hệ",
+        "A thuộc Nghiên cứu công ty mục tiêu; B thuộc Lựa chọn nạn nhân; C thuộc Phát triển mối quan hệ; D thuộc Khai thác",
+        "A thuộc Phát triển mối quan hệ; B thuộc Nghiên cứu công ty mục tiêu; C thuộc Lựa chọn nạn nhân; D thuộc Khai thác",
+        "A thuộc Nghiên cứu công ty mục tiêu; B thuộc Phát triển mối quan hệ; C thuộc Lựa chọn nạn nhân; D thuộc Khai thác"
       ],
-      correct: 0,
-      explanation: "Tài liệu chỉ ra 4 rủi ro chính của mạng xã hội đối với mạng công ty: ăn cắp dữ liệu, rò rỉ thông tin không cố ý, tấn công có mục tiêu (từ dữ liệu thăm dò sơ bộ) và lỗ hổng hệ thống mạng.",
+      correct: 1,
+      explanation: "Quy trình 4 giai đoạn SE theo đúng trình tự: Nghiên cứu công ty mục tiêu (A) → Lựa chọn nạn nhân bất mãn (B) → Phát triển mối quan hệ tạo lòng tin (C) → Khai thác mối quan hệ (D).",
       optionExplanations: [
-        "ĐÚNG: Hành vi chia sẻ thiếu kiểm soát hội tụ đủ 4 rủi ro cốt lõi mà mạng xã hội gây ra cho mạng doanh nghiệp.",
-        "SAI: Các sự cố hạ tầng vật lý này không xuất phát từ việc nhân viên dùng mạng xã hội.",
-        "SAI: Đây là các vấn đề vận hành văn phòng, không phải 4 rủi ro bảo mật của mạng xã hội.",
-        "SAI: Không phải nhóm rủi ro đặc trưng được phân tích trong mục rủi ro mạng xã hội."
+        "SAI: Đảo lộn thứ tự giữa hai bước đầu và hai bước cuối của quy trình SE.",
+        "ĐÚNG: Khớp chính xác trình tự Nghiên cứu → Lựa chọn nạn nhân → Phát triển mối quan hệ → Khai thác.",
+        "SAI: Không thể phát triển mối quan hệ trước khi nghiên cứu mục tiêu và chọn đối tượng cụ thể.",
+        "SAI: Việc xác định nhân viên bất mãn là giai đoạn Lựa chọn nạn nhân, diễn ra trước khi Phát triển mối quan hệ."
       ]
     },
     {
       id: "c4_q49",
       level: "hard",
-      tag: "Thực tiễn",
-      question: "Một nhân viên kinh doanh vừa nhận thông báo chấm dứt hợp đồng do xung đột với quản lý, nhưng tài khoản truy cập hệ thống CRM chứa dữ liệu khách hàng vẫn chưa bị thu hồi trong 5 ngày tiếp theo. Lỗ hổng quản trị nào trong các biện pháp phòng chống Social Engineering & Insider đã xảy ra?",
+      tag: "Tâm lý & Dấu hiệu",
+      question: "Nhân viên bàn trợ giúp (Help Desk) tiếp nhận một cuộc gọi yêu cầu đặt lại mật khẩu tài khoản quản trị. Hành vi nào sau đây của người gọi KHÔNG thuộc 5 dấu hiệu nhận diện tấn công Social Engineering kinh điển được nêu trong giáo trình?",
       options: [
-        "Thiếu công cụ chống lừa đảo PhishTank trên trình duyệt",
-        "Thiếu quy trình xử lý đình chỉ/thôi việc đúng đắn và kiểm soát đặc quyền truy cập kịp thời",
-        "Thiếu bộ lọc cửa sổ Pop-up trên mạng không dây công cộng",
-        "Thiếu hệ thống điều hòa HVAC dự phòng tại phòng máy chủ"
+        "Tạo áp lực thời gian khẩn cấp và yêu cầu bỏ qua bước xác minh thông thường để kịp buổi họp",
+        "Đột ngột khen ngợi nhân viên hỗ trợ rất chuyên nghiệp nhằm hạ thấp sự cảnh giác trước khi xin thông tin",
+        "Chủ động cung cấp số máy lẻ nội bộ chính thức để nhân viên hỗ trợ gọi lại xác minh qua tổng đài công ty",
+        "Tỏ thái độ khó chịu, đe dọa báo cáo lãnh đạo cấp cao ngay khi nhân viên hỏi mã định danh để kiểm tra thẩm quyền"
       ],
-      correct: 1,
-      explanation: "Tài liệu nhấn mạnh nhân viên bị thôi việc/đình chỉ là nhóm tiềm ẩn nguy cơ rò rỉ hoặc bán thông tin rất cao, do đó phải có quy trình thu hồi quyền truy cập ngay lập tức khi chấm dứt công việc.",
+      correct: 2,
+      explanation: "5 dấu hiệu SE kinh điển gồm: tạo khẩn cấp, khen tặng bất ngờ, khó chịu/đe dọa khi bị hỏi thẩm quyền, yêu cầu phi chính thức và từ chối cung cấp số gọi lại.",
       optionExplanations: [
-        "SAI: PhishTank dùng để phát hiện URL phishing, không quản lý vòng đời tài khoản nhân viên nghỉ việc.",
-        "ĐÚNG: Không thu hồi quyền ngay khi đình chỉ/thôi việc tạo cơ hội cho nhân viên bất mãn đánh cắp dữ liệu CRM.",
-        "SAI: Chặn Pop-up không giải quyết quyền truy cập hợp lệ vẫn còn hiệu lực của nhân viên cũ.",
-        "SAI: Hệ thống HVAC thuộc hạ tầng môi trường vật lý, không liên quan đến quản trị tài khoản."
+        "SAI: Tạo tình huống khẩn cấp và đưa yêu cầu phi chính thức là dấu hiệu SE điển hình.",
+        "SAI: Khen tặng/ca ngợi bất ngờ là một trong 5 dấu hiệu SE nhằm thao túng cảm xúc nạn nhân.",
+        "ĐÚNG: Chủ động cho số nội bộ chính thức để gọi lại xác minh là hành vi minh bạch, trái ngược với dấu hiệu né tránh số gọi lại của SE.",
+        "SAI: Khó chịu hoặc đe dọa khi bị chất vấn thẩm quyền là dấu hiệu kinh điển của kẻ mạo danh."
       ]
     },
     {
       id: "c4_q50",
       level: "hard",
-      tag: "Kinh tế - Xã hội",
-      question: "Xét về tác động kinh tế - xã hội, tại sao một sự cố Social Engineering dẫn đến rò rỉ dữ liệu khách hàng ở ngân hàng hoặc sàn thương mại điện tử thường gây thiệt hại lớn hơn nhiều so với giá trị tiền bị đánh cắp trực tiếp?",
+      tag: "Insider",
+      question: "Một kế toán viên lâu năm đã âm thầm biển thủ ngân sách công ty trong suốt 2 năm mà không bị phát hiện vì người này vừa lập đề nghị thanh toán vừa tự phê duyệt chuyển khoản, đồng thời chưa từng bàn giao vị trí hay nghỉ phép dài ngày. Cặp biện pháp kiểm soát quản trị nào đánh trúng trực tiếp hai lỗ hổng gốc rễ này?",
       options: [
-        "Vì ngân hàng buộc phải thay mới toàn bộ máy tính cá nhân của mọi khách hàng",
-        "Vì nhân viên công nghệ thông tin sẽ không thể sử dụng lại ngôn ngữ lập trình cũ",
-        "Vì tổ chức còn đối mặt với tổn hại uy tín, mất niềm tin thị trường, kiện tụng pháp lý, xử phạt hành chính và nguy cơ đóng cửa",
-        "Vì toàn bộ hạ tầng cáp quang quốc tế của quốc gia sẽ bị gián đoạn hoạt động"
+        "Tách biệt nhiệm vụ (Separation of Duties) và Luân phiên nhiệm vụ (Job Rotation)",
+        "Phân loại thông tin (Data Classification) và Xác thực hai thành phần (2FA)",
+        "Cắt nhỏ tài liệu giấy (Shredding) và Giám sát phòng thư tín (Mail Room)",
+        "Lọc thư rác tại Mail Gateway và Kiểm tra liên kết bằng công cụ PhishTank"
       ],
-      correct: 2,
-      explanation: "Tài liệu liệt kê 6 nhóm tác động lên tổ chức: mất mát kinh tế, mất quyền riêng tư, nguy cơ phá hoại/khủng bố, kiện tụng và thủ tục pháp lý, tổn hại uy tín, và nguy cơ đóng cửa tạm thời hoặc vĩnh viễn.",
+      correct: 0,
+      explanation: "Tách biệt nhiệm vụ ngăn một cá nhân vừa lập vừa duyệt lệnh chi; luân phiên nhiệm vụ buộc bàn giao định kỳ giúp người kế nhiệm sớm phát hiện sai phạm che giấu lâu dài.",
       optionExplanations: [
-        "SAI: Doanh nghiệp không phải thay máy tính cho toàn bộ khách hàng khi xảy ra rò rỉ dữ liệu.",
-        "SAI: Ngôn ngữ lập trình không bị vô hiệu hóa sau sự cố SE.",
-        "ĐÚNG: Thiệt hại gián tiếp về uy tín, khách hàng rời bỏ, chi phí pháp lý/bồi thường và nguy cơ ngừng hoạt động thường vượt xa tổn thất tài chính ban đầu.",
-        "SAI: Sự cố rò rỉ dữ liệu của một tổ chức không làm đứt cáp quang quốc tế."
+        "ĐÚNG: Hai biện pháp này phân tách quyền phê duyệt và tạo cơ chế kiểm tra chéo định kỳ, chặn đứng gian lận nội bộ kéo dài.",
+        "SAI: Phân loại thông tin và 2FA không giải quyết việc một nhân viên hợp lệ nắm giữ cả hai khâu lập và duyệt chi.",
+        "SAI: Đây là biện pháp an ninh vật lý chống Dumpster Diving và xâm nhập khu vực thư tín.",
+        "SAI: Đây là lớp phòng thủ kỹ thuật chống Phishing từ bên ngoài, không xử lý lạm dụng quyền nội bộ."
       ]
     },
     {
       id: "c4_q51",
       level: "hard",
-      tag: "Phòng chống",
-      question: "Một doanh nghiệp chỉ triển khai chính sách mật khẩu mạnh (đổi định kỳ, phức tạp, khóa sau nhiều lần nhập sai) nhưng lại bỏ qua kiểm soát 'Thay đổi công tác quản lý tài liệu' (vẫn xử lý kiểu ad-hoc tùy tiện) và không phân loại thông tin. Điểm yếu nào vẫn còn tồn tại?",
+      tag: "Đánh cắp danh tính",
+      question: "Trong quy trình đánh cắp danh tính 3 bước kinh điển (như trường hợp Steven Charles trong bài giảng), vì sao Bước 2 — sử dụng hóa đơn tiện ích đánh cắp để xin cấp lại bằng lái xe mang ảnh và địa chỉ mới của kẻ gian — được xem là mắt xích chuyển hóa nguy hiểm nhất?",
       options: [
-        "Kẻ tấn công sẽ dễ dàng bẻ khóa thuật toán mã hóa SSL bằng siêu máy tính",
-        "Máy chủ thư điện tử sẽ không thể gửi email ra bên ngoài doanh nghiệp",
-        "Hệ thống xác thực hai yếu tố sẽ tự động vô hiệu hóa sau 30 ngày",
-        "Nhân viên vẫn dễ bị thuyết phục chia sẻ tài liệu mật qua email, điện thoại hoặc bản in vì không có quy trình chuẩn và mức phân loại rõ ràng"
+        "Vì bằng lái xe giúp kẻ gian tự động vượt qua xác thực hai yếu tố để truy cập máy chủ ngân hàng",
+        "Vì hóa đơn tiện ích chỉ còn hiệu lực chứng minh cư trú trong vòng 24 giờ sau khi lấy từ thùng rác",
+        "Vì Bước 2 tự động xóa toàn bộ lịch sử tín dụng và hồ sơ cư trú hợp pháp của nạn nhân tại cơ quan nhà nước",
+        "Vì nó biến thông tin cá nhân rời rạc thành giấy tờ có ảnh để mở thẻ tín dụng, vay tiền ở Bước 3"
       ],
       correct: 3,
-      explanation: "Quy trình quản lý ad-hoc (tùy cơ ứng biến, không chuẩn hóa) khiến kẻ tấn công SE dễ dàng chèn yêu cầu phi chính thức; còn thiếu phân loại thông tin khiến nhân viên không biết dữ liệu nào bị cấm tiết lộ.",
+      explanation: "Bước 1 chỉ thu thập dữ liệu cư trú rời rạc (hóa đơn); Bước 2 hợp thức hóa thành giấy tờ tùy thân có ảnh thật của kẻ gian, mở đường cho gian lận tài chính quy mô lớn ở Bước 3.",
       optionExplanations: [
-        "SAI: Quản lý tài liệu nội bộ không làm suy yếu thuật toán mã hóa SSL.",
-        "SAI: Thiếu phân loại thông tin không làm tắc nghẽn chức năng gửi email.",
-        "SAI: 2FA không tự động tắt chỉ vì thiếu phân loại tài liệu.",
-        "ĐÚNG: Tài liệu nhấn mạnh chuyển từ quy trình ad-hoc sang quản lý tài liệu có kiểm soát và phân loại thông tin là yếu tố then chốt chống SE."
+        "SAI: Bằng lái xe là giấy tờ định danh cá nhân, không cấp quyền truy cập kỹ thuật vào máy chủ ngân hàng.",
+        "SAI: Hóa đơn tiện ích không có giới hạn 24 giờ; vấn đề cốt lõi là vai trò hợp thức hóa danh tính của Bước 2.",
+        "SAI: Hồ sơ gốc của nạn nhân không bị xóa, mà bị kẻ gian lợi dụng danh nghĩa để phát sinh nghĩa vụ nợ mới.",
+        "ĐÚNG: Giấy tờ tùy thân có ảnh kẻ gian giúp vượt qua khâu đối chiếu danh tính trực tiếp khi mở thẻ tín dụng hoặc khoản vay."
       ]
     },
     {
       id: "c4_q52",
       level: "hard",
-      tag: "Phòng chống",
-      question: "Khi nhận được email có đầy đủ logo ngân hàng, tên người gửi trông giống địa chỉ quen thuộc và yêu cầu bấm vào liên kết 'Xác minh tài khoản trong 2 giờ để tránh bị khóa', quy trình phản ứng an toàn nhất của người dùng là gì?",
+      tag: "Thử nghiệm xâm nhập",
+      question: "Trong quy trình thử nghiệm xâm nhập Social Engineering (SE Penetration Testing) qua Email, Điện thoại và Trực tiếp (In Person), hành động nào sau đây VI PHẠM nguyên tắc pháp lý và quản trị bắt buộc của hoạt động kiểm thử?",
       options: [
-        "Không bấm liên kết trong email; tự mở trình duyệt/ứng dụng chính thức hoặc gọi số tổng đài xác thực độc lập và kiểm tra URL qua công cụ như Netcraft/PhishTank nếu cần",
-        "Bấm vào liên kết để xem giao diện có đẹp và giống trang thật hay không rồi mới quyết định",
-        "Trả lời trực tiếp lại email đó để hỏi người gửi xem đây có phải email lừa đảo không",
-        "Chuyển tiếp email cho tất cả đồng nghiệp trong công ty để mọi người cùng bấm kiểm tra"
+        "Sử dụng công cụ theo dõi như ReadNotify trong kịch bản gửi email giả lập đã được phê duyệt để thống kê tỷ lệ mở thư",
+        "Thực hiện cuộc gọi thử nghiệm đến bàn trợ giúp nhằm đánh giá quy trình xác minh mã PIN của nhân viên hỗ trợ",
+        "Tự ý mở rộng kịch bản mạo danh cơ quan thuế và xâm nhập khu vực ngoài phạm vi văn bản ủy quyền để tăng độ chân thực",
+        "Thử tiếp cận khu vực căng-tin và kiểm tra khả năng piggybacking tại lối ra vào thuộc phạm vi cho phép rồi lập báo cáo"
       ],
-      correct: 0,
-      explanation: "Nguyên tắc vàng chống Phishing là tuyệt đối không tin vào liên kết hay số điện thoại nằm ngay trong thông điệp đáng ngờ, mà phải kiểm chứng qua kênh độc lập chính thức.",
+      correct: 2,
+      explanation: "Mọi hoạt động thử nghiệm SE phải nằm tuyệt đối trong giới hạn văn bản ủy quyền quản lý và tuân thủ pháp luật; tự ý vượt phạm vi hoặc mạo danh cơ quan nhà nước trái phép là vi phạm nghiêm trọng.",
       optionExplanations: [
-        "ĐÚNG: Xác minh độc lập qua kênh chính thức và không tương tác trực tiếp với liên kết đáng ngờ giúp loại bỏ nguy cơ bị dẫn dụ và nhiễm mã độc.",
-        "SAI: Chỉ riêng việc bấm mở liên kết đã có thể kích hoạt tải mã độc hoặc xác nhận email đang hoạt động.",
-        "SAI: Trả lời email lừa đảo chỉ giúp kẻ tấn công có thêm cơ hội thuyết phục nạn nhân.",
-        "SAI: Chuyển tiếp rộng rãi có thể vô tình khiến nhiều đồng nghiệp khác sập bẫy."
+        "SAI: ReadNotify là công cụ hợp lệ được đề cập trong giáo trình để đo lường phản ứng email thử nghiệm.",
+        "SAI: Kiểm tra bàn trợ giúp qua điện thoại là kịch bản thử nghiệm SE qua phone hợp lệ khi đã được ủy quyền.",
+        "ĐÚNG: Vượt phạm vi ủy quyền và mạo danh cơ quan nhà nước trái phép vi phạm nghiêm trọng nguyên tắc pháp lý và đạo đức kiểm thử.",
+        "SAI: Thử nghiệm In Person tại khu vực được phép kèm báo cáo minh bạch tuân thủ đúng quy trình chuẩn."
       ]
     },
     {
       id: "c4_q53",
       level: "hard",
-      tag: "Thực tiễn",
-      question: "Một cá nhân phát hiện trong bản sao kê thẻ tín dụng hằng tháng có nhiều giao dịch mua sắm giá trị lớn mà mình không hề thực hiện, đồng thời gần đây bị mất một số thư hóa đơn điện nước gửi về hộp thư trước cửa nhà. Dựa trên quy trình đánh cắp danh tính trong tài liệu, hành động ứng phó khẩn cấp hợp lý nhất là gì?",
+      tag: "Phòng chống",
+      question: "Xét các nhận định sau về tổ hợp biện pháp phòng chống Social Engineering trong doanh nghiệp:\n(1) Phòng thủ Anti-Phishing/Anti-Virus cần triển khai nhiều lớp tại cả Mail Gateway lẫn thiết bị đầu cuối (Endpoint).\n(2) Bảo vệ tổng đài PBX bao gồm kiểm soát cuộc gọi quốc tế/đường dài, lưu vết cuộc gọi và hạn chế chuyển cuộc gọi trái phép.\n(3) Gán mã PIN xác thực cho nhân viên hỗ trợ giúp tăng cường khả năng xác minh cho bàn trợ giúp (Help Desk).\n(4) Triển khai Netcraft và PhishTank trên trình duyệt giúp thay thế hoàn toàn nhu cầu hộ tống khách và khóa phòng máy chủ.\nTổ hợp các nhận định ĐÚNG là:",
       options: [
-        "Bỏ qua vì nghĩ ngân hàng sẽ tự hoàn tiền sau vài tháng mà không cần báo",
-        "Liên hệ ngay ngân hàng khóa thẻ/tra soát gian lận, kiểm tra các tài khoản tín dụng khác, báo cơ quan chức năng và siết chặt bảo mật hộp thư/hủy tài liệu",
-        "Đăng toàn bộ ảnh chụp bản sao kê kèm số thẻ lên mạng xã hội để nhờ cộng đồng tìm thủ phạm",
-        "Đợi đến kỳ sao kê tháng sau xem kẻ gian có tiếp tục chi tiêu hay không rồi mới xử lý"
+        "Các nhận định (1), (2), (3), (4)",
+        "Các nhận định (1), (2) và (3)",
+        "Các nhận định (2), (3) và (4)",
+        "Các nhận định (1), (3) và (4)"
       ],
       correct: 1,
-      explanation: "Kiểm tra sao kê thường xuyên giúp phát hiện sớm dấu hiệu đánh cắp danh tính; khi thấy giao dịch bất thường cần khóa kênh gian lận ngay lập tức trước khi kẻ xấu mở thêm khoản vay hay giấy tờ mới.",
+      explanation: "Các biện pháp (1), (2), (3) khớp chính xác bảng chiến lược phòng chống rủi ro trong giáo trình; còn (4) sai vì công cụ chống phishing không thể thay thế an ninh vật lý.",
       optionExplanations: [
-        "SAI: Nếu không thông báo kịp thời, thiệt hại tài chính và các khoản vay gian lận đứng tên nạn nhân sẽ tiếp tục mở rộng.",
-        "ĐÚNG: Khóa thẻ, tra soát, rà soát các tài khoản liên quan và khắc phục lỗ hổng hộp thư là phản ứng đúng chuẩn để chặn đứng chuỗi đánh cắp danh tính.",
-        "SAI: Đăng ảnh sao kê và số thẻ lên mạng xã hội làm lộ thêm thông tin nhạy cảm cho nhiều kẻ xấu khác.",
-        "SAI: Chần chừ tạo thêm thời gian cho kẻ gian mở thẻ tín dụng mới, vay tiền hoặc làm giả giấy tờ."
+        "SAI: Chứa nhận định sai (4) vì Netcraft/PhishTank chỉ chống web phishing, không ngăn được xâm nhập vật lý.",
+        "ĐÚNG: Ba nhận định (1), (2) và (3) đều là chiến lược phòng thủ chuẩn cho Email, PBX và Help Desk.",
+        "SAI: Chứa nhận định sai (4) và bỏ sót nguyên tắc phòng thủ nhiều lớp ở (1).",
+        "SAI: Chứa nhận định sai (4) và bỏ sót biện pháp bảo vệ tổng đài PBX ở (2)."
       ]
     },
     {
       id: "c4_q54",
       level: "hard",
-      tag: "Thực tiễn",
-      question: "Trong thương mại điện tử và dịch vụ giao hàng tại Việt Nam, tình trạng nhiều người vứt vỏ hộp hàng còn nguyên tem vận đơn (ghi rõ họ tên, số điện thoại, địa chỉ nhà, món hàng đã mua) ra thùng rác công cộng tương ứng với lỗ hổng nào và dẫn đến rủi ro gì?",
+      tag: "Mạng xã hội",
+      question: "Nhiều nhân viên tham gia một nhóm Facebook giả mạo 'Cộng đồng nhân sự công ty', vô tình chia sẻ ảnh thẻ nhân viên, sơ đồ phòng ban và tên phần mềm quản trị đang sử dụng. Nhóm 4 rủi ro trực tiếp nào đối với mạng doanh nghiệp trong giáo trình đang đồng thời hình thành từ tình huống này?",
       options: [
-        "Lỗ hổng Shoulder Surfing, dẫn đến bị nhìn trộm mã PIN thẻ ATM",
-        "Lỗ hổng hệ thống PBX, dẫn đến bị thực hiện cuộc gọi quốc tế trái phép",
-        "Lỗ hổng chống Dumpster Diving, giúp kẻ gian thu thập dữ liệu cá nhân để dựng kịch bản gọi điện mạo danh shipper hoặc đơn vị bán hàng",
-        "Lỗ hổng xác thực hai yếu tố, dẫn đến bị chiếm quyền điều khiển tổng đài nhà mạng"
+        "Ăn cắp dữ liệu, rò rỉ thông tin không cố ý, tạo tiền đề tấn công có mục tiêu và phơi bày lỗ hổng hệ thống mạng",
+        "Đánh cắp danh tính qua hóa đơn rác, nghe lén tổng đài PBX, lỗi cấu hình tường lửa biên và quá tải băng thông LAN",
+        "Phát tán thư dây chuyền Chain Letters, tấn công tràn bộ đệm máy chủ, hỏng hệ thống HVAC và mất bản sao lưu định kỳ",
+        "Lạm dụng quyền quản trị của nhân viên nghỉ việc, giả mạo cửa sổ Pop-up, đánh tráo thiết bị mạng và mất tên miền chính"
       ],
-      correct: 2,
-      explanation: "Vận đơn chứa thông tin định danh và lịch sử mua sắm thật; kẻ xấu thu thập từ rác thải (Dumpster Diving) có thể gọi điện giả shipper thông báo giao hàng/hoàn tiền cực kỳ thuyết phục.",
+      correct: 0,
+      explanation: "Giáo trình chỉ rõ 4 rủi ro mạng xã hội đối với mạng công ty: ăn cắp dữ liệu, rò rỉ thông tin không cố ý, tấn công có mục tiêu (từ thăm dò sơ bộ) và lỗ hổng hệ thống mạng.",
       optionExplanations: [
-        "SAI: Shoulder Surfing là nhìn trộm trực tiếp màn hình/bàn phím khi nạn nhân đang thao tác.",
-        "SAI: PBX là hệ thống tổng đài điện thoại doanh nghiệp, không liên quan đến vỏ hộp vận đơn.",
-        "ĐÚNG: Không xé/che thông tin trên vận đơn trước khi vứt bỏ tạo điều kiện cho Dumpster Diving và các cuộc gọi lừa đảo nhắm mục tiêu.",
-        "SAI: Vận đơn giấy không tác động vào cơ chế xác thực hai yếu tố của nhà mạng."
+        "ĐÚNG: Liệt kê chính xác 4 rủi ro đặc trưng mà việc sử dụng mạng xã hội thiếu kiểm soát gây ra cho mạng doanh nghiệp.",
+        "SAI: Đánh cắp hóa đơn rác và nghe lén PBX không phải nhóm 4 rủi ro mạng xã hội trong tình huống này.",
+        "SAI: Hỏng HVAC hay tràn bộ đệm máy chủ không phát sinh trực tiếp từ việc nhân viên chia sẻ trên nhóm Facebook giả.",
+        "SAI: Không phản ánh đúng 4 nhóm rủi ro cốt lõi do oversharing trên mạng xã hội gây ra."
       ]
     },
     {
       id: "c4_q55",
       level: "hard",
-      tag: "Thử nghiệm xâm nhập",
-      question: "Trong một đợt thử nghiệm Social Engineering trực tiếp (In Person) được ban giám đốc ủy quyền, chuyên gia thử nghiệm không thể thực hiện hành động nào dưới đây vì vi phạm nguyên tắc đạo đức, phạm vi và pháp lý?",
+      tag: "Thực tiễn",
+      question: "Kẻ gian thu gom vỏ hộp giao hàng còn nguyên tem vận đơn (ghi họ tên, số điện thoại, địa chỉ, tên sản phẩm) tại thùng rác khu dân cư, sau đó gọi điện giả danh đơn vị vận chuyển đọc đúng thông tin đơn hàng để dụ nạn nhân bấm liên kết hoàn tiền và nhập mã OTP. Chuỗi kỹ thuật tấn công và biện pháp phòng ngừa tận gốc tương ứng là gì?",
       options: [
-        "Trò chuyện thân thiện với nhân viên ở căng-tin để kiểm tra mức độ cảnh giác khi được hỏi thông tin nội bộ",
-        "Thử đi theo nhân viên qua cửa kiểm soát (piggybacking) trong khu vực nằm trong phạm vi cho phép",
-        "Ghi chép lại các sơ hở quan sát được để tổng hợp vào báo cáo gửi ban lãnh đạo",
-        "Bẻ khóa phá hỏng cửa vật lý ngoài phạm vi ủy quyền và sao chép dữ liệu riêng tư của nhân viên mang ra ngoài"
+        "Shoulder Surfing kết hợp Hoax; phòng ngừa tận gốc bằng cách cài đặt bộ lọc Pop-up trên trình duyệt di động",
+        "Piggybacking kết hợp Chain Letters; phòng ngừa tận gốc bằng cách đổi mật khẩu Wi-Fi gia đình định kỳ",
+        "Eavesdropping kết hợp Fake SMS Spying Tool; phòng ngừa tận gốc bằng cách tắt thông báo tin nhắn trên màn hình khóa",
+        "Dumpster Diving kết hợp Vishing/Phishing; phòng ngừa tận gốc bằng cách hủy bỏ tem vận đơn và xác minh qua kênh chính thức"
       ],
       correct: 3,
-      explanation: "Người thử nghiệm SE phải chuyên nghiệp, tuân thủ nghiêm phạm vi ủy quyền, không gây thiệt hại tài sản hay xâm phạm bất hợp pháp quyền riêng tư cá nhân.",
+      explanation: "Thu thập vận đơn từ rác thải là Dumpster Diving; gọi điện mạo danh dẫn dụ bấm link là Vishing/Phishing. Phòng ngừa gốc rễ cần cắt/xóa thông tin trên vận đơn và không giao dịch qua link lạ.",
       optionExplanations: [
-        "SAI: Đây là kịch bản In Person hợp lệ được nêu trong bài giảng khi nằm trong phạm vi ủy quyền.",
-        "SAI: Kiểm tra piggybacking trong khu vực được phép là một phần của bài thử nghiệm In Person.",
-        "SAI: Lập báo cáo đầy đủ các phát hiện là nghĩa vụ bắt buộc của quá trình thử nghiệm.",
-        "ĐÚNG: Phá hoại tài sản ngoài phạm vi và chiếm đoạt dữ liệu riêng tư vi phạm nghiêm trọng pháp luật và đạo đức kiểm thử."
+        "SAI: Không có hành vi nhìn trộm qua vai (Shoulder Surfing) hay email cảnh báo virus giả (Hoax).",
+        "SAI: Piggybacking là xâm nhập vật lý qua cửa kiểm soát, còn Chain Letters là thư dây chuyền đòi chuyển tiếp.",
+        "SAI: Dữ liệu lấy từ vỏ hộp rác chứ không phải nghe lén đường dây hay ứng dụng đọc trộm SMS giả.",
+        "ĐÚNG: Xác định đúng chuỗi Dumpster Diving → Vishing/Phishing và biện pháp cắt đứt cả hai khâu."
       ]
     },
     {
       id: "c4_q56",
       level: "hard",
       tag: "Phòng chống",
-      question: "Một doanh nghiệp triển khai phòng thủ 'Anti-Virus / Anti-Phishing nhiều lớp' theo khuyến nghị của giáo trình nên đặt các lớp kiểm soát này ở những vị trí trọng yếu nào?",
+      question: "Một doanh nghiệp áp dụng chính sách mật khẩu phức tạp và bật 2FA cho toàn bộ tài khoản email, nhưng nhân viên vẫn gửi nhầm tệp danh sách khách hàng độc quyền ra ngoài khi nhận được yêu cầu qua điện thoại từ người mạo danh đối tác. Lỗ hổng quản trị nào trong giáo trình giải thích chính xác thất bại này?",
       options: [
-        "Kết hợp cả ở cổng thư điện tử (Mail Gateway) lẫn trên thiết bị người dùng đầu cuối (Endpoint)",
-        "Chỉ cài đặt duy nhất trên máy tính cá nhân của Giám đốc điều hành",
-        "Chỉ đặt tại phòng tiếp tân mà không cần triển khai trên máy chủ email",
-        "Chỉ kiểm tra định kỳ mỗi năm một lần vào dịp tổng kết tài chính"
+        "Doanh nghiệp chưa cài đặt tường lửa thế hệ mới và hệ thống phát hiện xâm nhập chuyên sâu tại cổng mạng biên",
+        "Doanh nghiệp chưa nâng cấp phần mềm diệt virus trên máy chủ thư điện tử lên phiên bản thương mại có bản quyền",
+        "Doanh nghiệp vẫn quản lý tài liệu kiểu ad-hoc tùy tiện và thiếu phân loại thông tin kèm xác minh",
+        "Doanh nghiệp chưa triển khai công cụ ReadNotify để tự động rà soát và chặn các cuộc gọi điện thoại từ bên ngoài"
       ],
-      correct: 0,
-      explanation: "Phòng thủ nhiều lớp (defense in depth) tại cả Mail Gateway (chặn sớm email độc hại/lừa đảo trước khi đến hộp thư) và Endpoint (bảo vệ nếu có mối đe dọa lọt qua) giúp giảm thiểu đáng kể tấn công Computer-based SE.",
+      correct: 2,
+      explanation: "Khi quản lý tài liệu theo kiểu ad-hoc (tùy cơ ứng biến) và không phân loại mức độ nhạy cảm (tối mật, độc quyền, nội bộ, công cộng), nhân viên tự gửi dữ liệu hợp lệ ra ngoài khiến mật khẩu mạnh và 2FA trở nên vô hiệu.",
       optionExplanations: [
-        "ĐÚNG: Bài giảng nêu rõ sử dụng nhiều lớp phòng chống như tại người dùng đầu cuối và mail gateway để giảm thiểu tấn công SE.",
-        "SAI: Kẻ tấn công thường nhắm vào nhân viên văn phòng/tiếp tân làm bàn đạp, chỉ bảo vệ máy lãnh đạo là không đủ.",
-        "SAI: Thiếu lọc ở mail gateway khiến email phishing tràn ngập hộp thư toàn công ty.",
-        "SAI: Phòng chống virus/phishing phải hoạt động liên tục theo thời gian thực."
+        "SAI: Tường lửa biên hay IDS không thể ngăn nhân viên dùng tài khoản hợp lệ chủ động gửi tệp đính kèm.",
+        "SAI: Phần mềm diệt virus không nhận diện được việc chia sẻ tài liệu sạch nhưng sai đối tượng.",
+        "ĐÚNG: Giáo trình nhấn mạnh phải thay thế quy trình ad-hoc bằng quản lý tài liệu có kiểm soát và phân loại thông tin rõ ràng.",
+        "SAI: ReadNotify dùng theo dõi email trong thử nghiệm SE, không phải hệ thống chặn cuộc gọi điện thoại."
       ]
     },
     {
       id: "c4_q57",
       level: "hard",
-      tag: "Phòng chống",
-      question: "Để bảo vệ hệ thống điện thoại và tổng đài nội bộ (PBX) trước chiến thuật ăn cắp số điện thoại/lợi dụng đường dây của kẻ tấn công SE, doanh nghiệp nên áp dụng tổ hợp biện pháp nào?",
+      tag: "Insider",
+      question: "Theo thống kê trong giáo trình, khoảng 60% các cuộc tấn công xảy ra từ phía sau tường lửa (Insider). Nhận định nào sau đây SAI về đặc điểm và biện pháp kiểm soát mối đe dọa nội bộ?",
       options: [
-        "Cho phép mọi cuộc gọi từ bên ngoài tự động chuyển tiếp ra số quốc tế không cần xác thực",
-        "Kiểm soát cuộc gọi quốc tế và đường dài, lưu vết cuộc gọi và từ chối các yêu cầu chuyển cuộc gọi trái phép",
-        "Ghi công khai danh sách số điện thoại nội bộ kèm mật khẩu hộp thư thoại trên website",
-        "Loại bỏ hoàn toàn hệ thống ghi nhận lịch sử cuộc gọi để tiết kiệm bộ nhớ"
+        "Nhân viên bị đình chỉ hoặc chấm dứt hợp đồng cần được thu hồi toàn bộ quyền truy cập hệ thống ngay lập tức",
+        "Triển khai tường lửa biên hiện đại và mã hóa đường truyền Internet đủ để vô hiệu hóa phần lớn rủi ro nội bộ",
+        "Các vụ lạm dụng nội bộ thường khởi nguồn từ cá nhân sống nội tâm, căng thẳng kéo dài và thất vọng với công việc",
+        "Cần phối hợp đồng bộ quyền tối thiểu, kiểm toán định kỳ, sàng lọc tuyển dụng và tách biệt nhiệm vụ để giảm rủi ro"
       ],
       correct: 1,
-      explanation: "Kiểm soát cuộc gọi đường dài/quốc tế, theo dõi dấu vết cuộc gọi và hạn chế chuyển cuộc gọi ngăn chặn kẻ xấu lợi dụng PBX để mạo danh hoặc gây thiệt hại cước phí.",
+      explanation: "Mối đe dọa nội bộ xuất phát từ phía sau tường lửa bởi người đã có quyền truy cập hợp pháp, nên tường lửa biên hay mã hóa đường truyền Internet không thể giải quyết gốc rễ vấn đề.",
       optionExplanations: [
-        "SAI: Cho phép chuyển tiếp tự do ra số quốc tế là lỗ hổng nghiêm trọng dễ bị lạm dụng gian lận viễn thông.",
-        "ĐÚNG: Đây là chiến lược phòng chống chính xác cho mục 'Điện thoại và hệ thống PBX' trong bảng kiểm soát rủi ro của bài giảng.",
-        "SAI: Công khai mật khẩu hộp thư thoại trực tiếp tiếp tay cho kẻ tấn công.",
-        "SAI: Xóa lịch sử cuộc gọi làm mất khả năng điều tra dấu vết khi có sự cố."
+        "SAI: Nhận định này đúng; chậm thu hồi tài khoản khi nhân sự nghỉ việc là lỗ hổng Insider rất phổ biến.",
+        "ĐÚNG: Đây là nhận định SAI vì Insider hoạt động bên trong chu vi mạng bằng đặc quyền hợp lệ, vượt ngoài phạm vi ngăn chặn của tường lửa biên.",
+        "SAI: Nhận định này đúng theo phân tích tâm lý nhóm nhân viên bất mãn trong giáo trình.",
+        "SAI: Nhận định này đúng; không có giải pháp đơn lẻ nào chống được Insider mà cần kết hợp đa lớp."
       ]
     },
     {
       id: "c4_q58",
       level: "hard",
       tag: "Kinh tế - Xã hội",
-      question: "Trong quản trị doanh nghiệp tại Việt Nam hiện nay, một công ty đã chi hàng tỷ đồng mua tường lửa thế hệ mới và hệ thống phát hiện xâm nhập (IDS) nhưng cắt bỏ hoàn toàn ngân sách đào tạo nhận thức an toàn thông tin cho nhân viên. Dưới góc độ kinh tế an ninh thông tin, quyết định này mắc sai lầm cốt lõi nào?",
+      question: "Một doanh nghiệp chi 95% ngân sách ATTT cho tường lửa và hệ thống IDS, nhưng cắt bỏ hoàn toàn chi phí đào tạo nhận thức và diễn tập SE. Dưới góc độ kinh tế an ninh thông tin, đánh giá nào phản ánh chính xác nhất hệ quả của quyết định phân bổ ngân sách này?",
       options: [
-        "Chi phí mua tường lửa quá thấp so với tiêu chuẩn của các công ty công nghệ",
-        "Hệ thống IDS không thể hoạt động nếu công ty không tuyển nhân viên tiếp tân",
-        "Phân bổ nguồn lực mất cân đối: bỏ qua mắt xích yếu nhất là con người khiến khoản đầu tư công nghệ đắt tiền dễ bị vô hiệu hóa chỉ bằng một email phishing hoặc cuộc gọi mạo danh",
-        "Đào tạo nhận thức an toàn thông tin chỉ cần thiết cho cơ quan nhà nước, không áp dụng cho doanh nghiệp tư nhân"
+        "Hiệu quả đầu tư (ROI) giảm mạnh vì một nhân viên bị lừa tiết lộ thông tin có thể vô hiệu hóa lớp hạ tầng đắt tiền",
+        "Doanh nghiệp tối ưu hóa được chi phí vận hành dài hạn vì tường lửa thế hệ mới có thể tự động ngăn chặn mọi cuộc gọi Vishing",
+        "Rủi ro sự cố chỉ tập trung ở bộ phận công nghệ thông tin, còn các phòng ban nghiệp vụ như kế toán và tiếp tân ít chịu ảnh hưởng",
+        "Doanh nghiệp giảm được phần lớn nguy cơ tổn hại uy tín và kiện tụng pháp lý nhờ có bằng chứng đầu tư hạ tầng phần cứng lớn"
       ],
-      correct: 2,
-      explanation: "Đầu tư đào tạo nhận thức nhân sự thường có chi phí nhỏ hơn nhiều so với hạ tầng phần cứng nhưng mang lại hiệu quả giảm thiểu rủi ro (ROI bảo mật) rất cao vì trực tiếp gia cố liên kết yếu nhất.",
+      correct: 0,
+      explanation: "Con người là liên kết yếu nhất; đầu tư mất cân đối bỏ trống đào tạo nhận thức khiến toàn bộ khoản chi lớn cho thiết bị kỹ thuật dễ bị vượt qua hợp pháp bằng SE.",
       optionExplanations: [
-        "SAI: Vấn đề không nằm ở việc tường lửa đắt hay rẻ, mà ở việc bỏ trống phòng tuyến con người.",
-        "SAI: IDS vận hành độc lập với vị trí tiếp tân.",
-        "ĐÚNG: Chỉ cần một nhân viên thiếu nhận thức tiết lộ mật khẩu hoặc mở tệp độc hại, toàn bộ lớp tường lửa đắt tiền có thể bị vượt qua.",
-        "SAI: Mọi tổ chức xử lý dữ liệu và tài chính đều là mục tiêu của Social Engineering."
+        "ĐÚNG: Đào tạo nhận thức có chi phí nhỏ nhưng bảo vệ trực tiếp mắt xích yếu nhất, giúp phát huy giá trị của khoản đầu tư công nghệ.",
+        "SAI: Tường lửa kỹ thuật không thể ngăn chặn hành vi thao túng tâm lý qua điện thoại (Vishing).",
+        "SAI: Ngược lại, tiếp tân, kế toán và kinh doanh mới là những mục tiêu hàng đầu của tấn công SE.",
+        "SAI: Mua sắm phần cứng đắt tiền không miễn trừ trách nhiệm pháp lý hay ngăn tổn hại uy tín khi rò rỉ dữ liệu xảy ra."
       ]
     },
 
@@ -1177,141 +1177,141 @@ window.QUIZ_CHAPTERS.push({
     {
       id: "c4_q59",
       level: "expert",
-      tag: "Kinh tế - Xã hội",
-      question: "Câu trích dẫn nổi tiếng kết thúc bài giảng (của chuyên gia bảo mật Bruce Schneier): 'Nếu bạn nghĩ rằng công nghệ có thể giải quyết các vấn đề bảo mật của bạn, thì bạn sẽ không hiểu gì về các vấn đề và bạn cũng không hiểu được công nghệ là gì' phản ánh tư duy quản trị an ninh thông tin nào?",
+      tag: "Thực tiễn",
+      question: "Trong một vụ lừa đảo mạo danh email doanh nghiệp (BEC) gây thiệt hại 2 tỷ đồng: kẻ xấu theo dõi LinkedIn và lịch công tác trên Facebook của giám đốc, đăng ký tên miền gần giống đối tác rồi gửi email khẩn yêu cầu kế toán chuyển tiền sang tài khoản mới do 'tài khoản cũ đang kiểm toán'. Tổ hợp biện pháp nào phá vỡ đồng thời nhiều mắt xích nhất của chuỗi tấn công này?",
       options: [
-        "Doanh nghiệp nên gỡ bỏ toàn bộ giải pháp công nghệ bảo mật vì chúng hoàn toàn vô tác dụng",
-        "Công nghệ chỉ là một phần công cụ; bảo mật là bài toán tổng thể giữa Công nghệ – Chính sách/Quy trình – Con người và việc thực thi kỷ luật",
-        "Chỉ cần thuê chuyên gia lập trình giỏi là có thể viết ra phần mềm vá được tâm lý chủ quan của con người",
-        "Vấn đề bảo mật chỉ phát sinh ở các công ty sử dụng thiết bị phần cứng cũ kỹ"
+        "Cài đặt công cụ ReadNotify trên máy kế toán, tắt toàn bộ mạng xã hội nội bộ và đổi mật khẩu Wi-Fi văn phòng hằng tuần",
+        "Khóa chặt phòng thư tín vật lý, cắt nhỏ toàn bộ hóa đơn giấy và lắp kính chống nhìn trộm cho màn hình phòng kế toán",
+        "Tăng băng thông tường lửa biên, yêu cầu nhân viên sử dụng mật khẩu dài 16 ký tự và kiểm kê thiết bị phòng máy chủ",
+        "Hạn chế chia sẻ lịch trình công khai, lọc mạo danh tại Mail Gateway, bắt buộc xác minh đa kênh và tách biệt quyền duyệt chi"
       ],
-      correct: 1,
-      explanation: "An toàn thông tin không phải là một sản phẩm mua về là xong, mà là một quá trình kết hợp chặt chẽ giữa công nghệ phù hợp, chính sách rõ ràng và nhận thức kỷ luật của con người.",
+      correct: 3,
+      explanation: "Chuỗi BEC gồm 4 mắt xích: trinh sát mạng xã hội → gửi email tên miền giả → tạo áp lực đổi tài khoản → kế toán tự duyệt chuyển tiền. Tổ hợp biện pháp tương ứng chặn đứng ở từng khâu.",
       optionExplanations: [
-        "SAI: Câu nói không phủ nhận vai trò của công nghệ, mà cảnh báo sai lầm khi ỷ lại tuyệt đối vào công nghệ.",
-        "ĐÚNG: Phòng thủ thành công đòi hỏi kết hợp hài hòa giữa công nghệ, chính sách tốt và việc giáo dục, thi hành kỷ luật đối với yếu tố con người.",
-        "SAI: Không có bản vá phần mềm nào giải quyết triệt để sự bất cẩn hay tâm lý cả tin của con người.",
-        "SAI: Ngay cả hệ thống phần cứng hiện đại nhất vẫn bị xuyên thủng bởi tấn công Social Engineering."
+        "SAI: ReadNotify dùng cho thử nghiệm SE, còn đổi mật khẩu Wi-Fi không ngăn được email tên miền giả từ bên ngoài.",
+        "SAI: Đây là các kiểm soát vật lý chống Dumpster Diving và Shoulder Surfing, không đánh trúng chuỗi BEC qua email.",
+        "SAI: Mật khẩu dài và kiểm kê phòng máy chủ không chặn được việc kế toán tự nguyện chuyển khoản theo email giả mạo.",
+        "ĐÚNG: Phá vỡ trọn vẹn 4 mắt xích: giảm nguồn trinh sát, lọc email giả mạo, xác minh kênh độc lập và tách biệt phê duyệt."
       ]
     },
     {
       id: "c4_q60",
       level: "expert",
-      tag: "Thực tiễn",
-      question: "Một công ty xuất nhập khẩu bị thiệt hại 2 tỷ đồng sau vụ lừa đảo mạo danh email đối tác nước ngoài (Business Email Compromise – BEC): kẻ xấu theo dõi LinkedIn của trưởng phòng kinh doanh, nghiên cứu lịch đi công tác trên Facebook, rồi gửi email từ tên miền gần giống tên miền thật yêu cầu kế toán chuyển gấp tiền thanh toán lô hàng sang tài khoản mới do 'tài khoản cũ đang kiểm toán'. Chuỗi sự cố này thể hiện sự kết hợp của những yếu tố nào trong chương học?",
+      tag: "Kinh tế - Xã hội",
+      question: "Một kế toán trưởng nhận cuộc gọi video ngắn, hình ảnh hơi mờ và chập chờn từ tài khoản có khuôn mặt lẫn giọng nói giống hệt Tổng giám đốc (công nghệ Deepfake), yêu cầu chuyển gấp khoản đặt cọc bí mật trong 15 phút. Vì sao Deepfake nâng cấp mức độ nguy hiểm của SE và quy trình ứng phó chuẩn xác nhất là gì?",
       options: [
-        "Thử nghiệm xâm nhập có ủy quyền bằng ReadNotify + Kiểm toán định kỳ + Phân loại thông tin công cộng",
-        "Tấn công Dumpster Diving vật lý + Nghe lén tổng đài PBX + Cài phần mềm giả xem trộm SMS",
-        "Tấn công Shoulder Surfing tại phòng máy chủ + Khai thác lỗ hổng điều hòa HVAC + Thư dây chuyền",
-        "Thu thập thông tin mạng xã hội (Nghiên cứu) + Phishing mạo danh + Dấu hiệu khẩn cấp/phi chính thức + Lỗ hổng thiếu quy trình xác minh đa kênh và tách biệt phê duyệt"
+        "Vì Deepfake tự động vượt qua xác thực sinh trắc học ngân hàng; cần lập tức ngắt kết nối Internet của toàn bộ mạng nội bộ",
+        "Vì Deepfake phá vỡ niềm tin trực giác qua hình ảnh/giọng nói; cần cúp máy, xác minh độc lập và tuân thủ quy trình duyệt chi",
+        "Vì Deepfake ghi đè dữ liệu trên tổng đài PBX công ty; cần yêu cầu người gọi đọc lại số căn cước công dân ngay trên cuộc gọi đó",
+        "Vì Deepfake khai thác lỗ hổng trình duyệt web; cần cài đặt tiện ích Netcraft và PhishTank trước khi thực hiện lệnh chuyển khoản"
       ],
-      correct: 3,
-      explanation: "BEC là đỉnh cao của tấn công Social Engineering có mục tiêu trong thương mại hiện đại: kết hợp trinh sát mạng xã hội, giả mạo email, tạo áp lực khẩn cấp và lợi dụng quy trình duyệt chi thiếu xác minh độc lập.",
+      correct: 1,
+      explanation: "Deepfake đánh sập cơ chế tin tưởng 'thấy mặt, nghe giọng' truyền thống; cách phòng thủ hiệu quả nhất là không xác minh trên chính kênh đáng ngờ mà phải gọi lại qua kênh độc lập và tuân thủ phê duyệt đa lớp.",
       optionExplanations: [
-        "SAI: Đây là vụ tấn công lừa đảo tài chính thật gây thiệt hại 2 tỷ đồng, không phải thử nghiệm có ủy quyền.",
-        "SAI: Tình huống không có hành vi lục thùng rác, nghe lén PBX hay cài ứng dụng SMS giả.",
-        "SAI: Không xuất hiện các yếu tố xâm nhập phòng máy, HVAC hay thư dây chuyền.",
-        "ĐÚNG: Sự cố hội tụ đủ giai đoạn nghiên cứu qua mạng xã hội, kỹ thuật email giả mạo, áp lực khẩn cấp và thiếu kiểm soát xác minh độc lập/tách biệt nhiệm vụ trong giao dịch tài chính."
+        "SAI: Deepfake không phá vỡ xác thực ngân hàng mà thao túng con người tự chuyển tiền; ngắt mạng nội bộ không đúng trọng tâm.",
+        "ĐÚNG: Xác minh độc lập ngoài băng (out-of-band) và tuân thủ quy trình duyệt chi chuẩn hóa là hàng rào hữu hiệu trước Deepfake.",
+        "SAI: Hỏi thêm thông tin ngay trong cuộc gọi giả vẫn dễ bị kẻ tấn công có dữ liệu trinh sát trả lời khớp.",
+        "SAI: Netcraft và PhishTank dùng kiểm tra URL phishing trên trình duyệt, không phát hiện được cuộc gọi video Deepfake."
       ]
     },
     {
       id: "c4_q61",
       level: "expert",
-      tag: "Kinh tế - Xã hội",
-      question: "Nhiều sinh viên và người lao động trẻ bị dụ dỗ cho thuê hoặc bán tài khoản ngân hàng, SIM điện thoại chính chủ để lấy vài triệu đồng tiền hoa hồng, sau đó các tài khoản này được tội phạm mạng dùng làm trung gian nhận tiền từ nạn nhân bị lừa đảo Social Engineering. Phân tích hệ lụy đa chiều của hiện tượng này, nhận định nào chính xác nhất?",
+      tag: "Thực tiễn",
+      question: "Ban quản trị một doanh nghiệp khẳng định: 'Vì toàn bộ nhân viên đã bắt buộc sử dụng xác thực hai yếu tố (2FA bằng mã OTP qua SMS) cho VPN và Email, tổ chức đã loại bỏ hoàn toàn nguy cơ bị chiếm đoạt tài khoản qua Social Engineering'. Luận điểm phản biện kỹ thuật – hành vi nào dưới đây chính xác nhất?",
       options: [
-        "Đây chỉ là giao dịch dân sự bình thường, người bán tài khoản hoàn toàn không chịu trách nhiệm pháp lý vì không trực tiếp gọi điện lừa đảo",
-        "Người bán tài khoản chỉ gặp rủi ro mất phí duy trì tài khoản ngân hàng hằng tháng",
-        "Việc cho thuê tài khoản giúp hệ thống ngân hàng dễ dàng phát hiện và ngăn chặn ngay lập tức các cuộc gọi lừa đảo",
-        "Hành vi này tiếp tay rửa dòng tiền lừa đảo, khiến chính chủ đối mặt rủi ro bị đánh cắp danh tính, bị đưa vào danh sách cảnh báo tín dụng và chịu trách nhiệm hành chính hoặc hình sự"
+        "SMS-OTP chỉ bảo vệ phiên đăng nhập qua mạng có dây nội bộ, còn khi truy cập từ mạng không dây công cộng hệ thống tự bỏ qua bước OTP",
+        "Mã OTP gửi qua SMS có thể bị giải mã trực tiếp bằng phần mềm chống lừa đảo Netcraft nếu người dùng không đổi mật khẩu mỗi tuần",
+        "Kẻ tấn công vẫn có thể lừa nạn nhân cung cấp OTP theo thời gian thực qua phishing/vishing hoặc đánh cắp danh tính chiếm SIM",
+        "Cơ chế 2FA chỉ phát huy tác dụng khi doanh nghiệp đồng thời áp dụng kỹ thuật cắt nhỏ tài liệu giấy và giám sát phòng thư tín vật lý"
       ],
-      correct: 3,
-      explanation: "Cho thuê/bán tài khoản ngân hàng và SIM chính chủ làm đứt gãy khả năng truy vết tội phạm, trực tiếp vi phạm quy định pháp luật về tài khoản thanh toán và đẩy người bán vào vòng lao lý lẫn rủi ro đánh cắp danh tính.",
+      correct: 2,
+      explanation: "2FA giảm đáng kể rủi ro lộ mật khẩu tĩnh nhưng không miễn nhiễm tuyệt đối: tấn công Real-time Phishing/Vishing hoặc SIM-swapping qua đánh cắp danh tính vẫn vượt qua được SMS-OTP nếu con người mất cảnh giác.",
       optionExplanations: [
-        "SAI: Mua bán, cho thuê tài khoản ngân hàng là hành vi bị cấm và có thể bị xử phạt nặng hoặc truy cứu trách nhiệm hình sự nếu tiếp tay tội phạm.",
-        "SAI: Hệ lụy nghiêm trọng hơn rất nhiều so với phí duy trì tài khoản thông thường.",
-        "SAI: Trái lại, việc sử dụng tài khoản 'rác' mượn danh khiến cơ quan chức năng khó truy vết kẻ cầm đầu hơn.",
-        "ĐÚNG: Đây là mắt xích tiếp tay cho hệ sinh thái lừa đảo SE, gây hệ quả nặng nề cả về pháp lý, danh tính cá nhân và trật tự an toàn tài chính xã hội."
+        "SAI: 2FA hoạt động độc lập với việc kết nối qua mạng có dây hay không dây.",
+        "SAI: Netcraft là công cụ phòng chống phishing, không phải công cụ giải mã OTP.",
+        "ĐÚNG: Phản ánh đúng giới hạn của 2FA qua SMS trước thao túng thời gian thực và đánh cắp danh tính chiếm SIM.",
+        "SAI: Hiệu quả của 2FA không phụ thuộc vào việc cắt giấy hay khóa phòng thư tín, dù các biện pháp này bổ trợ nhau."
       ]
     },
     {
       id: "c4_q62",
       level: "expert",
       tag: "Insider",
-      question: "Một tập đoàn công nghệ phát hiện rò rỉ tài liệu thiết kế sản phẩm mới sang đối thủ cạnh tranh. Điều tra cho thấy không có dấu hiệu đột nhập mạng từ bên ngoài hay email phishing. Giả thuyết nào dưới đây phù hợp nhất với kiến thức về mối đe dọa nội bộ (Insider) và đòi hỏi nhóm kiểm soát tổng hợp nào để ngăn chặn tái diễn?",
+      question: "Một tập đoàn sản xuất phát hiện bản vẽ thiết kế sản phẩm mới bị rò rỉ sang đối thủ. Điều tra kỹ thuật xác nhận không có dấu hiệu đột nhập từ bên ngoài, không có email phishing lọt qua Mail Gateway và không phát hiện mã độc trên Endpoint. Giả thuyết nguyên nhân và tổ hợp kiểm soát khắc phục nào phù hợp nhất với giáo trình?",
       options: [
-        "Do lỗ hổng trình duyệt web chưa cài thanh công cụ Netcraft; chỉ cần cập nhật trình duyệt là xử lý triệt để",
-        "Do kẻ tấn công dùng cửa sổ Pop-up trên mạng xã hội; chỉ cần chặn quảng cáo trình duyệt",
-        "Do thiết bị định tuyến bị lỗi phần cứng; chỉ cần thay thiết bị mạng mới",
-        "Khả năng cao do nhân viên bất mãn hoặc gián điệp đối thủ cài vào qua tuyển dụng; cần phối hợp tối thiểu đặc quyền, tách biệt/luân phiên nhiệm vụ, phân loại thông tin, ghi nhật ký kiểm toán và sàng lọc nhân sự"
+        "Khả năng cao do nhân viên bất mãn hoặc gián điệp cài cắm qua tuyển dụng; cần phối hợp tối thiểu đặc quyền, tách biệt/luân phiên nhiệm vụ, kiểm toán và sàng lọc nhân sự",
+        "Khả năng cao do lỗ hổng cửa sổ Pop-up trên trình duyệt kế toán; cần cập nhật trình duyệt, bật bộ chặn quảng cáo và tăng độ phức tạp mật khẩu Wi-Fi",
+        "Khả năng cao do kẻ xấu thực hiện Dumpster Diving tại cổng bảo vệ; cần lắp đặt thêm hệ thống phát hiện xâm nhập IDS và tường lửa lớp ứng dụng",
+        "Khả năng cao do tấn công Reverse Social Engineering vào tổng đài PBX; cần hạn chế cuộc gọi quốc tế, lưu vết cuộc gọi và gán mã PIN cho lễ tân"
       ],
-      correct: 3,
-      explanation: "Bài giảng nhấn mạnh hai kịch bản Insider điển hình là đối thủ cài người qua vòng phỏng vấn và nhân viên bất mãn trả thù, đồng thời khẳng định 'không có bất kỳ giải pháp đơn lẻ duy nhất nào' ngăn chặn được mối đe dọa nội bộ mà phải phối hợp đa lớp.",
+      correct: 0,
+      explanation: "Khi đã loại trừ xâm nhập kỹ thuật từ bên ngoài, khả năng cao nhất là Insider (nhân viên bất mãn hoặc nội gián tuyển dụng). Phòng chống Insider đòi hỏi phối hợp đa lớp từ nhân sự, phân quyền đến kiểm toán.",
       optionExplanations: [
-        "SAI: Netcraft chống phishing từ bên ngoài, không ngăn được nhân viên có quyền hợp lệ tuồn bí mật kinh doanh.",
-        "SAI: Điều tra đã loại trừ xâm nhập mạng từ bên ngoài hay phishing.",
-        "SAI: Lỗi phần cứng router không tự gửi tài liệu thiết kế sang đối thủ.",
-        "ĐÚNG: Phù hợp với mô hình tấn công Insider trong bài giảng và nguyên tắc kết hợp đồng bộ các biện pháp quản trị, kỹ thuật, nhân sự và pháp lý."
+        "ĐÚNG: Khớp hai kịch bản Insider điển hình trong giáo trình và nguyên tắc kết hợp đồng bộ nhiều lớp kiểm soát.",
+        "SAI: Kết quả điều tra đã loại trừ mã độc Endpoint và xâm nhập từ bên ngoài.",
+        "SAI: IDS và tường lửa lớp ứng dụng không phải biện pháp khắc phục lỗ hổng vứt tài liệu giấy ra thùng rác.",
+        "SAI: Kiểm soát tổng đài PBX không ngăn được hành vi tuồn bản vẽ thiết kế nội bộ sang đối thủ."
       ]
     },
     {
       id: "c4_q63",
       level: "expert",
       tag: "Thử nghiệm xâm nhập",
-      question: "Sau khi tiến hành đợt diễn tập gửi email phishing giả lập (có ủy quyền) cho 500 nhân viên, kết quả cho thấy 22% nhân viên đã nhấp vào liên kết và 8% đã nhập mật khẩu. Ban lãnh đạo đang cân nhắc hai phương án: (1) Công khai danh sách 8% nhân viên vi phạm lên bảng tin toàn công ty để răn đe và cắt thưởng; (2) Bảo mật danh tính cá nhân, tổ chức đào tạo bổ sung nhắm đúng điểm yếu, rà soát triển khai 2FA và diễn tập định kỳ. Đánh giá hai phương án theo mục tiêu thử nghiệm SE và văn hóa an toàn thông tin, nhận định nào đúng nhất?",
+      question: "Sau đợt diễn tập Phishing có ủy quyền với 500 nhân viên (theo dõi bằng ReadNotify), báo cáo ghi nhận 22% nhân viên mở liên kết và 8% nhập mật khẩu. Lãnh đạo đề xuất công khai danh sách 8% nhân viên này lên bảng tin toàn công ty kèm cắt thưởng để răn đe. Dưới góc độ quản trị rủi ro SE và Insider, phân tích nào sau đây chuẩn xác nhất?",
       options: [
-        "Phương án 1 ưu việt hơn vì sự xấu hổ sẽ khiến nhân viên không bao giờ mắc lỗi nữa",
-        "Phương án 2 đúng đắn hơn vì thử nghiệm SE nhằm nâng cao nhận thức và gia cố hệ thống; bêu tên trừng phạt dễ gây tâm lý bất mãn (tạo rủi ro Insider) và khiến nhân viên giấu giếm khi gặp sự cố thật",
-        "Cả hai phương án đều sai vì doanh nghiệp không nên tiến hành thử nghiệm SE với nhân viên nội bộ",
-        "Phương án 1 bắt buộc phải áp dụng để tuân thủ tiêu chuẩn kỹ thuật của công cụ ReadNotify"
+        "Nên thực hiện đề xuất vì kỷ luật công khai là yêu cầu bắt buộc của quy trình thử nghiệm xâm nhập SE nhằm đảm bảo tính răn đe",
+        "Nên công khai danh sách nhưng chỉ gửi riêng cho phòng tiếp tân và bàn trợ giúp để các bộ phận này rút kinh nghiệm trực tiếp",
+        "Không nên tổ chức diễn tập Phishing nội bộ nữa vì tỷ lệ 22% cho thấy phương pháp thử nghiệm SE gây mất ổn định vận hành",
+        "Không nên bêu tên vì mục tiêu thử nghiệm SE là đào tạo nhận thức; trừng phạt công khai dễ tạo nhân viên bất mãn và tâm lý giấu sự cố"
       ],
-      correct: 1,
-      explanation: "Mục tiêu của thử nghiệm SE là xây dựng văn hóa cảnh giác và cải thiện lớp phòng thủ (như bổ sung 2FA, đào tạo). Bêu riếu cá nhân gây lúng túng, vi phạm tinh thần quyền riêng tư và phản tác dụng vì khiến nhân viên sợ hãi che giấu sự cố thật.",
+      correct: 3,
+      explanation: "Thử nghiệm SE nhằm nâng cao nhận thức và gia cố kỹ thuật (như 2FA), không nhằm làm bẽ mặt nhân viên. Bêu tên công khai gây căng thẳng, làm tăng nguy cơ bất mãn (Insider) và khiến nhân viên giấu nhẹm khi bị lừa thật.",
       optionExplanations: [
-        "SAI: Trừng phạt công khai gây căng thẳng, làm tăng nguy cơ bất mãn nội bộ và khiến nhân viên ngại báo cáo khi bị lừa thật.",
-        "ĐÚNG: Kết hợp đào tạo tích cực, bảo vệ quyền riêng tư và gia cố kỹ thuật (2FA) giúp chuyển hóa kết quả thử nghiệm thành năng lực phòng thủ bền vững.",
-        "SAI: Thử nghiệm SE có ủy quyền là phương pháp đánh giá rất hữu ích để đo lường sức mạnh yếu tố con người.",
-        "SAI: ReadNotify chỉ là công cụ theo dõi phản hồi kỹ thuật, không có quy định bắt buộc công khai bêu tên nhân viên."
+        "SAI: Giáo trình nhấn mạnh bảo vệ quyền riêng tư và mục tiêu đào tạo tích cực, không yêu cầu bêu tên trừng phạt.",
+        "SAI: Chia sẻ danh sách vi phạm cho phòng ban khác vẫn vi phạm nguyên tắc bảo mật danh tính và gây phản tác dụng.",
+        "SAI: Tỷ lệ 22% chính là bằng chứng cho thấy doanh nghiệp rất cần duy trì diễn tập và đào tạo định kỳ.",
+        "ĐÚNG: Bảo mật danh tính kết hợp đào tạo bổ sung và triển khai 2FA giúp xây dựng văn hóa báo cáo sự cố an toàn."
       ]
     },
     {
       id: "c4_q64",
       level: "expert",
       tag: "Kinh tế - Xã hội",
-      question: "Trong bối cảnh chuyển đổi số và thực thi quy định bảo vệ dữ liệu cá nhân (như Nghị định 13/2023/NĐ-CP tại Việt Nam), nếu một doanh nghiệp vô tình để nhân viên bị lừa qua Social Engineering và xuất toàn bộ tệp danh sách khách hàng gửi ra ngoài, phát biểu nào phản ánh ĐÚNG nhất bản chất 'bẫy tư duy' mà nhiều quản lý thường mắc phải?",
+      question: "Xét các nhận định pháp lý và xã hội liên quan đến Social Engineering tại Việt Nam hiện nay:\n(1) Nếu nhân viên bị lừa SE làm lộ danh sách khách hàng, doanh nghiệp vẫn chịu trách nhiệm tuân thủ bảo vệ dữ liệu cá nhân (như Nghị định 13/2023/NĐ-CP) nếu thiếu kiểm soát kỹ thuật và tổ chức.\n(2) Cho thuê hoặc bán tài khoản ngân hàng, SIM chính chủ để lấy hoa hồng có thể đẩy chính chủ vào rủi ro bị đánh cắp danh tính và chịu trách nhiệm hành chính hoặc hình sự.\n(3) Doanh nghiệp chỉ cần chứng minh mình là nạn nhân của tội phạm lừa đảo bên ngoài thì mặc nhiên được miễn trừ mọi nghĩa vụ báo cáo sự cố dữ liệu.\n(4) Việc chia sẻ quá mức (oversharing) thông tin cá nhân lên mạng xã hội làm gia tăng trực tiếp hiệu quả của giai đoạn nghiên cứu trong tấn công SE.\nTổ hợp các nhận định ĐÚNG là:",
       options: [
-        "Cho rằng vì lỗi xuất phát từ thủ đoạn lừa đảo tinh vi của bên thứ ba nên doanh nghiệp hoàn toàn miễn trách nhiệm tuân thủ bảo vệ dữ liệu cá nhân",
-        "Cho rằng cần rà soát lại phân quyền truy cập (tối thiểu đặc quyền) để nhân viên không thể xuất hàng loạt dữ liệu ngoài phạm vi công việc",
-        "Cho rằng phải kết hợp báo cáo sự cố kịp thời theo quy định pháp luật với việc đào tạo lại nhận thức nhân sự",
-        "Cho rằng cần chuẩn hóa quy trình phê duyệt bằng văn bản thay vì xử lý yêu cầu xuất dữ liệu theo kiểu ad-hoc"
+        "Các nhận định (1), (2) và (3)",
+        "Các nhận định (1), (2) và (4)",
+        "Các nhận định (2), (3) và (4)",
+        "Các nhận định (1), (2), (3), (4)"
       ],
-      correct: 0,
-      explanation: "Nhiều nhà quản lý lầm tưởng bị lừa đảo SE là 'bất khả kháng' nên miễn trách nhiệm; thực tế doanh nghiệp vẫn có nghĩa vụ áp dụng biện pháp kỹ thuật và tổ chức phù hợp để bảo vệ dữ liệu cá nhân (như giới hạn quyền xuất dữ liệu và đào tạo nhân sự).",
+      correct: 1,
+      explanation: "Doanh nghiệp không được miễn trừ trách nhiệm nếu thiếu biện pháp bảo vệ dữ liệu tối thiểu (1); bán/cho thuê tài khoản tiếp tay rửa tiền lừa đảo gây hệ lụy pháp lý nặng (2); oversharing cung cấp dữ liệu trinh sát miễn phí (4).",
       optionExplanations: [
-        "ĐÚNG: Đây là 'bẫy tư duy' nguy hiểm; doanh nghiệp không được miễn trách nhiệm nếu thiếu biện pháp bảo vệ dữ liệu tối thiểu, thiếu đào tạo và cấp đặc quyền xuất dữ liệu quá mức.",
-        "SAI: Đây là tư duy quản trị đúng đắn theo nguyên tắc tối thiểu đặc quyền, không phải bẫy tư duy.",
-        "SAI: Đây là hành động ứng phó sự cố đúng quy định pháp luật và thực tiễn quản trị rủi ro.",
-        "SAI: Thay thế quy trình ad-hoc bằng quy trình phê duyệt chặt chẽ là biện pháp phòng chống SE được khuyến nghị."
+        "SAI: Nhận định (3) là bẫy tư duy sai lầm; tổ chức vẫn có nghĩa vụ báo cáo sự cố và chịu trách nhiệm nếu buông lỏng quản trị.",
+        "ĐÚNG: Cả (1), (2) và (4) đều phản ánh chính xác khung pháp lý và thực tiễn rủi ro kinh tế – xã hội của SE.",
+        "SAI: Chứa nhận định sai (3) và thiếu nhận định đúng (1) về trách nhiệm bảo vệ dữ liệu cá nhân.",
+        "SAI: Chứa nhận định sai (3) vì doanh nghiệp không mặc nhiên được miễn trừ nghĩa vụ báo cáo và bảo vệ dữ liệu."
       ]
     },
     {
       id: "c4_q65",
       level: "expert",
-      tag: "Thực tiễn",
-      question: "Hãy đánh giá phát biểu mang tính 'bẫy tư duy' sau đây: 'Một tổ chức đã áp dụng xác thực hai yếu tố (2FA bằng mã OTP gửi qua SMS) cho toàn bộ nhân viên, vì vậy tổ chức đó đã miễn nhiễm hoàn toàn với mọi cuộc tấn công Social Engineering đánh cắp tài khoản'. Nhận định phản biện nào dưới đây là sắc bén và chính xác nhất?",
+      tag: "Kinh tế - Xã hội",
+      question: "Vận dụng tư duy tổng thể của chuyên gia Bruce Schneier kết thúc bài giảng ('Công nghệ đơn lẻ không giải quyết được vấn đề bảo mật'), hãy chọn phương án ghép cặp ĐÚNG NHẤT giữa 3 nhóm rủi ro SE và 3 trụ cột phòng thủ tương ứng (Con người – Quy trình/Chính sách – Công nghệ):",
       options: [
-        "Phát biểu trên hoàn toàn đúng vì mã OTP chỉ dùng một lần nên kẻ tấn công SE không có cách nào thu thập được",
-        "Phát biểu trên chỉ sai nếu tổ chức sử dụng hệ thống mạng có dây thay vì mạng không dây",
-        "Phát biểu trên sai vì 2FA qua SMS chỉ nâng cao rào cản chứ không miễn nhiễm tuyệt đối: kẻ tấn công SE vẫn có thể lừa nạn nhân đọc trực tiếp mã OTP theo thời gian thực qua điện thoại/trang phishing giả hoặc dùng kỹ thuật đánh cắp danh tính để chiếm quyền SIM",
-        "Phát biểu trên sai vì 2FA chỉ dùng để ngăn chặn tấn công Dumpster Diving chứ không bảo vệ tài khoản đăng nhập"
+        "Mạo danh Help Desk → Cắt nhỏ giấy tờ văn phòng; Phishing Email → Tách biệt nhiệm vụ; Nhân viên nghỉ việc → Công cụ Netcraft",
+        "Tailgating vật lý → Triển khai 2FA cho VPN; Dumpster Diving → Lọc tại Mail Gateway; BEC → Bật chặn cửa sổ Pop-up trình duyệt",
+        "Help Desk → Đào tạo & mã PIN; Phishing → Lọc Mail Gateway/Endpoint & 2FA; Insider → Quyền tối thiểu, tách biệt & kiểm toán",
+        "Reverse SE → Bêu tên nhân viên vi phạm; Identity Theft → Đổi mật khẩu Wi-Fi nội bộ; Eavesdropping → Xóa toàn bộ nhật ký PBX"
       ],
       correct: 2,
-      explanation: "Bài giảng nhấn mạnh 'không có phương pháp chắc chắn nào đảm bảo an ninh tuyệt đối trước SE'. Dù 2FA rất quan trọng, kẻ tấn công vẫn có thể lừa nạn nhân cung cấp mã OTP ngay khi đăng nhập (real-time phishing/vishing) nếu con người thiếu cảnh giác.",
+      explanation: "Phòng thủ SE hiệu quả đòi hỏi đặt đúng trụ cột kiểm soát cho đúng bề mặt tấn công: quy trình/con người cho Help Desk, công nghệ nhiều lớp cho Phishing và quản trị phân quyền/kiểm toán cho Insider.",
       optionExplanations: [
-        "SAI: Kẻ tấn công có thể gọi điện hoặc dựng trang phishing theo thời gian thực để lừa nạn nhân tự nhập/đọc mã OTP ngay lập tức.",
-        "SAI: Nguy cơ bị lừa cung cấp OTP không phụ thuộc vào việc dùng mạng có dây hay không dây.",
-        "ĐÚNG: 2FA giảm mạnh rủi ro nhưng không thay thế được nhận thức con người, vì kẻ tấn công SE vẫn có thể thao túng nạn nhân chia sẻ mã OTP hoặc mạo danh chiếm quyền SIM.",
-        "SAI: 2FA phục vụ bảo vệ xác thực tài khoản số, không liên quan đến Dumpster Diving."
+        "SAI: Ghép sai hoàn toàn chức năng của từng lớp kiểm soát với bề mặt tấn công tương ứng.",
+        "SAI: 2FA cho VPN không chặn Tailgating vật lý, Mail Gateway không ngăn lục thùng rác và Pop-up blocker không giải quyết BEC.",
+        "ĐÚNG: Mọi cặp ghép đều khớp chặt chẽ giữa cơ chế tấn công và trụ cột Con người – Quy trình – Công nghệ.",
+        "SAI: Bêu tên gây phản tác dụng, đổi Wi-Fi không ngăn đánh cắp danh tính và xóa nhật ký PBX làm mất dấu vết điều tra."
       ]
     }
   ]

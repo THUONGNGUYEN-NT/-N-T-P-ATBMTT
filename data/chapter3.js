@@ -875,301 +875,301 @@ window.QUIZ_CHAPTERS.push({
     {
       id: "c3_q44",
       level: "hard",
-      tag: "Thực tiễn",
-      question: "Một nhân viên văn phòng nhận email từ địa chỉ Gmail cá nhân giả danh phòng thiết bị với tiêu đề 'De xuat mua sam CNTT' kèm tệp `.xls` và `.doc` (tình huống minh họa của VNCERT). Cách xử lý an toàn nhất theo chuẩn 4 trụ cột là gì?",
+      tag: "Lý thuyết",
+      question: "Xét hai trục phân loại phần mềm mã độc (lệ thuộc vật chủ/độc lập và tự sao/không tự sao), nhận định nào sau đây ĐÚNG?\n(1) Virus máy tính và Worm đều có khả năng tự sao, nhưng Virus cần vật chủ còn Worm chạy độc lập.\n(2) Trojan Horse và Logic Bomb đều cần nhúng vào chương trình chủ và không có khả năng tự sao.\n(3) Trap door thuộc nhóm thực thi độc lập không cần vật chủ, còn Zombie thuộc nhóm lệ thuộc ứng dụng chủ.\n(4) Trong sơ đồ phân loại chuẩn, cả Worm và Zombie đều nằm ở nhánh thực thi độc lập và có khả năng tự sao.",
       options: [
-        "Mở nhanh tệp `.xls` bằng tài khoản quản trị rồi bật chế độ cho phép macro để xem biểu mẫu trước khi hỏi lại",
-        "Chuyển tiếp ngay email kèm tệp đính kèm cho toàn bộ phòng ban để mọi người cùng kiểm tra nội dung",
-        "Tắt tạm phần mềm diệt virus để tải tệp nhanh hơn, sau đó lưu vào USB mang về máy tính cá nhân đọc",
-        "Không mở tệp đính kèm, xác minh tính hợp pháp qua điểm liên lạc/kênh chính thức; nếu cần kiểm tra thì lưu tệp và quét mã độc bằng công cụ an toàn trước"
+        "(1), (2) và (3)",
+        "(1), (3) và (4)",
+        "(1), (2) và (4)",
+        "(2), (3) và (4)"
       ],
-      correct: 3,
-      explanation: "Email giả mạo đính kèm `.xls`/`.doc` là kịch bản điển hình phát tán macro/email virus; cần xác minh nguồn gửi qua kênh chính thức và tuyệt đối không mở trực tiếp hay phát tán tiếp.",
+      correct: 2,
+      explanation: "Virus, Trojan, Logic Bomb và Trap door đều cần vật chủ; Worm và Zombie chạy độc lập. Về khả năng tự sao, nhóm tự sao gồm Virus, Worm và Zombie.",
       optionExplanations: [
-        "SAI: Mở tệp bằng tài khoản quản trị và bật macro sẽ kích hoạt mã độc với quyền cao nhất.",
-        "SAI: Chuyển tiếp cho toàn bộ phòng ban làm tăng nguy cơ lây lan nội bộ.",
-        "SAI: Tắt phần mềm diệt virus và đưa sang USB tạo thêm đường lây nhiễm chéo.",
-        "ĐÚNG: Phù hợp khuyến nghị VNCERT, chính sách quét tệp đính kèm và cơ chế điểm liên lạc xác minh cảnh báo."
+        "SAI: Nhận định (3) sai vì Trap door cần chương trình chủ, còn Zombie chạy độc lập.",
+        "SAI: Nhận định (3) đảo ngược vị trí đặc trưng thi hành của Trap door và Zombie.",
+        "ĐÚNG: Cả (1), (2) và (4) đều khớp chính xác sơ đồ phân loại hai trục của mã độc.",
+        "SAI: Thiếu nhận định đúng (1) và chọn nhầm nhận định sai (3)."
       ]
     },
     {
       id: "c3_q45",
       level: "hard",
-      tag: "Thực tiễn",
-      question: "Trong pha Phát hiện và Phân tích, quản trị viên nhận thấy đồng thời: vài nhân viên báo máy chậm, IDS cảnh báo lưu lượng bất thường và AV báo một host bị nhiễm sâu. Vì sao cần tương quan dữ liệu từ nhiều nguồn thay vì chỉ xử lý riêng máy báo cảnh báo AV?",
+      tag: "Lý thuyết",
+      question: "Khi phân tích cơ chế hoạt động của các dòng Virus máy tính kinh điển, nhận định nào sau đây là SAI?",
       options: [
-        "Vì tương quan báo cáo người dùng, nhân viên IT và công cụ bảo mật (AV, IDS, IPS) giúp xác định toàn diện phạm vi lây lan và phát hiện các máy đã nhiễm nhưng chưa có cảnh báo AV",
-        "Vì phần mềm diệt virus không bao giờ hoạt động chính xác nên cần bỏ qua hoàn toàn cảnh báo từ AV",
-        "Vì tương quan dữ liệu giúp kéo dài thời gian xử lý để mã độc tự hết hạn và biến mất",
-        "Vì chỉ cần thu thập đủ ba loại báo cáo thì hệ thống tự động giải mã dữ liệu mà không cần đội ngũ IT"
+        "Boot virus lây nhiễm vào mẫu tin khởi động 512 byte hoặc Master Boot Record (MBR) tại side 0, track 0, sector 0 của đĩa cứng",
+        "Virus ký sinh sau khi thực thi đoạn mã phá hoại Vir-code sẽ giữ vĩnh viễn quyền CPU và không trả lại quyền cho ứng dụng chủ",
+        "Virus đa phần (Multi-partite virus) tổ hợp đặc tính của virus ký sinh và boot virus, có thể lây cả tệp thực thi lẫn boot sector",
+        "Vòng đời chuẩn của virus máy tính đi qua bốn pha: không hoạt động, lan truyền, kích hoạt khi gặp điều kiện và thực thi payload"
       ],
-      correct: 0,
-      explanation: "Sâu mạng lây lan nhanh và có thể vượt qua một lớp bảo vệ đơn lẻ; tương quan dữ liệu giữa người dùng, IT và AV/IDS giúp nhìn rõ bức tranh tổng thể của sự cố.",
+      correct: 1,
+      explanation: "Virus ký sinh giành quyền CPU chạy Vir-code dựa trên Vir-data, sau đó trả lại quyền điều khiển cho ứng dụng chủ để ứng dụng chạy bình thường nhằm che mắt người dùng.",
       optionExplanations: [
-        "ĐÚNG: Tương quan đa nguồn là nguyên tắc cốt lõi của pha Phát hiện và Phân tích nhằm xác định đầy đủ hoạt động độc hại liên quan.",
-        "SAI: Không bỏ qua cảnh báo AV mà cần kết hợp AV với IDS, nhật ký và báo cáo người dùng.",
-        "SAI: Chậm trễ xử lý khiến sâu mạng lây lan rộng và tăng thiệt hại.",
-        "SAI: Tương quan dữ liệu phục vụ phân tích để đội ngũ kỹ thuật hành động, không tự giải mã hệ thống."
+        "SAI: Đây là mô tả đúng về vị trí lây nhiễm của Boot virus trên tổ chức đĩa.",
+        "ĐÚNG: Nhận định này sai vì virus ký sinh trả lại quyền CPU cho ứng dụng chủ sau khi chạy mã độc.",
+        "SAI: Đây là định nghĩa chính xác của virus đa phần (Multi-partite virus).",
+        "SAI: Đây là đúng bốn pha hoạt động cơ bản của virus máy tính."
       ]
     },
     {
       id: "c3_q46",
       level: "hard",
       tag: "Lý thuyết",
-      question: "Một Trojan sau khi xâm nhập đã tạo ra dịch vụ Windows mang tên gần giống dịch vụ hệ thống chuẩn và kết hợp kỹ thuật Rootkit khóa registry nhằm ẩn tiến trình độc hại. Biện pháp kỹ thuật nào phù hợp nhất để phát hiện dấu hiệu này?",
+      question: "Một mẫu virus sau khi xâm nhập đã bám trụ liên tục trong RAM để lây sang mọi tệp thực thi mới mở, đồng thời chặn lời gọi đọc hệ thống để trả về kích thước tệp gốc khi phần mềm diệt virus quét. Đây là sự kết hợp của cặp kỹ thuật nào?",
       options: [
-        "Chỉ nhìn biểu tượng ứng dụng trên màn hình nền Desktop để kiểm tra xem có trò chơi lạ hay không",
-        "Sử dụng các công cụ chuyên dụng giám sát dịch vụ, tiến trình sâu và so sánh registry như SrvMan, Process Hacker kết hợp regshot thay vì chỉ dựa vào AV thông thường",
-        "Thay đổi độ phân giải màn hình và xóa lịch sử duyệt web trong trình duyệt",
-        "Chỉ khởi động lại bộ định tuyến Wi-Fi mà không kiểm tra hệ điều hành trên máy trạm"
+        "Virus thường trú bộ nhớ kết hợp với kỹ thuật virus lén lút (Stealth)",
+        "Virus đa hình (Polymorphic) kết hợp với kỹ thuật virus đa phần (Multi-partite)",
+        "Virus ký sinh tệp tin kết hợp với kỹ thuật virus macro trong tài liệu văn phòng",
+        "Virus khởi động (Boot sector) kết hợp với kỹ thuật cửa sập ứng dụng (Trap door)"
       ],
-      correct: 1,
-      explanation: "Trojan giả danh dịch vụ và dùng kỹ thuật rootkit che giấu thường vượt qua quan sát bề mặt hoặc AV cơ bản, nên cần công cụ chuyên dụng như SrvMan, Process Hacker và regshot.",
+      correct: 0,
+      explanation: "Virus thường trú bộ nhớ (Memory-resident) nằm lại trong RAM để lây liên tục, còn virus lén lút (Stealth) can thiệp lời gọi hệ thống để che giấu dấu vết thay đổi trước phần mềm diệt virus.",
       optionExplanations: [
-        "SAI: Trojan và Rootkit chạy ẩn dưới dạng dịch vụ, không hiển thị biểu tượng rõ ràng trên Desktop.",
-        "ĐÚNG: SrvMan, Process Hacker chuyên phát hiện dịch vụ/tiến trình ẩn, còn regshot theo dõi thay đổi registry.",
-        "SAI: Xóa lịch sử trình duyệt không tác động tới dịch vụ hệ thống và registry.",
-        "SAI: Khởi động lại router không loại bỏ dịch vụ độc hại nằm trên hệ điều hành máy trạm."
+        "ĐÚNG: Phản ánh chính xác hai cơ chế cư trú trong RAM và đánh lừa quá trình quét tệp.",
+        "SAI: Đa hình biến đổi cấu trúc mã để né chữ ký, còn đa phần lây cả tệp và boot sector.",
+        "SAI: Virus macro nhắm vào tệp dữ liệu văn phòng, không đặc trưng bởi kỹ thuật chặn lời gọi đọc.",
+        "SAI: Boot virus nhắm vào MBR và Trap door là lối vào bí mật trong mã chương trình."
       ]
     },
     {
       id: "c3_q47",
       level: "hard",
       tag: "Thực tiễn",
-      question: "Hệ thống mạng doanh nghiệp đột ngột phát sinh lưu lượng cực lớn nghi do Network service worm lây lan qua một dịch vụ mạng cụ thể, đồng thời máy chủ DNS xuất hiện truy vấn bất thường. Lớp phòng vệ mạng nào phù hợp nhất để chặn đứng tình huống này?",
+      question: "Một nhân viên nhận email đáng ngờ có tệp đính kèm nhưng chưa hề nhấn mở tệp, song máy trạm vẫn bị kích hoạt mã độc ngay khi xem trước nội dung thư trên phần mềm đọc email cũ. Cơ chế kỹ thuật nào giải thích chính xác nhất hiện tượng này?",
       options: [
-        "Chỉ gỡ bỏ phông chữ trong Microsoft Word trên các máy kế toán",
-        "Chỉ yêu cầu nhân viên chặn quảng cáo pop-up trên trình duyệt cá nhân",
-        "Kết hợp hệ thống IPS (bảo vệ DNS, phát hiện hành vi và chặn lưu lượng lớn từ worm) cùng cấu hình Bộ định tuyến và Tường lửa lọc dịch vụ/IP độc hại",
-        "Chỉ đổi mật khẩu màn hình khóa của máy chiếu phòng họp"
+        "Boot virus đã tự động ghi đè lên mẫu tin khởi động 512 byte ngay khi máy chủ thư đồng bộ hộp thư đến",
+        "Network service worm khai thác trực tiếp lỗ hổng dịch vụ DNS thông qua địa chỉ người gửi trong tiêu đề thư",
+        "Virus ký sinh đã tự biên dịch mã nhị phân tệp .exe từ phần chữ ký văn bản thuần túy của bức thư điện tử",
+        "Email virus kích hoạt ngay lúc xem thư do ứng dụng email đang bật tính năng thực thi kịch bản (script)"
       ],
-      correct: 2,
-      explanation: "IPS giúp bảo vệ thành phần ngoài tầm AV như DNS và chặn lưu lượng bất thường do worm; Router và Firewall lọc đầu vào/đầu ra, chặn dịch vụ bị lợi dụng và IP độc hại.",
+      correct: 3,
+      explanation: "Ngoài lây qua tệp đính kèm chứa macro (như Melissa), Email virus có thể kích hoạt ngay khi người dùng xem thư nếu phần mềm đọc email hỗ trợ và đang bật tính năng chạy kịch bản.",
       optionExplanations: [
-        "SAI: Phông chữ Word không liên quan tới lưu lượng worm và máy chủ DNS.",
-        "SAI: Chặn pop-up trình duyệt không chặn được sâu dịch vụ mạng ở tầng hệ thống.",
-        "ĐÚNG: Phối hợp đúng thế mạnh của IPS, Bộ định tuyến và Tường lửa theo trụ cột Loại bỏ nguy cơ.",
-        "SAI: Máy chiếu không liên quan tới lưu lượng mạng và máy chủ DNS."
+        "SAI: Boot virus không thể tự ghi đè MBR chỉ thông qua thao tác xem trước nội dung email.",
+        "SAI: Network service worm lây qua lỗ hổng dịch vụ mạng, không kích hoạt từ thao tác xem thư.",
+        "SAI: Văn bản thuần túy không thể tự biên dịch thành tệp thực thi .exe nếu không có lỗi/script.",
+        "ĐÚNG: Tính năng kịch bản (script) trong email client là nguyên nhân khiến email virus chạy ngay khi xem thư."
       ]
     },
     {
       id: "c3_q48",
       level: "hard",
-      tag: "Thực tiễn",
-      question: "Quản trị viên cần rà soát nhanh một máy trạm nghi nhiễm mã độc trên 4 khía cạnh: (1) kết nối cổng lạ, (2) ứng dụng tự chạy lúc khởi động, (3) tệp hệ thống bị sửa đổi, và (4) lưu lượng mạng bất thường. Bộ 4 công cụ nào khớp đúng lần lượt 4 khía cạnh đó?",
+      tag: "Lý thuyết",
+      question: "Khi so sánh hai nhóm Sâu máy tính (Worm) phổ biến và đặc tính lây lan của chúng so với Virus, nhận định nào sau đây KHÔNG đúng?",
       options: [
-        "WinMD5 → Capsa → TCPView → Autorun",
-        "Driverview → regshot → SrvMan → Task Manager",
-        "Sigverif → netstat → Starter → Driverview",
-        "TCPView → Autorun → WinMD5 → Capsa NetworkAnalyzer"
+        "Sâu máy tính thực thi độc lập không cần tệp chủ nên các trình quét virus ký sinh truyền thống gặp nhiều hạn chế khi xử lý",
+        "Mass Mailing worm chủ yếu lây qua lỗ hổng dịch vụ mạng tầng giao vận mà không sử dụng thư điện tử hay tệp đính kèm",
+        "Network service worm khai thác trực tiếp các lỗ hổng trên dịch vụ mạng đang lắng nghe để tự nhân bản sang máy đích",
+        "Ngoài việc gây tắc nghẽn băng thông mạng, sâu máy tính còn có thể xóa tệp tin, mở cửa hậu hoặc thả thêm phần mềm gián điệp"
       ],
-      correct: 3,
-      explanation: "Ánh xạ chuẩn: (1) cổng lạ dùng TCPView/netstat/currport; (2) tự khởi động dùng Autorun/Starter; (3) toàn vẹn tệp dùng WinMD5/Tripwire/Sigverif; (4) lưu lượng mạng dùng Capsa NetworkAnalyzer.",
+      correct: 1,
+      explanation: "Mass Mailing worm phát tán hàng loạt thông qua email (thường lợi dụng sổ địa chỉ và tệp đính kèm/liên kết), trong khi khai thác lỗ hổng dịch vụ mạng là đặc trưng của Network service worm.",
       optionExplanations: [
-        "SAI: Bị xáo trộn hoàn toàn thứ tự chức năng của 4 công cụ.",
-        "SAI: Bốn công cụ này lần lượt dùng cho driver, registry, dịch vụ và tiến trình.",
-        "SAI: Xếp sai vị trí giữa kiểm tra toàn vẹn tệp, cổng mạng và driver.",
-        "ĐÚNG: Khớp chính xác từng công cụ với 4 khía cạnh rà soát theo thứ tự đề bài."
+        "SAI: Đây là nhận định đúng về tính độc lập của Worm và hạn chế của trình quét virus tệp truyền thống.",
+        "ĐÚNG: Nhận định này sai vì đã đánh tráo bản chất giữa Mass Mailing worm và Network service worm.",
+        "SAI: Đây là mô tả chính xác về cơ chế phát tán của Network service worm.",
+        "SAI: Worm thực tế vừa gây hao tốn băng thông vừa thường mang payload phá hoại hoặc cài thêm mã độc."
       ]
     },
     {
       id: "c3_q49",
       level: "hard",
-      tag: "Kinh tế - Xã hội",
-      question: "Khi một doanh nghiệp bị Ransomware mã hóa dữ liệu và đòi tiền chuộc bằng tiền mã hóa, vì sao các chuyên gia an ninh và cơ quan chức năng thường khuyến cáo KHÔNG nên vội trả tiền chuộc?",
+      tag: "Thực tiễn",
+      question: "Phân tích máy trạm bị nhiễm Trojan cho thấy tiến trình độc hại không phá hủy tệp tin hay gửi lưu lượng làm nghẽn mạng, mà mở cổng trong dải 0–65535 để kẻ tấn công mượn địa chỉ IP máy nạn nhân làm trung gian tấn công hệ thống thứ ba. Đây là loại Trojan nào?",
       options: [
-        "Vì trả tiền không đảm bảo kẻ tấn công sẽ giao khóa giải mã hiệu quả, đồng thời tiếp tay tài chính cho tội phạm và khiến doanh nghiệp thành mục tiêu bị tống tiền lặp lại",
-        "Vì mọi loại Ransomware đều tự động trả lại dữ liệu nguyên vẹn sau đúng 24 giờ dù không sao lưu",
-        "Vì trả tiền chuộc sẽ tự động vá toàn bộ lỗ hổng bảo mật trên máy chủ doanh nghiệp",
-        "Vì Ransomware chỉ khóa giao diện màn hình chứ không bao giờ mã hóa dữ liệu thật"
+        "Trojan Proxy nhằm biến máy tính nạn nhân thành trạm trung gian che giấu nguồn tấn công",
+        "Trojan truy cập từ xa nhằm chiếm toàn quyền điều khiển giao diện và tệp tin trên máy đích",
+        "Trojan gửi dữ liệu nhằm thu thập thông tin đăng nhập, mật khẩu và tài khoản ngân hàng gửi về",
+        "Trojan vô hiệu hóa phần mềm an ninh nhằm tắt tường lửa và trình diệt virus trên máy trạm"
       ],
       correct: 0,
-      explanation: "Tài liệu lưu ý rằng với một số ransomware, trả tiền chuộc vẫn không gỡ bỏ được hạn chế; về kinh tế – xã hội, việc trả tiền còn tài trợ cho hệ sinh thái tội phạm và làm tăng nguy cơ bị nhắm lại.",
+      explanation: "Trong 7 loại Trojan chuẩn, Trojan Proxy biến máy nạn nhân thành máy chủ proxy trung gian để kẻ tấn công chuyển tiếp lưu lượng và ẩn danh khi xâm nhập mục tiêu khác.",
       optionExplanations: [
-        "ĐÚNG: Phản ánh đúng cả rủi ro kỹ thuật (không chắc giải mã được) lẫn hệ lụy kinh tế – xã hội khi trả tiền chuộc.",
-        "SAI: Ransomware không tự giải mã miễn phí sau 24 giờ; nhiều biến thể còn đe dọa hủy khóa khi hết giờ.",
-        "SAI: Trả tiền không khắc phục lỗ hổng ban đầu giúp kẻ tấn công xâm nhập.",
-        "SAI: Chỉ một số biến thể giả mạo không mã hóa thật, đa số Ransomware hiện đại mã hóa dữ liệu rất mạnh."
+        "ĐÚNG: Khớp hoàn toàn với hành vi mở cổng và mượn IP nạn nhân làm cầu nối trung gian.",
+        "SAI: Trojan truy cập từ xa (RAT) tập trung điều khiển trực tiếp máy nạn nhân chứ không chuyên chuyển tiếp ẩn danh.",
+        "SAI: Trojan gửi dữ liệu (như Zeus, Clampi) chuyên đánh cắp thông tin nhạy cảm gửi ra ngoài.",
+        "SAI: Trojan tắt phần mềm an ninh tập trung vô hiệu hóa AV/Firewall để mở đường cho mã độc khác."
       ]
     },
     {
       id: "c3_q50",
       level: "hard",
-      tag: "Kinh tế - Xã hội",
-      question: "Mô hình kinh tế 'Ransomware-as-a-Service' (RaaS – Mã độc tống tiền như một dịch vụ) làm gia tăng rủi ro xã hội như thế nào?",
+      tag: "Lý thuyết",
+      question: "Xét các nhận định sau về cơ chế hoạt động và phòng chống Rootkit:\n(1) Mục đích cốt lõi của Rootkit là giành quyền kiểm soát mức cao nhất (root) và che giấu sự tồn tại của nó.\n(2) Rootkit có thể can thiệp sâu ở tầng nhân hệ điều hành (kernel) hoặc cài đặt dưới dạng trình điều khiển thiết bị (driver).\n(3) Rootkit kỹ thuật máy ảo hoạt động như lớp quản trị ảo hóa bên dưới và nạp toàn bộ hệ điều hành nạn nhân vào máy ảo.\n(4) Phần mềm diệt virus chạy bên trong hệ điều hành bị nhiễm luôn phát hiện triệt để được Rootkit kỹ thuật máy ảo.",
       options: [
-        "Giúp các doanh nghiệp nhỏ thuê dịch vụ sao lưu đám mây hợp pháp với giá rẻ hơn",
-        "Hạ thấp rào cản kỹ thuật nhờ phân công lao động giữa nhóm viết mã độc và các 'đối tác' phát tán ăn chia tiền chuộc, khiến quy mô tấn công bùng nổ",
-        "Giảm số lượng tấn công mạng vì chỉ các lập trình viên cấp cao mới có thể mua phần mềm",
-        "Buộc tội phạm mạng phải đăng ký kinh doanh và nộp thuế theo quy định thương mại điện tử"
+        "(1), (2) và (4)",
+        "(1), (3) và (4)",
+        "(2), (3) và (4)",
+        "(1), (2) và (3)"
       ],
-      correct: 1,
-      explanation: "RaaS thương mại hóa mã độc tống tiền theo mô hình chia sẻ doanh thu, giúp cả những kẻ thiếu kỹ năng lập trình sâu vẫn có thể triển khai tấn công trên diện rộng.",
+      correct: 3,
+      explanation: "Rootkit chiếm quyền mức cao nhất ở tầng kernel, driver hoặc hypervisor (máy ảo). Khi OS bị nạp vào máy ảo do Rootkit kiểm soát, AV chạy bên trong OS đó không nhìn thấy lớp bên dưới.",
       optionExplanations: [
-        "SAI: RaaS là mô hình tội phạm mạng bất hợp pháp, không phải dịch vụ sao lưu.",
-        "ĐÚNG: Phân công lao động và chia lợi nhuận trong RaaS hạ thấp rào cản kỹ thuật và làm bùng phát sự cố toàn cầu.",
-        "SAI: Thực tế RaaS làm tăng mạnh số lượng kẻ tấn công và số vụ việc.",
-        "SAI: RaaS hoạt động ngầm trên chợ đen, hoàn toàn phi pháp."
+        "SAI: Nhận định (4) sai vì AV chạy trong OS bị Rootkit máy ảo bao bọc sẽ bị mù trước lớp quản trị bên dưới.",
+        "SAI: Thiếu nhận định đúng (2) và bao gồm nhận định sai (4).",
+        "SAI: Thiếu nhận định đúng (1) và bao gồm nhận định sai (4).",
+        "ĐÚNG: Cả ba nhận định (1), (2) và (3) đều mô tả chuẩn xác bản chất và các tầng triển khai của Rootkit."
       ]
     },
     {
       id: "c3_q51",
       level: "hard",
-      tag: "Kinh tế - Xã hội",
-      question: "Khi một bệnh viện lớn hoặc đơn vị vận hành hạ tầng thiết yếu bị Ransomware mã hóa dữ liệu, tác động nghiêm trọng vượt ra ngoài thiệt hại CNTT thuần túy là gì?",
+      tag: "Thực tiễn",
+      question: "Đội ứng phó nghi ngờ mã độc đã nạp một trình điều khiển thiết bị (driver) không tin cậy, sửa đổi khóa Registry và thiết lập mục tự chạy khi khởi động Windows. Bộ công cụ nào trong 11 phương pháp nhận biết khớp chính xác nhất với ba dấu hiệu trên?",
       options: [
-        "Chỉ làm chậm tốc độ tải hình nền trên trang web giới thiệu của bệnh viện",
-        "Chỉ ảnh hưởng tới bộ phận tiếp thị và không tác động đến hoạt động chuyên môn",
-        "Gây gián đoạn cấp cứu, đình trệ hồ sơ bệnh án, đứt gãy chuỗi cung ứng dịch vụ thiết yếu và đe dọa trực tiếp an toàn tính mạng, ổn định xã hội",
-        "Làm tăng năng suất khám chữa bệnh vì nhân viên quay lại ghi chép thủ công nhanh hơn"
+        "TCPView để rà soát driver, currport để kiểm tra khóa Registry và Capsa để quét mục tự khởi động",
+        "WinMD5 để rà soát driver, Tripwire để kiểm tra khóa Registry và Sigverif để quét mục tự khởi động",
+        "Driverview để rà soát driver, regshot để so sánh thay đổi Registry và Autorun để quét mục tự khởi động",
+        "SrvMan để rà soát driver, netstat để so sánh thay đổi Registry và Task Manager để quét mục tự khởi động"
       ],
       correct: 2,
-      explanation: "Ransomware tấn công bệnh viện, ngân hàng hay năng lượng không chỉ gây mất dữ liệu mà còn làm tê liệt dịch vụ thiết yếu, gây hiệu ứng domino lên chuỗi cung ứng và an sinh xã hội.",
+      explanation: "Trong 11 phương pháp nhận biết mã độc: Driverview/Driverscanner kiểm tra driver, regshot so sánh ảnh chụp Registry, và Autorun/Starter rà soát chương trình tự khởi động.",
       optionExplanations: [
-        "SAI: Tác động nghiêm trọng hơn rất nhiều so với giao diện trang web thông tin.",
-        "SAI: Hệ thống lõi phục vụ khám chữa bệnh và điều hành trực tiếp bị tê liệt.",
-        "ĐÚNG: Nêu đúng hệ lụy dây chuyền về vận hành, chuỗi cung ứng và an toàn xã hội.",
-        "SAI: Chuyển đột ngột sang quy trình thủ công gây ùn tắc, sai sót và chậm trễ cấp cứu."
+        "SAI: TCPView/currport dùng để quét cổng mở, còn Capsa dùng phân tích lưu lượng mạng.",
+        "SAI: WinMD5, Tripwire và Sigverif đều là nhóm công cụ kiểm tra tính toàn vẹn tệp tin, thư mục.",
+        "ĐÚNG: Ánh xạ chính xác từng công cụ với ba hạng mục driver, Registry và chương trình khởi động.",
+        "SAI: SrvMan kiểm tra dịch vụ hệ thống, netstat xem cổng mạng và Task Manager xem tiến trình."
       ]
     },
     {
       id: "c3_q52",
       level: "hard",
-      tag: "Kinh tế - Xã hội",
-      question: "Các Trojan tài chính như Zeus hay Clampi gây ra hệ lụy kinh tế – xã hội nào nghiêm trọng nhất đối với hệ sinh thái ngân hàng số và thương mại điện tử?",
+      tag: "Lý thuyết",
+      question: "Trong danh mục 11 phương pháp và công cụ nhận biết hệ thống bị nhiễm mã độc, ghép cặp nào sau đây là SAI giữa công cụ và mục đích kiểm tra?",
       options: [
-        "Chỉ làm tăng dung lượng trống trên máy chủ của ngân hàng",
-        "Giúp người dùng thanh toán nhanh hơn bằng cách bỏ qua bước xác thực",
-        "Chỉ làm lỗi phông chữ trên hóa đơn điện tử mà không gây thất thoát tiền",
-        "Đánh cắp thông tin đăng nhập và dữ liệu tài khoản gây thất thoát tài chính trực tiếp, phát sinh chi phí bồi hoàn và làm suy giảm niềm tin người tiêu dùng vào giao dịch trực tuyến"
+        "SrvMan và Process Hacker — giám sát các dịch vụ hệ thống đáng ngờ hoặc giả danh dịch vụ chuẩn của Windows",
+        "Tripwire, Sigverif và WinMD5 — kiểm tra tính toàn vẹn và phát hiện sửa đổi trái phép ở tệp tin, thư mục",
+        "Capsa NetworkAnalyzer — chụp và so sánh các thay đổi bất thường trong hệ thống khóa của Windows Registry",
+        "netstat, currport và TCPView — rà soát các cổng mạng đang mở và kết nối bất thường do Trojan thiết lập"
       ],
-      correct: 3,
-      explanation: "Trojan gửi dữ liệu và đánh cắp thông tin ngân hàng như Zeus, Clampi không chỉ gây mất tiền trực tiếp mà còn xói mòn niềm tin xã hội đối với thương mại điện tử.",
+      correct: 2,
+      explanation: "Capsa NetworkAnalyzer là công cụ theo dõi, phân tích hoạt động và lưu lượng mạng đáng ngờ; công cụ dùng để so sánh thay đổi Registry là regshot.",
       optionExplanations: [
-        "SAI: Trojan tài chính ăn cắp dữ liệu, không giải phóng tài nguyên máy chủ.",
-        "SAI: Bỏ qua xác thực tạo lỗ hổng bị chiếm đoạt tiền, không phải lợi ích.",
-        "SAI: Mục tiêu chính của Zeus/Clampi là chiếm đoạt tài sản tài chính.",
-        "ĐÚNG: Nêu đầy đủ tác động trực tiếp (thất thoát tiền) và gián tiếp (niềm tin thị trường)."
+        "SAI: Đây là ghép cặp đúng cho phương pháp giám sát dịch vụ hệ thống đáng ngờ.",
+        "SAI: Đây là ghép cặp đúng cho phương pháp kiểm tra tính toàn vẹn tệp và thư mục.",
+        "ĐÚNG: Ghép cặp này sai vì Capsa dùng phân tích lưu lượng mạng, không phải quét Registry.",
+        "SAI: Đây là ghép cặp đúng cho phương pháp quét cổng mở đáng ngờ trên máy trạm."
       ]
     },
     {
       id: "c3_q53",
       level: "hard",
-      tag: "Kinh tế - Xã hội",
-      question: "Tình trạng nhiều máy tính cá nhân và thiết bị doanh nghiệp tại Việt Nam bị nhiễm mã độc tham gia mạng Botnet phát tán Spam/DDoS gây ra tổn thất kinh tế nào?",
+      tag: "Thực tiễn",
+      question: "Mạng nội bộ doanh nghiệp đột ngột phát sinh lưu lượng khổng lồ nghi do Network service worm lây lan kèm các truy vấn bất thường vào máy chủ DNS, trong khi phần mềm diệt virus chưa cập nhật chữ ký mới. Lớp phòng vệ nào giữ vai trò trực tiếp nhất để chặn tình huống này?",
       options: [
-        "Lãng phí băng thông Internet, tăng chi phí vận hành/xử lý sự cố, và khiến dải IP doanh nghiệp rơi vào danh sách đen (blacklist) làm gián đoạn email giao dịch với đối tác quốc tế",
-        "Giúp tăng thứ hạng tìm kiếm của website doanh nghiệp trên các công cụ tìm kiếm toàn cầu",
-        "Giảm hóa đơn tiền điện và kéo dài tuổi thọ ổ cứng của máy trạm nhân viên",
-        "Miễn trừ trách nhiệm bảo mật cho doanh nghiệp khi giao dịch thương mại điện tử"
+        "Hệ thống ngăn chặn xâm nhập (IPS) phân tích giao thức, bảo vệ dịch vụ ngoài tầm AV như DNS và chặn lưu lượng lớn",
+        "Phần mềm diệt virus (AV) trên máy trạm thực hiện quét chữ ký tĩnh đối với các tệp tin thực thi đang lưu trên ổ đĩa cứng",
+        "Cấu hình ứng dụng trình duyệt web tăng cường bộ lọc nội dung, hạn chế cookie bên thứ ba và chặn cửa sổ quảng cáo pop-up",
+        "Công cụ kiểm tra tính toàn vẹn tệp tin (Tripwire/WinMD5) chạy định kỳ trên các thư mục văn bản dùng chung của phòng ban"
       ],
       correct: 0,
-      explanation: "Botnet tiêu tốn băng thông, làm quá tải hệ thống và khiến IP gửi thư bị đưa vào blacklist quốc tế, ảnh hưởng trực tiếp đến giao thương và uy tín doanh nghiệp Việt Nam.",
+      explanation: "IPS bổ sung cho AV nhờ phân tích mạng và giao thức để chặn mối đe dọa chưa biết chữ ký, bảo vệ thành phần ngoài phạm vi AV (như DNS) và ngăn lưu lượng lớn từ worm.",
       optionExplanations: [
-        "ĐÚNG: Phản ánh sát thực tế tổn thất băng thông, chi phí khắc phục và hệ lụy blacklist IP tại Việt Nam.",
-        "SAI: Phát tán spam và mã độc khiến tên miền/IP bị đánh giá xấu, giảm uy tín trực tuyến.",
-        "SAI: Máy chạy bot liên tục làm tăng tiêu thụ điện và hao mòn phần cứng.",
-        "SAI: Doanh nghiệp vẫn chịu tổn thất thương mại và trách nhiệm tuân thủ pháp luật."
+        "ĐÚNG: Phản ánh chính xác thế mạnh của IPS trong trụ cột Loại bỏ các nguy cơ.",
+        "SAI: Quét chữ ký tĩnh của AV không phát hiện được biến thể mới chưa có mẫu và không trực tiếp lọc lưu lượng DNS.",
+        "SAI: Cấu hình trình duyệt web không chặn được sâu dịch vụ mạng ở tầng giao vận và dịch vụ DNS.",
+        "SAI: Kiểm tra toàn vẹn tệp chỉ phát hiện tệp đã bị thay đổi chứ không ngăn chặn lưu lượng mạng đang bùng phát."
       ]
     },
     {
       id: "c3_q54",
       level: "hard",
-      tag: "Thực tiễn",
-      question: "Theo cảnh báo lừa đảo mạng xã hội của VNCERT (đánh vào tâm lý tò mò như '10 người hay lén lút vào tường bạn' hoặc sao chép mã dán vào Console trình duyệt), vì sao các giải pháp kỹ thuật đơn thuần vẫn có thể bị vượt qua nếu thiếu đào tạo nhận thức người dùng?",
+      tag: "Lý thuyết",
+      question: "Trong giải pháp tổng thể phòng chống mã độc, nhận định nào phân biệt ĐÚNG vai trò của Bộ định tuyến (Router), Tường lửa trên host (Host Firewall) và Cấp quyền tối thiểu (Least Privilege)?",
       options: [
-        "Vì phần mềm diệt virus không thể chạy trên máy tính có kết nối Facebook",
-        "Vì kẻ tấn công thao túng tâm lý khiến chính người dùng tự nguyện nhấp liên kết độc hại hoặc tự chạy mã trong phiên đăng nhập hợp lệ của mình",
-        "Vì tường lửa luôn bị vô hiệu hóa mỗi khi người dùng mở mạng xã hội",
-        "Vì mọi trang mạng xã hội đều tự động cấp quyền root hệ điều hành cho người dùng"
+        "Router kiểm tra chữ ký tệp đính kèm email; Host Firewall vá lỗ hổng hệ điều hành; Least Privilege lọc lưu lượng truy vấn máy chủ DNS",
+        "Router đứng trước tường lửa lọc worm dịch vụ mạng; Host Firewall chặn gửi email hàng loạt; Least Privilege ngăn mã độc chiếm quyền quản trị",
+        "Router lưu trữ bản sao lưu ngoại tuyến chống Ransomware; Host Firewall thay thế phần mềm diệt virus; Least Privilege tự động cập nhật bản vá ứng dụng",
+        "Router thực thi chính sách quét USB đầu cuối; Host Firewall so sánh thay đổi khóa Registry; Least Privilege chặn lưu lượng DDoS từ Botnet bên ngoài"
       ],
       correct: 1,
-      explanation: "Tấn công đánh vào sự tò mò khiến nạn nhân tự thực hiện hành động độc hại trong chính phiên làm việc hợp lệ, nên nhận thức người dùng là tuyến phòng thủ không thể thiếu.",
+      explanation: "Router lọc sơ bộ trước tường lửa để chặn worm qua dịch vụ mạng; Host Firewall kiểm soát kết nối ra từ máy trạm (như ngăn mass mailing); Least Privilege giới hạn quyền hạn để mã độc không thể cài đặt sâu.",
       optionExplanations: [
-        "SAI: Phần mềm diệt virus vẫn hoạt động bình thường khi máy truy cập mạng xã hội.",
-        "ĐÚNG: Sự tự nguyện thao tác do bị thao túng tâm lý giúp kẻ tấn công lách qua nhiều lớp kiểm soát kỹ thuật.",
-        "SAI: Tường lửa không tự tắt khi mở mạng xã hội.",
-        "SAI: Trình duyệt không cấp quyền root hệ điều hành cho mạng xã hội."
+        "SAI: Gán sai chức năng quét email, vá lỗi HĐH và lọc DNS cho ba lớp kiểm soát trên.",
+        "ĐÚNG: Xác định chuẩn vị trí và chức năng bổ trợ của Router, Host Firewall và Least Privilege.",
+        "SAI: Ba lớp kiểm soát này không đảm nhận vai trò sao lưu ngoại tuyến hay tự động cập nhật bản vá.",
+        "SAI: Quét USB, so sánh Registry và chặn DDoS biên không phải chức năng tương ứng của ba thành phần này."
       ]
     },
     {
       id: "c3_q55",
       level: "hard",
       tag: "Thực tiễn",
-      question: "Trong một sự cố mã độc quy mô lớn, bản cập nhật AV hiện tại chưa nhận diện được biến thể mới. Ở pha Ngăn chặn (Containment), đội ứng phó cần lưu ý điều gì khi triển khai công cụ thay thế và vô hiệu hóa dịch vụ?",
+      question: "Tại một chi nhánh, chỉ 1 máy trạm hiện cảnh báo AV về sâu mạng, nhưng nhiều nhân viên báo mạng chậm và IDS ghi nhận lưu lượng quét cổng tăng đột biến từ 5 địa chỉ IP nội bộ khác. Nguyên tắc xử lý đúng nhất trong pha Phát hiện và Phân tích là gì?",
       options: [
-        "Ngồi chờ hãng diệt virus cập nhật chữ ký sau vài ngày rồi mới cô lập mạng",
-        "Tắt ngay toàn bộ máy chủ cốt lõi mà không cần đánh giá ảnh hưởng kinh doanh hay thông báo quản lý",
-        "Chủ động dùng các công cụ bảo mật khác (lọc email, IPS, hạn chế kết nối mạng) và trước khi đóng/khóa dịch vụ bị lợi dụng phải hiểu rõ hậu quả đối với hệ thống",
-        "Yêu cầu toàn bộ người dùng tự cài các phần mềm dọn dẹp không rõ nguồn gốc từ Internet"
+        "Tập trung cô lập và quét lại riêng máy trạm có cảnh báo AV nhằm hạn chế ảnh hưởng đến công việc của 5 máy trạm còn lại",
+        "Tạm tắt các quy tắc phát hiện của IDS để giải phóng tài nguyên xử lý mạng trước khi kiểm tra nhật ký trên từng máy trạm",
+        "Chuyển ngay sang pha Khôi phục để khởi động lại bộ định tuyến chi nhánh rồi chờ bản cập nhật chữ ký mới từ hãng diệt virus",
+        "Tương quan dữ liệu từ báo cáo người dùng, nhân viên IT và các công cụ AV/IDS để xác định đầy đủ phạm vi hệ thống đã lây nhiễm"
       ],
-      correct: 2,
-      explanation: "Tài liệu nhấn mạnh: khi AV chưa nhận diện được mã độc lớn, phải sẵn sàng dùng công cụ bảo mật khác; khi vô hiệu hóa dịch vụ để ngăn chặn, cần đánh giá rõ hậu quả vận hành.",
+      correct: 3,
+      explanation: "Pha Phát hiện và Phân tích yêu cầu tương quan thông tin đa nguồn (người dùng, IT, AV, IDS/IPS) để nhận diện toàn bộ phạm vi sự cố, tránh bỏ sót máy đã nhiễm nhưng chưa kích hoạt cảnh báo AV.",
       optionExplanations: [
-        "SAI: Chờ đợi thụ động khiến mã độc lây lan diện rộng và gây thiệt hại nặng.",
-        "SAI: Đóng dịch vụ không đánh giá hậu quả có thể gây gián đoạn kinh doanh nghiêm trọng hơn cần thiết.",
-        "ĐÚNG: Kết hợp đúng tinh thần chủ động công cụ thay thế và đánh giá tác động khi khóa dịch vụ trong Containment.",
-        "SAI: Tải phần mềm không rõ nguồn gốc dễ đưa thêm Trojan/Spyware vào hệ thống."
+        "SAI: Bỏ qua 5 địa chỉ IP đang quét cổng bất thường sẽ khiến sâu mạng tiếp tục lây lan trong chi nhánh.",
+        "SAI: Tắt IDS làm mất khả năng giám sát diễn biến tấn công và phạm vi phát tán của sâu.",
+        "SAI: Không thể nhảy cóc sang pha Khôi phục khi chưa phân tích, ngăn chặn và loại bỏ mã độc.",
+        "ĐÚNG: Tương quan đa nguồn là nguyên tắc cốt lõi giúp xác định chính xác phạm vi lây lan thực tế."
       ]
     },
     {
       id: "c3_q56",
       level: "hard",
-      tag: "Lý thuyết",
-      question: "Vì sao trong pha Loại bỏ (Eradication) và Khôi phục (Recovery), tổ chức có thể phải chuẩn bị kế hoạch kéo dài nhiều tuần và chỉ gỡ bỏ biện pháp ngăn chặn tạm thời vào thời điểm thích hợp?",
+      tag: "Thực tiễn",
+      question: "Trong pha Ngăn chặn (Containment) trước một sự cố mã độc lan nhanh mà phần mềm diệt virus hiện tại chưa có chữ ký nhận diện, hành động nào sau đây KHÔNG phù hợp với nguyên tắc ứng phó?",
       options: [
-        "Vì phần mềm diệt virus chỉ cho phép quét tối đa một tệp tin mỗi ngày",
-        "Vì nhân viên IT muốn kéo dài thời gian nghỉ làm việc của doanh nghiệp",
-        "Vì quy định pháp luật cấm doanh nghiệp khôi phục dữ liệu trong vòng 30 ngày",
-        "Vì cần dùng đồng thời nhiều biện pháp để loại bỏ triệt để, cấu hình lại HĐH/ứng dụng, khôi phục từ nguồn sạch và chắc chắn không còn tái nhiễm trước khi mở lại dịch vụ/kết nối"
+        "Ngắt khẩn cấp mọi dịch vụ mạng cốt lõi của tổ chức mà không cần đánh giá trước tác động vận hành hay thông báo phối hợp",
+        "Sử dụng chủ động các công cụ bảo mật thay thế như bộ lọc email, quy tắc IPS và tường lửa để chặn kênh phát tán của mã độc",
+        "Hướng dẫn người dùng thực hiện các thao tác hạn chế lây lan tạm thời song song với việc cô lập phân đoạn mạng bị ảnh hưởng",
+        "Đánh giá hậu quả đối với hệ thống trước khi quyết định vô hiệu hóa tạm thời dịch vụ mạng đang bị sâu lợi dụng để lan truyền"
       ],
-      correct: 3,
-      explanation: "Loại bỏ triệt để trên quy mô lớn đòi hỏi nhiều biện pháp đồng thời và cấu hình lại hệ thống sạch; nếu gỡ ngăn chặn tạm thời quá sớm khi mã độc còn sót, sự cố sẽ bùng phát trở lại.",
+      correct: 0,
+      explanation: "Trong Containment, việc vô hiệu hóa dịch vụ hoặc kết nối phải đi kèm đánh giá rõ hậu quả đối với hoạt động hệ thống để tránh gây thiệt hại vận hành lớn hơn cần thiết.",
       optionExplanations: [
-        "SAI: Phần mềm diệt virus không có giới hạn này.",
-        "SAI: Thời gian kéo dài xuất phát từ độ phức tạp kỹ thuật và yêu cầu an toàn, không phải lý do chủ quan.",
-        "SAI: Không có quy định pháp luật cấm khôi phục dữ liệu sớm.",
-        "ĐÚNG: Phản ánh chính xác yêu cầu của pha Eradication và hai khía cạnh của pha Recovery."
+        "ĐÚNG: Hành động này sai nguyên tắc vì đóng dịch vụ cốt lõi thiếu đánh giá tác động có thể gây gián đoạn nghiêm trọng.",
+        "SAI: Đây là biện pháp đúng khi AV chưa nhận diện được biến thể mã độc mới.",
+        "SAI: Kết hợp sự tham gia của người dùng và vô hiệu hóa kết nối cục bộ là biện pháp chuẩn của Containment.",
+        "SAI: Đánh giá hậu quả trước khi khóa dịch vụ là yêu cầu bắt buộc được nhấn mạnh trong tài liệu."
       ]
     },
     {
       id: "c3_q57",
       level: "hard",
-      tag: "Thực tiễn",
-      question: "Tại nhiều doanh nghiệp vừa và nhỏ ở Việt Nam, nhân viên văn phòng thường dùng tài khoản Administrator mặc định, ít cập nhật bản vá và cắm tự do USB cá nhân. Nếu áp dụng 4 trụ cột phòng chống, biện pháp nào giải quyết trực tiếp 3 điểm yếu này?",
+      tag: "Kinh tế - Xã hội",
+      question: "Khi một doanh nghiệp bị Ransomware mã hóa dữ liệu và nhận yêu cầu thanh toán tiền chuộc bằng tiền mã hóa, nhận định nào phân tích ĐÚNG nhất rủi ro kinh tế và kỹ thuật của việc trả tiền chuộc?",
       options: [
-        "Ban hành chính sách quét USB trước khi dùng, thực thi nguyên tắc cấp quyền tối thiểu, bỏ tài khoản mặc định và duy trì quy trình quản lý bản vá định kỳ",
-        "Chỉ mua màn hình kích thước lớn hơn để nhân viên dễ quan sát biểu tượng tệp tin",
-        "Chỉ thay đổi mật khẩu Wi-Fi phòng họp mỗi năm một lần",
-        "Cấm hoàn toàn nhân viên sử dụng email nhưng vẫn giữ nguyên tài khoản Administrator mặc định"
+        "Trả tiền chuộc bảo đảm khôi phục tức thời toàn bộ hệ thống sạch mã độc và giúp doanh nghiệp không cần đầu tư sao lưu ngoại tuyến",
+        "Trả tiền chuộc buộc kẻ tấn công tự động gỡ bỏ các cửa hậu đã cài đặt và vá lại lỗ hổng xâm nhập ban đầu trên máy chủ doanh nghiệp",
+        "Trả tiền chuộc không bảo đảm nhận được khóa giải mã hiệu quả, tiếp tay tài chính cho tội phạm và tăng nguy cơ bị tống tiền lặp lại",
+        "Trả tiền chuộc luôn có tổng chi phí thấp hơn mọi giải pháp phòng ngừa và được các cơ quan an ninh khuyến nghị ưu tiên thực hiện trước"
       ],
-      correct: 0,
-      explanation: "Ba rủi ro trên tương ứng trực tiếp với thiếu Chính sách (quét thiết bị ngoài) và chưa Loại bỏ điểm yếu (cấp quyền tối thiểu, bỏ tài khoản mặc định, quản lý bản vá).",
+      correct: 2,
+      explanation: "Trả tiền chuộc không đảm bảo lấy lại được dữ liệu (nhiều biến thể không giải mã được hoặc lỗi khóa), không khắc phục lỗ hổng ban đầu, đồng thời tài trợ cho tội phạm và khiến nạn nhân bị nhắm lại.",
       optionExplanations: [
-        "ĐÚNG: Xử lý trực diện cả ba điểm yếu về USB, quyền quản trị mặc định và lỗ hổng chưa vá.",
-        "SAI: Kích thước màn hình không khắc phục được các điểm yếu bảo mật hệ thống.",
-        "SAI: Đổi mật khẩu Wi-Fi phòng họp không giải quyết rủi ro USB, bản vá hay quyền quản trị.",
-        "SAI: Giữ nguyên tài khoản quản trị mặc định vẫn để hở nguy cơ mã độc chiếm quyền cao."
+        "SAI: Ngay cả khi có khóa giải mã, hệ thống vẫn không tự sạch mã độc và sao lưu ngoại tuyến vẫn là biện pháp cốt lõi.",
+        "SAI: Tội phạm mạng không vá lỗ hổng hay gỡ Backdoor cho nạn nhân sau khi nhận tiền.",
+        "ĐÚNG: Nêu đầy đủ rủi ro kỹ thuật (không chắc giải mã thành công) và hệ lụy kinh tế – an ninh khi trả tiền chuộc.",
+        "SAI: Các chuyên gia và cơ quan chức năng đều khuyến cáo không nên vội trả tiền chuộc."
       ]
     },
     {
       id: "c3_q58",
       level: "hard",
-      tag: "Thực tiễn",
-      question: "Một máy tính hiển thị cửa sổ cảnh báo giả mạo đòi nộp tiền chuộc nhưng thực tế các tệp dữ liệu chưa hề bị mã hóa (dạng ransomware lừa đảo nêu trong tài liệu). Cách ứng xử chuyên môn phù hợp nhất là gì?",
+      tag: "Kinh tế - Xã hội",
+      question: "Vì sao mô hình kinh tế Ransomware-as-a-Service (RaaS) kết hợp mạng lưới Botnet lại làm gia tăng mạnh cả tần suất sự cố lẫn thiệt hại gián tiếp đối với doanh nghiệp?",
       options: [
-        "Chuyển ngay tiền chuộc để màn hình cảnh báo biến mất nhanh chóng",
-        "Ngắt cô lập máy để kiểm tra, không trả tiền chuộc, xác minh tình trạng tệp và dùng công cụ chuyên dụng/quy trình xử lý sự cố để gỡ bỏ chương trình lừa đảo",
-        "Định dạng xóa sạch mọi ổ đĩa sao lưu ngoại tuyến rồi mới kiểm tra máy nhiễm",
-        "Gửi thông tin thẻ tín dụng vào biểu mẫu trên cửa sổ cảnh báo để xác minh chủ sở hữu"
+        "RaaS chỉ cho phép các chuyên gia mật mã cao cấp mua mã nguồn nên làm giảm số lượng vụ việc nhưng tăng thời gian mỗi cuộc tấn công",
+        "RaaS hạ thấp rào cản kỹ thuật nhờ phân công ăn chia tiền chuộc, còn Botnet gây nghẽn băng thông và khiến IP vào danh sách đen",
+        "RaaS giúp các doanh nghiệp nhỏ thuê dịch vụ sao lưu đám mây chi phí thấp, còn Botnet hỗ trợ kiểm thử tải hợp pháp cho máy chủ thư điện tử",
+        "RaaS tự động thương lượng bồi thường với hãng bảo hiểm rủi ro mạng, còn Botnet chỉ tác động đến máy tính cá nhân không kết nối mạng nội bộ"
       ],
       correct: 1,
-      explanation: "Tài liệu chỉ ra một số ransomware không thực sự hạn chế/mã hóa dữ liệu mà chỉ hiện thông điệp lừa trả tiền; nhiều trường hợp có thể loại bỏ hoàn toàn mà không cần trả tiền chuộc.",
+      explanation: "RaaS thương mại hóa mã độc theo mô hình chia sẻ lợi nhuận khiến nhiều đối tượng ít kỹ năng vẫn tấn công được; Botnet vừa tiêu hao băng thông cho DDoS/Spam vừa khiến IP doanh nghiệp bị blacklist, gián đoạn giao dịch.",
       optionExplanations: [
-        "SAI: Trả tiền cho kẻ lừa đảo vừa mất tài sản vừa không cần thiết.",
-        "ĐÚNG: Cô lập, không trả tiền chuộc, kiểm tra thực tế và loại bỏ mã độc theo đúng quy trình.",
-        "SAI: Không bao giờ xóa bản sao lưu ngoại tuyến sạch trước khi xử lý sự cố.",
-        "SAI: Nhập thẻ tín dụng khiến nạn nhân bị đánh cắp thêm tiền."
+        "SAI: RaaS làm hạ thấp rào cản kỹ thuật và khiến số lượng kẻ tấn công lẫn vụ việc bùng nổ.",
+        "ĐÚNG: Phản ánh chính xác động lực kinh tế của RaaS và tổn thất băng thông, blacklist IP từ Botnet.",
+        "SAI: Cả RaaS và Botnet đều là mô hình tội phạm mạng bất hợp pháp gây hại cho tổ chức.",
+        "SAI: RaaS không liên quan đến thương lượng bảo hiểm hợp pháp, và Botnet ảnh hưởng nặng tới doanh nghiệp."
       ]
     },
 
@@ -1177,141 +1177,141 @@ window.QUIZ_CHAPTERS.push({
     {
       id: "c3_q59",
       level: "expert",
-      tag: "Kinh tế - Xã hội",
-      question: "Dưới góc độ quản trị rủi ro kinh tế trước mối đe dọa Ransomware, nhận định nào sau đây đánh giá đúng nhất về Bảo hiểm rủi ro mạng (Cyber Insurance)?",
+      tag: "Lý thuyết",
+      question: "Một mẫu mã độc tự khai thác lỗ hổng dịch vụ mạng để lây lan độc lập không cần tệp chủ; sau khi xâm nhập, nó mở một cổng TCP bí mật vượt qua xác thực và chờ lệnh từ máy chủ điều khiển để đồng loạt tấn công DDoS. Chuỗi phân loại nào mô tả chính xác nhất mã độc đa thành phần này?",
       options: [
-        "Mua bảo hiểm rủi ro mạng cho phép doanh nghiệp cắt giảm hoàn toàn ngân sách quản lý bản vá, sao lưu và phần mềm diệt virus",
-        "Bảo hiểm rủi ro mạng đảm bảo hệ thống miễn nhiễm kỹ thuật trước mọi cuộc tấn công mã độc và không bao giờ bị mất uy tín thương hiệu",
-        "Bảo hiểm rủi ro mạng là công cụ chuyển giao một phần tổn thất tài chính (chi phí ứng phó, gián đoạn kinh doanh), nhưng chỉ phát huy hiệu quả khi doanh nghiệp vẫn đáp ứng các kiểm soát bảo mật nền tảng",
-        "Bảo hiểm rủi ro mạng chỉ áp dụng cho lỗi hỏng phần cứng do sét đánh chứ không liên quan tới sự cố mã độc"
+        "Khởi đầu bằng Virus ký sinh tệp thực thi, tiếp theo kích hoạt Macro virus văn phòng và cuối cùng chuyển thành Adware",
+        "Khởi đầu bằng Mass Mailing worm qua thư điện tử, tiếp theo ghi đè Boot virus vào MBR và cuối cùng chạy Logic Bomb",
+        "Khởi đầu bằng Trap door ứng dụng web, tiếp theo cài đặt Spyware quảng cáo và cuối cùng hiện Ransomware giả mạo",
+        "Khởi đầu bằng Network service worm, tiếp theo cài Backdoor/Trojan mở cổng và cuối cùng biến máy thành Zombie trong Botnet"
       ],
-      correct: 2,
-      explanation: "Cyber Insurance giúp san sẻ gánh nặng tài chính khi sự cố xảy ra, nhưng các hãng bảo hiểm thường đòi hỏi doanh nghiệp duy trì phòng thủ tối thiểu (bản vá, sao lưu, phân quyền) và bảo hiểm không thay thế được năng lực bảo vệ kỹ thuật hay uy tín bị mất.",
+      correct: 3,
+      explanation: "Tự nhân bản độc lập qua lỗ hổng dịch vụ là Network service worm; mở cổng vượt xác thực là Backdoor/Trojan; nhận lệnh tham gia DDoS là Bot biến máy thành Zombie trong mạng Botnet.",
       optionExplanations: [
-        "SAI: Cắt bỏ phòng thủ nền tảng vừa tăng rủi ro sụp đổ vừa dễ bị từ chối bồi thường bảo hiểm.",
-        "SAI: Bảo hiểm không có tác dụng ngăn chặn kỹ thuật và không bù đắp trọn vẹn tổn thất uy tín.",
-        "ĐÚNG: Xác định chuẩn vai trò chuyển giao rủi ro tài chính và điều kiện song hành với kiểm soát an ninh.",
-        "SAI: Bảo hiểm rủi ro mạng được thiết kế chuyên biệt cho sự cố an ninh mạng như Ransomware và rò rỉ dữ liệu."
+        "SAI: Virus ký sinh cần tệp chủ và Adware chỉ hiển thị quảng cáo, không khớp chuỗi hành vi trên.",
+        "SAI: Không có yếu tố phát tán qua email, lây nhiễm MBR 512 byte hay bom hẹn giờ theo điều kiện.",
+        "SAI: Không khớp với cơ chế tự lây qua dịch vụ mạng và huy động tấn công DDoS phân tán.",
+        "ĐÚNG: Nhận diện chính xác cả ba lớp mã độc kết hợp trong chuỗi tấn công hiện đại."
       ]
     },
     {
       id: "c3_q60",
       level: "expert",
       tag: "Lý thuyết",
-      question: "(Câu bẫy tư duy) Một mẫu mã độc thực thi độc lập, tự nhân bản qua lỗ hổng dịch vụ mạng để lây sang máy khác, sau đó âm thầm tải về một chương trình mở cổng điều khiển từ xa và gia nhập mạng máy tính tấn công DDoS. Phân tích phân loại nào sau đây chính xác nhất?",
+      question: "Một máy chủ nghi bị nhiễm Rootkit kỹ thuật máy ảo (nạp toàn bộ hệ điều hành nạn nhân vào bên trong máy ảo). Quản trị viên chạy phần mềm diệt virus cập nhật mới nhất ngay trên chính hệ điều hành đó và nhận báo cáo '0 mối đe dọa'. Kết luận chuyên môn nào chính xác nhất?",
       options: [
-        "Đây chắc chắn chỉ là Virus ký sinh thuần túy vì có hành vi phá hoại hệ thống",
-        "Đây chỉ là Adware vì sử dụng kết nối mạng Internet trong quá trình hoạt động",
-        "Đây chỉ là Logic Bomb vì có nhiều giai đoạn hoạt động nối tiếp nhau",
-        "Đây là tổ hợp tấn công đa thành phần khởi đầu bằng Network service worm (độc lập, tự sao), kết hợp thả Trojan/Backdoor điều khiển qua cổng và cài Bot biến máy thành Zombie trong Botnet"
+        "Chưa thể kết luận máy sạch vì Rootkit lớp máy ảo kiểm soát tầm nhìn của HĐH, cần kiểm tra ngoại tuyến từ môi trường tin cậy",
+        "Có thể khẳng định máy hoàn toàn sạch vì phần mềm diệt virus đã cập nhật cơ sở dữ liệu mới nhất và quét ở quyền quản trị cao nhất",
+        "Khởi động lại tường lửa trên máy chủ và chạy lệnh netstat trong chính hệ điều hành là đủ phát hiện chính xác lớp quản trị máy ảo",
+        "Báo cáo này chứng tỏ máy chủ chỉ bị nhiễm Adware trên trình duyệt web nên không tạo ra thay đổi nào ở tầng nhân hệ điều hành"
       ],
-      correct: 3,
-      explanation: "Mã độc hiện đại thường kết hợp nhiều cơ chế: tự nhân bản độc lập qua dịch vụ mạng là Network service worm, mở cổng điều khiển từ xa là Trojan/Backdoor, và tham gia DDoS theo lệnh là Bot/Zombie trong Botnet.",
+      correct: 0,
+      explanation: "Rootkit cấp máy ảo nằm dưới hệ điều hành nạn nhân nên có thể thao túng toàn bộ thông tin mà hệ điều hành và AV chạy bên trong nó nhìn thấy; cần kiểm tra từ môi trường sạch bên ngoài/ngoại tuyến.",
       optionExplanations: [
-        "SAI: Virus ký sinh phải bám tệp chủ, không tự chạy độc lập qua lỗ hổng mạng.",
-        "SAI: Adware tập trung hiển thị quảng cáo, không tự nhân bản qua lỗ hổng hay tấn công DDoS.",
-        "SAI: Logic Bomb là mã nhúng chờ điều kiện thời gian/sự kiện, không mô tả chuỗi worm–trojan–botnet này.",
-        "ĐÚNG: Nhận diện chính xác từng lớp hành vi trong chuỗi mã độc kết hợp."
+        "ĐÚNG: Chỉ rõ giới hạn tầm nhìn của công cụ quét chạy trong chính OS đã bị lớp ảo hóa độc hại bao bọc.",
+        "SAI: Ngay cả quyền quản trị bên trong OS bị ảo hóa vẫn nằm dưới sự kiểm soát của lớp hypervisor độc hại.",
+        "SAI: Các công cụ như netstat chạy trong OS bị kiểm soát cũng có thể bị Rootkit che giấu kết quả.",
+        "SAI: Không thể suy luận ngược thành Adware khi công cụ quét nội bộ vốn không đáng tin trước Rootkit máy ảo."
       ]
     },
     {
       id: "c3_q61",
       level: "expert",
-      tag: "Kinh tế - Xã hội",
-      question: "Một tập đoàn tài chính – năng lượng phát hiện dấu hiệu xâm nhập phức tạp nghi có Backdoor duy trì truy cập, Logic Bomb xóa nhật ký và Ransomware bắt đầu mã hóa máy chủ chi nhánh. Thứ tự ưu tiên chiến lược nào vừa tuân thủ vòng đời 6 pha vừa bảo vệ tính liên tục kinh doanh?",
+      tag: "Thực tiễn",
+      question: "Trong quy trình 6 pha xử lý sự cố mã độc quy mô lớn, nhận định nào sau đây là SAI khi chuyển tiếp giữa pha Loại bỏ (Eradication), Khôi phục (Recovery) và Hoạt động sau sự cố (Post-Incident)?",
       options: [
-        "Kích hoạt nhóm điều phối đã lập (Chuẩn bị) → Tương quan cảnh báo AV/IDS/nhật ký xác định phạm vi (Phát hiện & Phân tích) → Khoanh vùng phân đoạn mạng/khóa kết nối cân nhắc tác động dịch vụ (Ngăn chặn) → Làm sạch triệt để & dựng lại từ bản sạch (Loại bỏ) → Khôi phục theo kịch bản xấu nhất rồi mới gỡ cô lập (Khôi phục) → Cập nhật chính sách/cấu hình (Sau sự cố)",
-        "Lập tức gỡ bỏ mọi biện pháp ngăn chặn mạng để giao dịch chạy lại trước rồi mới tìm xem Backdoor nằm ở đâu",
-        "Trả tiền chuộc ngay trong 1 giờ đầu và giữ nguyên hệ điều hành cũ để tiếp tục vận hành nhằm tránh gián đoạn",
-        "Xóa toàn bộ nhật ký hệ thống trước khi phân tích để giải phóng dung lượng ổ cứng rồi chạy một công cụ quét quảng cáo"
+        "Pha Loại bỏ trên quy mô lớn có thể kéo dài nhiều tuần, đòi hỏi phối hợp nhiều biện pháp làm sạch và cấu hình lại hệ điều hành, ứng dụng",
+        "Cần gỡ bỏ toàn bộ biện pháp ngăn chặn mạng tạm thời trước khi hoàn tất loại bỏ mã độc để dịch vụ kinh doanh sớm hoạt động lại",
+        "Pha Khôi phục gồm khôi phục chức năng, dữ liệu từ nguồn sạch và chỉ dỡ bỏ các biện pháp ngăn chặn tạm thời vào thời điểm an toàn",
+        "Pha Hoạt động sau sự cố chuyển hóa bài học kinh nghiệm thành cải tiến chính sách, cấu hình và năng lực phát hiện cho pha Chuẩn bị"
       ],
-      correct: 0,
-      explanation: "Ứng phó sự cố phức hợp ở hạ tầng trọng yếu phải tuân thủ chặt 6 pha từ điều phối, phân tích phạm vi, khoanh vùng có kiểm soát, loại bỏ tận gốc cả Backdoor/Logic Bomb, khôi phục sạch đến rút kinh nghiệm cải tiến.",
+      correct: 1,
+      explanation: "Nếu dỡ bỏ các biện pháp ngăn chặn tạm thời trước khi loại bỏ triệt để mã độc và dựng lại hệ thống sạch, mã độc còn sót lại sẽ nhanh chóng lây lan và gây tái nhiễm diện rộng.",
       optionExplanations: [
-        "ĐÚNG: Vận dụng trọn vẹn 6 pha xử lý sự cố vào bối cảnh tổ chức trọng yếu có yếu tố đa mã độc.",
-        "SAI: Mở lại kết nối khi chưa diệt Backdoor và Ransomware sẽ khiến toàn bộ tập đoàn bị mã hóa dây chuyền.",
-        "SAI: Trả tiền chuộc và giữ hệ thống nhiễm sẽ để lại Backdoor/Logic Bomb cho các đợt tấn công tiếp theo.",
-        "SAI: Xóa nhật ký làm mất dấu vết điều tra phạm vi xâm nhập."
+        "SAI: Đây là đặc điểm thực tế đúng của pha Loại bỏ trong sự cố quy mô lớn.",
+        "ĐÚNG: Nhận định này sai nghiêm trọng vì gỡ ngăn chặn quá sớm sẽ dẫn tới bùng phát tái nhiễm.",
+        "SAI: Đây là đúng hai khía cạnh cốt lõi của pha Khôi phục (Recovery).",
+        "SAI: Đây là bản chất vòng lặp cải tiến liên tục từ Hoạt động sau sự cố quay về Chuẩn bị."
       ]
     },
     {
       id: "c3_q62",
       level: "expert",
-      tag: "Lý thuyết",
-      question: "(Câu bẫy tư duy) Quản trị viên chạy trực tiếp phần mềm diệt virus ngay bên trong một hệ điều hành nghi bị nhiễm Rootkit cấp máy ảo (nạp OS nạn nhân vào máy ảo), kết quả báo '0 mối đe dọa'. Vì sao không thể vội kết luận máy hoàn toàn sạch?",
+      tag: "Thực tiễn",
+      question: "Một tập đoàn hạ tầng trọng yếu phát hiện đồng thời dấu hiệu Backdoor duy trì truy cập, Logic Bomb xóa nhật ký và Ransomware bắt đầu mã hóa máy chủ chi nhánh. Trình tự hành động nào vừa đúng vòng đời 6 pha vừa giảm thiểu nguy cơ tái nhiễm cao nhất?",
       options: [
-        "Vì phần mềm diệt virus chỉ quét được tệp nhạc và hình ảnh chứ không quét được tệp thực thi",
-        "Vì Rootkit chạy ở lớp quản trị máy ảo bên dưới có thể kiểm soát tầm nhìn của hệ điều hành bên trong, khiến các công cụ quét chạy trong chính OS nạn nhân bị đánh lừa; cần kiểm tra ngoại tuyến hoặc từ môi trường tin cậy bên ngoài",
-        "Vì Rootkit cấp máy ảo chỉ tồn tại trên đĩa mềm nên không thể xuất hiện trên máy tính hiện đại",
-        "Vì báo cáo '0 mối đe dọa' luôn có nghĩa là ổ cứng đã bị hỏng hoàn toàn về mặt cơ học"
+        "Gỡ quy tắc tường lửa tránh nghẽn giao dịch → trả tiền chuộc lấy khóa → giữ nguyên HĐH cũ → xóa nhật ký hệ thống → cập nhật phần mềm diệt virus",
+        "Ngắt điện trung tâm dữ liệu lập tức → xóa toàn bộ bản sao lưu ngoại tuyến → chạy công cụ diệt virus → mở lại mạng trước khi phân tích nhật ký",
+        "Kích hoạt điều phối → tương quan AV/IDS → khoanh vùng có đánh giá tác động → dựng lại sạch → khôi phục rồi gỡ cô lập → cải tiến chính sách",
+        "Chờ hãng bảo mật phát hành bản vá mới → quét virus trên máy chủ chi nhánh → bỏ qua rà soát Backdoor mạng lõi → đóng sự cố ngay sau khi mở dịch vụ"
       ],
-      correct: 1,
-      explanation: "Do Rootkit sửa đổi nền tảng hệ thống hoặc nạp cả OS vào máy ảo, mọi truy vấn kiểm tra từ bên trong chính OS bị kiểm soát đều có thể bị che giấu, nên kết quả sạch từ AV nội bộ không đủ bảo chứng.",
+      correct: 2,
+      explanation: "Ứng phó sự cố phức hợp đòi hỏi tuân thủ đủ 6 pha: điều phối (Chuẩn bị), tương quan xác định phạm vi (Phát hiện), khoanh vùng có kiểm soát (Ngăn chặn), dựng lại sạch diệt tận gốc Backdoor/Logic Bomb (Loại bỏ), khôi phục trước khi gỡ cô lập (Khôi phục) và cải tiến (Sau sự cố).",
       optionExplanations: [
-        "SAI: Phần mềm diệt virus chuyên quét tệp thực thi, boot sector và tiến trình.",
-        "ĐÚNG: Chỉ rõ giới hạn tầm nhìn của công cụ chạy bên trong OS đã bị Rootkit cấp máy ảo bao bọc.",
-        "SAI: Rootkit cấp máy ảo tận dụng công nghệ ảo hóa hiện đại, không phụ thuộc đĩa mềm.",
-        "SAI: Ổ cứng hỏng cơ học không cho ra báo cáo quét bình thường như vậy."
+        "SAI: Trả tiền chuộc và giữ nguyên HĐH nhiễm sẽ để lại Backdoor/Logic Bomb cho đợt tấn công tiếp theo.",
+        "SAI: Xóa bản sao lưu và mở lại mạng khi chưa phân tích sẽ làm mất dữ liệu và gây lây lan tiếp.",
+        "ĐÚNG: Vận dụng đầy đủ và đúng trình tự cả 6 pha xử lý sự cố cho kịch bản đa mã độc phức tạp.",
+        "SAI: Bỏ qua rà soát mạng lõi và không cải tiến sau sự cố sẽ khiến hệ thống nhanh chóng bị xâm nhập lại."
       ]
     },
     {
       id: "c3_q63",
       level: "expert",
       tag: "Kinh tế - Xã hội",
-      question: "Nhiều doanh nghiệp trì hoãn đầu tư cho 4 trụ cột phòng chống mã độc (đào tạo nhận thức, quản lý bản vá, IPS/AV, chính sách) vì cho rằng 'tốn chi phí mà chưa thấy lợi nhuận ngay'. Phân tích kinh tế an toàn thông tin nào phản biện thuyết phục nhất quan điểm này?",
+      question: "Dưới góc độ quản trị rủi ro kinh tế trước mối đe dọa Ransomware và sự cố hạ tầng thiết yếu, nhận định nào đánh giá ĐÚNG nhất về vai trò của Bảo hiểm rủi ro mạng (Cyber Insurance)?",
       options: [
-        "Chi phí phòng ngừa luôn bằng 0 đồng vì mọi công cụ và nhân lực an toàn thông tin đều miễn phí",
-        "Đầu tư phòng chống mã độc giúp doanh nghiệp không bao giờ phải trả thuế thu nhập doanh nghiệp",
-        "Chi phí phòng ngừa có thể dự toán và kiểm soát được, nhỏ hơn rất nhiều so với tổng thiệt hại trực tiếp và chi phí ẩn của sự cố (downtime, khôi phục kéo dài nhiều tuần, mất khách hàng, đứt gãy chuỗi cung ứng và uy tín)",
-        "Mã độc chỉ tấn công các doanh nghiệp lớn đã chi nhiều tiền bảo mật chứ không bao giờ nhắm vào doanh nghiệp nhỏ"
+        "Cho phép doanh nghiệp cắt giảm hoàn toàn ngân sách quản lý bản vá, sao lưu ngoại tuyến và đào tạo nhận thức người dùng định kỳ",
+        "Bảo đảm hệ thống miễn nhiễm kỹ thuật trước biến thể Ransomware mới và khôi phục trọn vẹn uy tín thương hiệu bị suy giảm sau sự cố",
+        "Chỉ áp dụng bồi thường cho lỗi hỏng hóc phần cứng vật lý và chỉ chi trả khi doanh nghiệp đồng ý trả tiền chuộc cho kẻ tấn công",
+        "Là công cụ chuyển giao một phần tổn thất tài chính nhưng chỉ hiệu quả khi song hành với các kiểm soát an ninh nền tảng của tổ chức"
       ],
-      correct: 2,
-      explanation: "Trong kinh tế an toàn thông tin, phòng ngừa chủ động giúp tránh chi phí gián đoạn kinh doanh (downtime), chi phí khắc phục kéo dài hàng tuần và tổn thất niềm tin khách hàng lớn gấp nhiều lần.",
+      correct: 3,
+      explanation: "Cyber Insurance giúp san sẻ chi phí ứng phó và gián đoạn kinh doanh, nhưng không thay thế năng lực phòng thủ kỹ thuật; các hãng bảo hiểm cũng yêu cầu doanh nghiệp duy trì kiểm soát cơ bản (bản vá, phân quyền, sao lưu).",
       optionExplanations: [
-        "SAI: An toàn thông tin vẫn cần đầu tư hợp lý về công cụ, quy trình và đào tạo.",
-        "SAI: Đầu tư bảo mật không phải cơ chế miễn thuế thu nhập doanh nghiệp.",
-        "ĐÚNG: Chỉ rõ sự chênh lệch lớn giữa chi phí phòng ngừa chủ động và tổng thiệt hại hữu hình lẫn vô hình sau sự cố.",
-        "SAI: Doanh nghiệp nhỏ với phòng thủ yếu thường là mục tiêu dễ bị tấn công tự động nhất."
+        "SAI: Bỏ phòng thủ nền tảng vừa tăng rủi ro sụp đổ vừa có thể khiến doanh nghiệp bị từ chối bồi thường.",
+        "SAI: Bảo hiểm không có khả năng ngăn chặn kỹ thuật và không bù đắp hết tổn thất uy tín dài hạn.",
+        "SAI: Bảo hiểm rủi ro mạng thiết kế cho sự cố an ninh mạng và không yêu cầu mặc định phải trả tiền chuộc.",
+        "ĐÚNG: Xác định đúng vai trò chuyển giao rủi ro tài chính và điều kiện song hành với 4 trụ cột phòng chống."
       ]
     },
     {
       id: "c3_q64",
       level: "expert",
       tag: "Thực tiễn",
-      question: "(Câu bẫy tư duy) Sau khi hệ thống đã hoạt động trở lại bình thường ở pha Khôi phục (Recovery), vì sao sơ đồ vòng đời ứng phó sự cố trong tài liệu vẫn vẽ mũi tên từ pha 'Hoạt động sau sự cố' quay ngược trở lại pha 'Chuẩn bị'?",
+      question: "Một tổ chức đã triển khai tường lửa biên, IPS và phần mềm diệt virus cập nhật, nhưng vẫn bị chiếm tài khoản và phát tán mã độc do nhân viên làm theo tin nhắn lừa đảo dán mã vào Console trình duyệt hoặc bật macro tệp `.xls` giả danh. Nguyên nhân gốc rễ nào chính xác nhất?",
       options: [
-        "Vì sau mỗi sự cố bắt buộc phải xóa bỏ toàn bộ chính sách cũ và ngừng sử dụng máy tính trong tổ chức",
-        "Vì pha Khôi phục chưa từng khôi phục dữ liệu nên phải quay lại từ đầu để sao chép tệp tin",
-        "Vì vòng lặp chỉ dùng để trang trí sơ đồ chứ không có hoạt động thực tế nào sau pha Khôi phục",
-        "Vì bài học rút ra sau sự cố phải được chuyển hóa thành cải tiến chính sách bảo mật, cấu hình phần mềm và năng lực phát hiện/phòng chống, qua đó nâng cấp độ sẵn sàng của pha Chuẩn bị cho các mối đe dọa tương lai"
+        "Tường lửa biên và hệ thống IPS tự động tắt toàn bộ quy tắc lọc lưu lượng mỗi khi nhân viên mở trình duyệt web hoặc ứng dụng Excel",
+        "Kẻ tấn công thao túng tâm lý khiến người dùng tự thực thi mã trong phiên hợp lệ, cho thấy lỗ hổng về đào tạo nhận thức và cấu hình ứng dụng",
+        "Phần mềm diệt virus trên máy trạm chỉ có chức năng quét Boot virus trong vùng MBR 512 byte mà không kiểm tra tệp tài liệu tải từ email",
+        "Bộ định tuyến nội bộ đã tự động nâng đặc quyền quản trị cao nhất (root) cho mọi tài khoản văn phòng khi người dùng truy cập mạng xã hội"
       ],
-      correct: 3,
-      explanation: "An toàn thông tin là quá trình cải tiến liên tục: nếu dừng lại ở Khôi phục mà không cập nhật chính sách, cấu hình và năng lực phát hiện, tổ chức sẽ lặp lại đúng lỗ hổng cũ.",
+      correct: 1,
+      explanation: "Như các cảnh báo thực tiễn của VNCERT, tấn công thao túng tâm lý lợi dụng chính hành động tự nguyện của người dùng trong phiên hợp lệ để lách qua nhiều lớp kỹ thuật; cần kết hợp đào tạo nhận thức và khóa cấu hình ứng dụng.",
       optionExplanations: [
-        "SAI: Tổ chức cải tiến và cập nhật chính sách chứ không xóa bỏ quản trị bảo mật.",
-        "SAI: Dữ liệu và chức năng đã được khôi phục ở pha Recovery.",
-        "SAI: Pha Hoạt động sau sự cố gồm nhiều đầu việc thiết thực về chính sách, cấu hình và công cụ.",
-        "ĐÚNG: Phản ánh bản chất vòng lặp cải tiến liên tục của quản trị sự cố mã độc."
+        "SAI: Tường lửa và IPS không tự vô hiệu hóa khi mở trình duyệt web hay Excel.",
+        "ĐÚNG: Chỉ rõ vai trò không thể thay thế của trụ cột Nhận thức người dùng và Cấu hình ứng dụng an toàn.",
+        "SAI: Phần mềm diệt virus hiện đại quét cả tệp thực thi, tài liệu macro lẫn tiến trình bộ nhớ.",
+        "SAI: Bộ định tuyến mạng không có cơ chế tự cấp quyền quản trị hệ điều hành cho máy trạm."
       ]
     },
     {
       id: "c3_q65",
       level: "expert",
-      tag: "Kinh tế - Xã hội",
-      question: "Để giảm bền vững tỷ lệ máy tính bị biến thành Botnet, phát tán Spam và nhiễm Ransomware trong bối cảnh chuyển đổi số tại Việt Nam, chiến lược phối hợp tổng thể nào mang lại hiệu quả cao nhất?",
+      tag: "Thực tiễn",
+      question: "Xét các nhận định tổng hợp sau về 4 trụ cột phòng chống và 6 pha xử lý sự cố phần mềm mã độc:\n(1) Trong pha Chuẩn bị, tổ chức cần thiết lập điểm liên lạc để xác minh tính hợp pháp của các cảnh báo và thông báo sự cố.\n(2) Quản lý bản vá và Cấp quyền tối thiểu thuộc trụ cột 'Loại bỏ điểm yếu', còn AV, IPS, Firewall và Router thuộc trụ cột 'Loại bỏ các nguy cơ'.\n(3) Mũi tên từ 'Hoạt động sau sự cố' quay về 'Chuẩn bị' thể hiện việc cập nhật chính sách, cấu hình và năng lực phát hiện cho sự cố tương lai.\n(4) Khi máy tính hiện cửa sổ đòi tiền chuộc giả mạo (chưa mã hóa dữ liệu thật), cách duy nhất để xử lý là trả tiền chuộc rồi thay ổ đĩa mới.",
       options: [
-        "Chỉ dựa vào việc người dùng tự mua phần mềm diệt virus miễn phí mà không cần cảnh báo quốc gia hay chính sách tổ chức",
-        "Ngắt hoàn toàn kết nối Internet quốc tế của các doanh nghiệp thương mại điện tử để tránh mã độc từ bên ngoài",
-        "Kết hợp đồng bộ 4 trụ cột ở cấp tổ chức (chính sách, đào tạo nhận thức liên tục, loại bỏ điểm yếu bằng bản vá/quyền tối thiểu, phòng thủ nhiều lớp AV–IPS–Firewall–Router) gắn với chia sẻ cảnh báo sớm từ cơ quan điều phối như VNCERT và quy trình ứng phó 6 pha",
-        "Chỉ tập trung xử phạt người dùng cuối sau khi đã mất dữ liệu mà không đầu tư quản lý bản vá hay kiểm soát mạng"
+        "(1), (2) và (3)",
+        "(1), (2) và (4)",
+        "(1), (3) và (4)",
+        "(2), (3) và (4)"
       ],
-      correct: 2,
-      explanation: "Bài toán mã độc mang tính hệ thống kỹ thuật – kinh tế – xã hội, đòi hỏi phối hợp phòng thủ chiều sâu (4 trụ cột), quy trình ứng phó 6 pha và cảnh báo cộng đồng từ cơ quan chuyên trách như VNCERT.",
+      correct: 0,
+      explanation: "Cả (1), (2) và (3) đều đúng với kiến trúc 4 trụ cột và vòng đời 6 pha. Với ransomware giả mạo chưa mã hóa dữ liệu thật, có thể cô lập và gỡ bỏ hoàn toàn mà không cần trả tiền chuộc hay thay ổ đĩa.",
       optionExplanations: [
-        "SAI: Chỉ dựa vào AV cá nhân không thể giải quyết lỗ hổng hệ thống, lừa đảo xã hội và tấn công mạng diện rộng.",
-        "SAI: Cắt Internet quốc tế làm tê liệt chuyển đổi số và hội nhập kinh tế.",
-        "ĐÚNG: Tổng hợp đầy đủ giải pháp kỹ thuật, quản trị, nhận thức cộng đồng và điều phối ứng phó sự cố.",
-        "SAI: Xử phạt sau sự cố mà thiếu phòng ngừa kỹ thuật và bản vá không thể giảm bền vững mã độc."
+        "ĐÚNG: Tổng hợp chính xác ba nhận định đúng về pha Chuẩn bị, phân nhóm 4 trụ cột và vòng lặp cải tiến.",
+        "SAI: Nhận định (4) sai vì ransomware giả mạo có thể gỡ bỏ theo quy trình mà không cần trả tiền chuộc.",
+        "SAI: Thiếu nhận định đúng (2) và chọn nhầm nhận định sai (4).",
+        "SAI: Thiếu nhận định đúng (1) và chọn nhầm nhận định sai (4)."
       ]
     }
   ]

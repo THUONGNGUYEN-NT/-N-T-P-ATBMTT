@@ -1111,300 +1111,300 @@ window.QUIZ_CHAPTERS.push({
       "id": "c5_q56",
       "level": "hard",
       "tag": "Chuẩn mã hóa DES",
-      "question": "Trong hàm vòng f của DES, phép mở rộng E (32 → 48 bit) nhân đôi 16 bit kết hợp với 8 hộp S-box và hoán vị P đóng vai trò mật mã học gì?",
+      "question": "Xét 4 nhận định về hàm vòng f(R_{i-1}, K_i) trong thuật toán DES:\n(1) Phép mở rộng E (32→48 bit) nhân đôi 16 bit biên của các nhóm 4 bit, giúp một bit đầu vào tác động lên hai hộp S-box liền kề.\n(2) Tám hộp S-box là thành phần phi tuyến duy nhất của hàm f; nếu bỏ S-box, toàn bộ DES trở thành phép biến đổi tuyến tính theo XOR.\n(3) Bảng hoán vị cố định P ở cuối hàm f có nhiệm vụ nén 48 bit sau S-box xuống còn 32 bit để khớp kích thước nửa trái L_{i-1}.\n(4) Cả 8 hộp S-box đều dùng chung một bảng tra cứu chuẩn duy nhất, chỉ thay đổi thứ tự đọc hàng và cột theo chỉ số vòng i.\nTổ hợp các nhận định ĐÚNG là gì?",
       "options": [
-        "Chỉ nhằm làm tăng dung lượng bản mã từ 64 bit lên 96 bit sau mỗi vòng",
-        "Chỉ dùng để kiểm tra lỗi đường truyền tương tự 8 bit chẵn lẻ của khóa",
-        "Đảm bảo hàm f luôn là phép biến đổi tuyến tính thuần túy để dễ giải phương trình",
-        "Tạo hiệu ứng lan truyền (Diffusion) nhờ E và P, đồng thời tạo tính phi tuyến (Confusion) quyết định nhờ các hộp S-box"
+        "Nhận định (1) và (3)",
+        "Nhận định (2) và (4)",
+        "Nhận định (1), (2) và (3)",
+        "Nhận định (1) và (2)"
       ],
       "correct": 3,
-      "explanation": "Nếu thiếu tính phi tuyến của S-box, toàn bộ cấu trúc DES chỉ gồm các phép hoán vị và XOR tuyến tính nên rất dễ bị giải ngược bằng đại số tuyến tính.",
+      "explanation": "Trong hàm f, phép mở rộng E và hoán vị P (32→32 bit) đảm nhiệm hiệu ứng khuếch tán (Diffusion), còn 8 hộp S-box độc lập (mỗi hộp 6→4 bit) tạo tính phi tuyến quyết định (Confusion).",
       "optionExplanations": [
-        "SAI: Đầu ra của hàm f luôn rút gọn về đúng 32 bit nên kích thước khối DES giữ nguyên 64 bit.",
-        "SAI: Mở rộng E và S-box phục vụ bảo mật (khuếch tán & phi tuyến), không phải cơ chế kiểm lỗi đường truyền.",
-        "SAI: Nếu hàm f tuyến tính thuần túy thì DES sẽ bị phá ngay bằng giải hệ phương trình tuyến tính.",
-        "ĐÚNG: E và P tạo hiệu ứng lan truyền bit (Diffusion), còn 8 hộp S-box tạo tính phi tuyến quyết định (Confusion)."
+        "SAI: Nhận định (3) sai vì 8 hộp S-box đã rút gọn từ 48 bit xuống 32 bit; bảng P chỉ hoán vị 32 bit sang 32 bit để khuếch tán.",
+        "SAI: Nhận định (4) sai vì 8 hộp S1..S8 có 8 bảng tra cứu hoàn toàn khác nhau và không đổi theo chỉ số vòng.",
+        "SAI: Nhận định (3) mô tả sai kích thước đầu vào của bảng hoán vị P (P nhận 32 bit, không phải 48 bit).",
+        "ĐÚNG: Cả (1) và (2) đều chính xác; E tạo lan truyền sang S-box kế cận còn 8 hộp S-box là thành phần phi tuyến duy nhất trong DES."
       ]
     },
     {
       "id": "c5_q57",
       "level": "hard",
       "tag": "Chuẩn mã hóa DES",
-      "question": "Tính chất bù của DES được phát biểu là E_K(P) = C ⇔ E_{K̄}(P̄) = C̄ (với Ā là phần bù từng bit của A). Hệ quả trực tiếp của tính chất này trong phá mã là gì?",
+      "question": "Trong một kịch bản phá mã DES, đối thủ thu thập được hai cặp bản rõ–bản mã (P_1, C_1) và (P_2, C_2) thỏa mãn P_2 = P̄_1 (phần bù từng bit). Dựa vào tính chất bù E_K(P) = C ⇔ E_{K̄}(P̄) = C̄, kết luận kỹ thuật nào sau đây là chính xác?",
       "options": [
-        "Giảm độ phức tạp tấn công vét cạn khóa đi 2 lần (tương ứng giảm 1 bit từ 2^56 xuống 2^55) khi kẻ tấn công có khả năng chọn bản rõ",
-        "Cho phép khôi phục ngay lập tức khóa K 56 bit chỉ từ một bản mã duy nhất",
-        "Làm vô hiệu hóa hoàn toàn tác dụng của cả 8 hộp S-box trong mọi vòng lặp",
-        "Tăng gấp đôi số khóa hiệu dụng của DES lên 2^57 khóa"
+        "Mỗi phép thử khóa K với P_1 giúp kiểm chứng đồng thời khóa K̄ với P_2, giảm số phép thử vét cạn từ 2^56 xuống 2^55",
+        "Phép XOR giữa C_1 và C_2 triệt tiêu hoàn toàn 16 khóa con vòng, giúp khôi phục trực tiếp khóa gốc K sau 2^28 phép thử",
+        "Tính chất bù chỉ phát sinh ở tấn công chỉ biết bản mã (Ciphertext-only), làm giảm một nửa độ dài khối xuống 32 bit",
+        "Mỗi phép thử khóa K dừng lại sau 8 vòng Feistel đầu tiên thay vì 16 vòng, giúp giảm độ phức tạp từ 2^56 xuống 2^48"
       ],
       "correct": 0,
-      "explanation": "Khi biết hai bản mã ứng với bản rõ P và phần bù P̄, mỗi phép thử khóa K trong quá trình vét cạn đồng thời kiểm tra được cả khóa bù K̄.",
+      "explanation": "Khi đối thủ có thể chọn cặp bản rõ bù nhau (P_1, P̄_1), mỗi lần tính E_K(P_1) cho phép đối chiếu cả C_1 (kiểm tra K) lẫn C̄_2 (kiểm tra K̄), qua đó giảm một nửa không gian tìm kiếm.",
       "optionExplanations": [
-        "ĐÚNG: Với tấn công chọn bản rõ biết cặp (P, C) và (P̄, C̄), mỗi phép thử khóa K kiểm tra đồng thời cả K̄, giảm nửa số phép thử (2^56 → 2^55).",
-        "SAI: Tính chất bù chỉ giảm 1 bit độ phức tạp tìm kiếm, không khôi phục ngay khóa từ một bản mã.",
-        "SAI: Các hộp S-box vẫn hoạt động đầy đủ tính phi tuyến; tính chất bù xuất phát từ việc phép XOR triệt tiêu hai dấu bù.",
-        "SAI: Tính chất bù làm giảm (chứ không tăng) độ phức tạp vét cạn khóa hiệu dụng."
+        "ĐÚNG: Với cặp bản rõ bù nhau trong tấn công chọn bản rõ, mỗi phép thử K đồng thời kiểm tra được K̄, giảm độ phức tạp vét cạn từ 2^56 xuống 2^55.",
+        "SAI: XOR hai bản mã C_1 ⊕ C_2 không triệt tiêu các khóa vòng qua 8 hộp S-box phi tuyến và không giảm xuống 2^28.",
+        "SAI: Tính chất bù đòi hỏi tấn công chọn bản rõ (biết cả P và P̄) và không làm thay đổi kích thước khối 64 bit.",
+        "SAI: Mỗi phép thử khóa vẫn phải thực hiện đủ cả 16 vòng Feistel, nên chỉ giảm 1 bit (2^56 → 2^55) chứ không phải 2^48."
       ]
     },
     {
       "id": "c5_q58",
       "level": "hard",
       "tag": "Chuẩn mã hóa DES",
-      "question": "Sự khác nhau giữa 4 khóa yếu (weak keys) và 6 cặp khóa nửa yếu (semi-weak keys) của thuật toán DES được biểu diễn chính xác bằng hệ thức nào?",
+      "question": "Xét 4 khóa yếu (weak keys) và 6 cặp khóa nửa yếu (semi-weak keys) của thuật toán DES. Nhận định kỹ thuật nào sau đây là SAI?",
       "options": [
-        "Khóa yếu làm bản mã trùng hệt bản rõ E_K(P) = P; khóa nửa yếu làm bản mã toàn bit 0",
-        "Khóa yếu thỏa E_K(E_K(P)) = P (tức E_K = D_K); cặp khóa nửa yếu (K1, K2) thỏa E_{K1}(E_{K2}(P)) = P (tức E_{K1} = D_{K2})",
-        "Khóa yếu chỉ chạy 8 vòng Feistel; khóa nửa yếu chỉ sử dụng 4 hộp S-box đầu tiên",
-        "Khóa yếu không thể giải mã được; khóa nửa yếu chỉ giải mã được một nửa khối 32 bit"
+        "Với mọi khóa yếu K, quá trình mã hóa DES trùng với giải mã DES, tức E_K(E_K(P)) = P với mọi khối P",
+        "Với mỗi cặp khóa nửa yếu (K_1, K_2), mã hóa bằng K_1 tương đương giải mã bằng K_2, tức E_{K_2}(E_{K_1}(P)) = P",
+        "Nguyên nhân tồn tại khóa yếu là dãy khóa con sinh ra thỏa mãn K_i = K_{17-i} do thanh ghi C_0, D_0 toàn bit 0 hoặc 1",
+        "Khi dùng khóa yếu K, bản mã luôn trùng với bản rõ ngay sau một lần mã hóa, tức E_K(P) = P với mọi khối P"
       ],
-      "correct": 1,
-      "explanation": "Do cấu trúc sinh lịch khóa dịch trái hai nửa 28 bit, một số khóa đặc biệt tạo dãy khóa con đối xứng hoặc đảo chiều nhau, nhưng rất dễ tránh khi chọn khóa ngẫu nhiên.",
+      "correct": 3,
+      "explanation": "Khóa yếu DES có tính chất tự nghịch đảo (mã hóa hai lần trả về bản rõ) do lịch khóa đối xứng, chứ không biến phép mã hóa thành ánh xạ đồng nhất sau một lần mã hóa.",
       "optionExplanations": [
-        "SAI: Khóa yếu không làm bản mã trùng bản rõ sau 1 lần mã hóa, mà khôi phục bản rõ sau 2 lần mã hóa liên tiếp.",
-        "ĐÚNG: Tài liệu nêu rõ 4 khóa yếu thỏa E_K(E_K(P)) = P (E_K = D_K) và 6 cặp khóa nửa yếu thỏa E_{K1}(E_{K2}(P)) = P (E_{K1} = D_{K2}).",
-        "SAI: Mọi khóa DES kể cả khóa yếu vẫn chạy đủ 16 vòng và đủ 8 hộp S-box.",
-        "SAI: Khóa yếu vẫn giải mã hoàn toàn bình thường (thậm chí dùng chính hàm mã hóa để giải mã)."
+        "SAI: Đây là nhận định ĐÚNG về khóa yếu (E_K = D_K nên mã hóa 2 lần liên tiếp khôi phục bản rõ P).",
+        "SAI: Đây là nhận định ĐÚNG về 6 cặp khóa nửa yếu (dãy khóa con của K_2 là đảo ngược của K_1 nên E_{K_2} = D_{K_1}).",
+        "SAI: Đây là nhận định ĐÚNG giải thích cơ chế sinh 4 khóa yếu từ 4 tổ hợp (C_0, D_0) toàn 0 hoặc toàn 1.",
+        "ĐÚNG: Đây là nhận định SAI — khóa yếu không cho E_K(P) = P sau 1 lần mã hóa, mà khôi phục P sau 2 lần mã hóa E_K(E_K(P)) = P."
       ]
     },
     {
       "id": "c5_q59",
       "level": "hard",
       "tag": "Chuẩn mã hóa DES",
-      "question": "Trong mô hình Triple-DES (3DES) sử dụng hai khóa 56 bit K1 và K2 theo trình tự Mã hóa K1 → Giải mã K2 → Mã hóa K1, vì sao bước ở giữa lại dùng phép giải mã DES thay vì mã hóa?",
+      "question": "Chuẩn Triple-DES (3DES) sử dụng cấu trúc mã hóa C = E_{K_1}(D_{K_2}(E_{K_3}(P))) thay vì ba bước mã hóa liên tiếp E_{K_1}(E_{K_2}(E_{K_3}(P))). Lý do kiến trúc chính xác nhất của việc đặt phép giải mã D_{K_2} ở bước giữa là gì?",
       "options": [
-        "Vì thuật toán DES không cho phép thực hiện hai phép mã hóa liên tiếp nhau",
-        "Vì bước giải mã ở giữa làm giảm kích thước khối dữ liệu từ 64 bit xuống 32 bit",
-        "Để đảm bảo khả năng tương thích ngược với hệ thống DES đơn khi chọn K1 = K2 (khi đó E_{K1}(D_{K1}(E_{K1}(P))) = E_{K1}(P))",
-        "Để triệt tiêu hoàn toàn độ trễ tính toán so với mã hóa DES đơn"
+        "Vô hiệu hóa hiệu quả tấn công gặp nhau ở giữa (Meet-in-the-Middle), giữ nguyên độ an toàn đủ 168 bit hiệu dụng",
+        "Cho phép phần cứng tái sử dụng các hộp S-box nghịch đảo riêng biệt nhằm giảm một nửa độ trễ xử lý so với E–E–E",
+        "Đảm bảo tương thích ngược với DES đơn khi đặt K_1 = K_2 = K_3 (hoặc K_1 = K_2 ở 2-key 3DES) mà không làm yếu cấu trúc",
+        "Triệt tiêu tính chất bù của DES đơn ở tầng trung gian, đồng thời mở rộng kích thước khối dữ liệu từ 64 lên 128 bit"
       ],
       "correct": 2,
-      "explanation": "Cấu trúc E–D–E giữ nguyên độ tăng cường khóa khi K1 ≠ K2, đồng thời suy biến trơn tru về DES tiêu chuẩn nếu cần giao tiếp với thiết bị phần cứng cũ.",
+      "explanation": "Với K_1 = K_2 = K_3 (hoặc K_1 = K_2), cặp D_{K_2}(E_{K_3}(P)) tự triệt tiêu về P nên toàn bộ chuỗi E–D–E suy biến chính xác về một lần mã hóa DES chuẩn.",
       "optionExplanations": [
-        "SAI: Về mặt thuật toán, hoàn toàn có thể mã hóa DES liên tiếp hai hay ba lần.",
-        "SAI: Bước giải mã ở giữa vẫn xử lý nguyên khối 64 bit, không làm giảm kích thước khối.",
-        "ĐÚNG: Cấu trúc E–D–E đảm bảo tương thích ngược với DES đơn khi đặt K1 = K2 vì E_{K1}(D_{K1}(E_{K1}(P))) = E_{K1}(P).",
-        "SAI: 3DES thực hiện 3 lần DES nên tốc độ chậm gấp khoảng 3 lần DES đơn chứ không triệt tiêu độ trễ."
+        "SAI: Tấn công Meet-in-the-Middle vẫn áp dụng được cho 3DES nên độ an toàn hiệu dụng của 3-key 3DES chỉ đạt 112 bit, không phải 168 bit.",
+        "SAI: Mạng Feistel của DES không dùng hộp S-box nghịch đảo riêng và cấu trúc E–D–E có tốc độ tương đương E–E–E.",
+        "ĐÚNG: Đặt D_{K_2} ở giữa đảm bảo tương thích ngược với phần cứng DES đơn khi chọn K_1 = K_2 = K_3 vì E_{K_1}(D_{K_1}(E_{K_1}(P))) = E_{K_1}(P).",
+        "SAI: 3DES vẫn giữ nguyên kích thước khối 64 bit và vẫn kế thừa tính chất bù từ thuật toán DES."
       ]
     },
     {
       "id": "c5_q60",
       "level": "hard",
       "tag": "Thực tiễn",
-      "question": "Trong mã dòng XOR (hoặc khi vi phạm quy tắc dùng một lần của One-Time Pad), nếu cùng một dòng khóa Z được dùng để mã hóa hai bản rõ P1 và P2 thành C1 và C2 thì rủi ro mật mã nào xảy ra?",
+      "question": "Một ứng dụng nhắn tin dùng mã dòng XOR với cùng một dòng khóa Z để mã hóa hai bản rõ P_1, P_2 có cùng độ dài thành C_1, C_2. Kẻ tấn công chặn được C_1, C_2 và đoán biết một đoạn từ ngữ phổ biến xuất hiện trong P_1. Bước phân tích nào giúp đối thủ khai thác trực tiếp lỗ hổng này?",
       "options": [
-        "Hai bản mã C1 và C2 sẽ luôn giống hệt nhau bất kể nội dung P1 và P2",
-        "Kẻ tấn công không thể thu thêm thông tin vì phép XOR luôn giữ bí mật tuyệt đối",
-        "Hệ thống giải mã sẽ bị treo vì dòng khóa Z bị mất tính khả nghịch",
-        "Khi XOR hai bản mã C1 ⊕ C2, dòng khóa Z tự triệt tiêu tạo ra P1 ⊕ P2, làm lộ mối quan hệ giữa hai bản rõ"
+        "Tính C_1 ⊕ C_2 để triệt tiêu Z thu được P_1 ⊕ P_2, rồi XOR đoạn đoán của P_1 tại các vị trí để kiểm tra ngữ nghĩa P_2",
+        "Tính C_1 AND C_2 để cô lập các bit 1 của dòng khóa Z, từ đó khôi phục trực tiếp toàn bộ hạt giống của bộ sinh TRNG",
+        "Thực hiện phép cộng modulo 26 giữa C_1 và C_2 để tìm chu kỳ lặp của dòng khóa Z theo phương pháp chỉ số trùng khớp",
+        "Đảo ngược thứ tự bit của C_1 rồi XOR với C_2 nhằm tái tạo lại khóa công khai dùng trong phiên trao đổi khóa trước đó"
       ],
-      "correct": 3,
-      "explanation": "Do tính chất Z ⊕ Z = 0, tái sử dụng keystream loại bỏ hoàn toàn lớp bảo vệ của khóa và cho phép phân tích trực tiếp chồng chập hai bản rõ.",
+      "correct": 0,
+      "explanation": "Do Z ⊕ Z = 0, phép XOR hai bản mã loại bỏ hoàn toàn dòng khóa (C_1 ⊕ C_2 = P_1 ⊕ P_2), cho phép thực hiện kỹ thuật kéo mẫu từ (crib-dragging) để khôi phục đồng thời cả hai bản rõ.",
       "optionExplanations": [
-        "SAI: Chỉ khi P1 = P2 thì C1 mới bằng C2; với P1 ≠ P2 thì hai bản mã khác nhau.",
-        "SAI: Tái sử dụng dòng khóa là lỗi nghiêm trọng làm sụp đổ hoàn toàn tính bí mật của mã dòng XOR.",
-        "SAI: Hệ thống giải mã vẫn chạy bình thường, rủi ro nằm ở việc lộ thông tin cho kẻ nghe lén.",
-        "ĐÚNG: Vì C1 ⊕ C2 = (P1 ⊕ Z) ⊕ (P2 ⊕ Z) = P1 ⊕ P2, dòng khóa Z tự triệt tiêu và làm lộ trực tiếp mối liên hệ hai bản rõ."
+        "ĐÚNG: C_1 ⊕ C_2 = (P_1 ⊕ Z) ⊕ (P_2 ⊕ Z) = P_1 ⊕ P_2; khi XOR đoạn đoán đúng của P_1 vào sẽ làm lộ đoạn văn bản có nghĩa tương ứng của P_2.",
+        "SAI: Phép AND giữa hai bản mã không cô lập được bit của Z và nguồn TRNG thực không có hạt giống tất định để khôi phục.",
+        "SAI: Mã dòng nhị phân hoạt động trên Z_2 bằng phép XOR, không dùng cộng modulo 26 hay tìm chu kỳ kiểu Vigenère.",
+        "SAI: Đảo bit C_1 rồi XOR với C_2 không triệt tiêu được Z và không liên quan đến khóa công khai của phiên trao đổi."
       ]
     },
     {
       "id": "c5_q61",
       "level": "hard",
       "tag": "Kinh tế - Xã hội",
-      "question": "Nguyên nhân cốt lõi thúc đẩy hệ thống tài chính – ngân hàng toàn cầu (thẻ chip EMV, mạng lưới ATM, thanh toán liên ngân hàng) phải chuyển dịch dần từ DES sang 3DES và sau đó là AES là gì?",
+      "question": "Trong hạ tầng thẻ chip EMV và thanh toán liên ngân hàng, quá trình chuyển dịch từ DES sang 3DES rồi sang AES diễn ra theo lộ trình bắt buộc. Nhận định nào phản ánh ĐÚNG nhất hạn chế khiến 3DES cuối cùng vẫn phải nhường chỗ cho AES?",
       "options": [
-        "Không gian khóa 56 bit của DES trở nên quá nhỏ trước tốc độ phát triển phần cứng chuyên dụng, khiến chi phí phá mã giảm thấp hơn giá trị giao dịch tài chính cần bảo vệ",
-        "Thuật toán DES bị phát hiện không thể giải mã chính xác trên máy tính 64 bit",
-        "DES không hỗ trợ mã hóa dữ liệu số mà chỉ mã hóa được văn bản chữ cái",
-        "Chi phí bản quyền phần mềm của DES cao hơn nhiều lần so với AES"
+        "3DES chỉ hỗ trợ tối đa một khóa 56 bit cố định trong chuẩn ngân hàng, nên không cải thiện được không gian khóa so với DES",
+        "3DES vẫn giữ kích thước khối 64 bit (dễ bị tấn công sinh nhật sau ~2^32 khối) và có tốc độ thực thi chậm gấp ba lần DES",
+        "3DES không thể hoạt động trên các vi mạch thẻ chip 8-bit và 32-bit do đòi hỏi bộ nhớ RAM tối thiểu hàng megabyte mỗi khối",
+        "3DES thuộc nhóm mật mã bất đối xứng nên không thể dùng để mã hóa đường truyền dữ liệu giữa máy POS và máy chủ thanh toán"
       ],
-      "correct": 0,
-      "explanation": "Khi năng lực tính toán tăng theo thời gian, ngưỡng an toàn tính toán dịch chuyển, buộc hạ tầng tài chính nâng kích thước khóa và khối (như AES 128/192/256 bit) để bảo toàn an toàn.",
+      "correct": 1,
+      "explanation": "Bên cạnh chi phí tính toán gấp ba lần DES, giới hạn khối 64 bit khiến 3DES dễ bị va chạm khối (tấn công Sweet32) khi lưu lượng giao dịch lớn, trong khi AES dùng khối 128 bit và nhanh hơn nhiều.",
       "optionExplanations": [
-        "ĐÚNG: Khóa 56 bit của DES dễ bị vét cạn bằng phần cứng chuyên dụng khiến chi phí phá mã thấp hơn giá trị giao dịch, buộc chuyển sang 3DES và AES.",
-        "SAI: DES vẫn giải mã chính xác 100% trên mọi kiến trúc CPU 64 bit.",
-        "SAI: DES hoạt động ở mức bit nhị phân nên mã hóa được mọi loại dữ liệu số.",
-        "SAI: DES là chuẩn mở công bố rộng rãi, lý do loại bỏ là giới hạn bảo mật 56 bit chứ không phải chi phí bản quyền."
+        "SAI: 3DES mở rộng không gian khóa lên 112 bit (2 khóa) hoặc 168 bit (3 khóa), cải thiện đáng kể so với 56 bit của DES.",
+        "ĐÚNG: Khối 64 bit của 3DES có ngưỡng va chạm sinh nhật thấp (~2^32 khối, ~32 GB) và hiệu năng chậm gấp 3 lần DES, buộc chuyển sang AES khối 128 bit.",
+        "SAI: 3DES thực tế đã chạy phổ biến hàng thập kỷ trên các vi mạch thẻ chip EMV có bộ nhớ RAM rất nhỏ.",
+        "SAI: 3DES là chuẩn mã khối đối xứng chứ không phải mật mã bất đối xứng."
       ]
     },
     {
       "id": "c5_q62",
       "level": "hard",
       "tag": "Thực tiễn",
-      "question": "Trong các giao dịch thương mại điện tử qua giao thức HTTPS/TLS, vì sao hệ thống không dùng thuần túy mã hóa bất đối xứng (RSA) cho toàn bộ dữ liệu phiên mà lại kết hợp cả bất đối xứng và đối xứng?",
+      "question": "Trong một phiên giao dịch thương mại điện tử sử dụng giao thức HTTPS/TLS theo kiến trúc mã hóa lai (Hybrid Cryptography), sự phân công vai trò giữa các thành phần mật mã nào sau đây là chính xác?",
       "options": [
-        "Vì mã hóa đối xứng không đảm bảo được tính bí mật cho dữ liệu văn bản dài",
-        "Để tận dụng mã hóa bất đối xứng cho bài toán xác thực và phân phối khóa phiên an toàn, sau đó dùng mã hóa đối xứng tốc độ cao để mã hóa khối lượng dữ liệu lớn",
-        "Vì mã hóa bất đối xứng không thể hoạt động qua môi trường mạng Internet công cộng",
-        "Để loại bỏ hoàn toàn vai trò của chứng chỉ số X.509 và hàm băm"
+        "Dùng mã hóa đối xứng để xác thực danh tính máy chủ qua chứng chỉ X.509; dùng RSA để mã hóa toàn bộ luồng dữ liệu HTTP",
+        "Dùng mật mã bất đối xứng để xác thực và thỏa thuận khóa phiên; dùng mã hóa đối xứng tốc độ cao để bảo mật dữ liệu truyền tải",
+        "Dùng hàm băm một chiều để mã hóa hai chiều nội dung giỏ hàng; dùng Diffie-Hellman để kiểm tra toàn vẹn từng gói tin TCP",
+        "Dùng mã hóa đối xứng AES để ký số chứng chỉ máy chủ; dùng mã hóa bất đối xứng RSA để sinh khóa con cho từng bản ghi TLS"
       ],
       "correct": 1,
-      "explanation": "Kiến trúc mã hóa lai kết hợp ưu thế phân phối khóa công khai của mật mã bất đối xứng với hiệu năng vượt trội của mật mã đối xứng trên luồng dữ liệu lớn.",
+      "explanation": "Kiến trúc lai trong TLS giải quyết đồng thời hai bài toán: mật mã bất đối xứng xử lý xác thực và trao đổi khóa qua kênh công cộng, còn mật mã đối xứng đảm bảo thông lượng cao cho dữ liệu phiên.",
       "optionExplanations": [
-        "SAI: Mã hóa đối xứng (như AES) đảm bảo tính bí mật rất tốt cho dữ liệu dài ở tốc độ cao.",
-        "ĐÚNG: Mã hóa lai (Hybrid) dùng bất đối xứng để xác thực & trao đổi khóa phiên, sau đó dùng đối xứng tốc độ cao để mã hóa dữ liệu lớn.",
-        "SAI: Mã hóa bất đối xứng sinh ra chính để giao tiếp an toàn qua kênh công cộng như Internet.",
-        "SAI: HTTPS/TLS vẫn bắt buộc sử dụng chứng chỉ số X.509 và hàm băm để xác thực máy chủ và toàn vẹn dữ liệu."
+        "SAI: Bị đảo ngược vai trò — chứng chỉ X.509 dùng mật mã bất đối xứng để xác thực, còn dữ liệu HTTP dài dùng mã hóa đối xứng.",
+        "ĐÚNG: TLS dùng bất đối xứng (RSA/ECDHE + chứng chỉ) để xác thực và thỏa thuận khóa phiên, rồi dùng đối xứng (AES/ChaCha20) mã hóa dữ liệu lớn.",
+        "SAI: Hàm băm không thể mã hóa hai chiều để giải mã ngược, và Diffie-Hellman dùng để trao đổi khóa chứ không kiểm tra toàn vẹn gói tin.",
+        "SAI: Ký số chứng chỉ dùng mật mã bất đối xứng (không dùng AES), còn khóa phiên được dẫn xuất qua hàm KDF từ bí mật chung."
       ]
     },
     {
       "id": "c5_q63",
       "level": "expert",
       "tag": "Kinh tế - Xã hội",
-      "question": "Sự phát triển của máy tính lượng tử đặt ra thách thức chiến lược nào đối với hạ tầng mật mã hiện đại trong lĩnh vực tài chính, chính phủ và thương mại điện tử?",
+      "question": "Đánh giá tác động của máy tính lượng tử quy mô lớn đối với các hệ mật hiện hành, xét 4 nhận định sau:\n(1) Thuật toán lượng tử (như Shor) phá vỡ nền tảng toán học của mật mã khóa công khai RSA và Diffie-Hellman trong thời gian đa thức.\n(2) Thuật toán tìm kiếm lượng tử (như Grover) làm giảm một nửa độ dài khóa hiệu dụng của mã đối xứng, buộc tăng kích thước khóa (như lên AES-256).\n(3) One-Time Pad sử dụng nguồn ngẫu nhiên thực (TRNG) cũng mất hoàn toàn độ an toàn vì máy tính lượng tử vét cạn được mọi khóa tức thời.\n(4) Mọi hàm băm mật mã một chiều sẽ trở thành phép mã hóa hai chiều khả nghịch, cho phép khôi phục duy nhất thông điệp gốc.\nTổ hợp các nhận định ĐÚNG là gì?",
       "options": [
-        "Máy tính lượng tử chỉ phá vỡ được mã cổ điển Caesar và Vigenère, không ảnh hưởng đến RSA hay AES",
-        "Máy tính lượng tử xóa bỏ hoàn toàn độ an toàn không điều kiện của One-Time Pad sử dụng TRNG",
-        "Đe dọa trực tiếp nền tảng toán học của mật mã khóa công khai hiện hành (như RSA, Diffie-Hellman) và làm suy giảm độ dài khóa hiệu dụng của mã đối xứng, buộc chuyển dịch sang mật mã hậu lượng tử và tăng kích thước khóa",
-        "Làm cho mọi hàm băm một chiều trở thành phép mã hóa hai chiều có thể giải mã tức thì"
+        "Nhận định (1) và (3)",
+        "Nhận định (2) và (4)",
+        "Nhận định (1) và (2)",
+        "Nhận định (1), (2) và (3)"
       ],
       "correct": 2,
-      "explanation": "Năng lực tính toán lượng tử phá vỡ giả định độ phức tạp của bài toán phân tích thừa số/logarit rời rạc và tăng tốc tìm kiếm khóa đối xứng, thúc đẩy lộ trình mật mã hậu lượng tử (PQC).",
+      "explanation": "Máy tính lượng tử đánh sập bài toán phân tích thừa số/logarit rời rạc (thúc đẩy mật mã hậu lượng tử PQC) và rút ngắn căn bậc hai không gian tìm kiếm mã đối xứng, nhưng không phá vỡ được an toàn không điều kiện của OTP.",
       "optionExplanations": [
-        "SAI: Mã cổ điển đã bị máy tính thường phá từ lâu; mối đe dọa của máy tính lượng tử nhắm thẳng vào mật mã hiện đại.",
-        "SAI: Độ an toàn không điều kiện của OTP dùng TRNG không dựa vào giả định tính toán nên ngay cả máy tính lượng tử cũng không phá được.",
-        "ĐÚNG: Thuật toán lượng tử đe dọa trực tiếp RSA/Diffie-Hellman và giảm một nửa độ dài khóa hiệu dụng mã đối xứng, thúc đẩy mật mã hậu lượng tử (PQC) và khóa lớn hơn.",
-        "SAI: Hàm băm một chiều (nhiều-một) không thể trở thành phép mã hóa song ánh hai chiều."
+        "SAI: Nhận định (3) sai vì OTP dùng TRNG đạt an toàn không điều kiện, bất khả phá kể cả trước năng lực tính toán lượng tử vô hạn.",
+        "SAI: Nhận định (4) sai vì hàm băm là ánh xạ nhiều-một nên về mặt toán học không thể trở thành phép mã hóa song ánh hai chiều.",
+        "ĐÚNG: Cả (1) và (2) đều chính xác — Shor đe dọa RSA/Diffie-Hellman (cần PQC) còn Grover giảm một nửa độ dài khóa hiệu dụng mã đối xứng.",
+        "SAI: Nhận định (3) sai vì ngay cả máy tính lượng tử cũng không thể phá vỡ One-Time Pad tuân thủ đúng điều kiện TRNG dùng một lần."
       ]
     },
     {
       "id": "c5_q64",
       "level": "expert",
       "tag": "Kinh tế - Xã hội",
-      "question": "Xét bài toán tối ưu chi phí năng lượng, năng lực tính toán và hạ tầng máy chủ trong thanh toán số quy mô lớn hoặc mạng cảm biến IoT, nhận định kinh tế – kỹ thuật nào sau đây là chính xác nhất?",
+      "question": "Khi triển khai bảo mật cho mạng cảm biến IoT gồm 10.000 thiết bị chạy pin nhỏ kết nối về cổng trung tâm, xét bài toán đánh đổi giữa chi phí năng lượng và chi phí quản lý khóa. Giải pháp kiến trúc nào phản ánh đúng nguyên lý kỹ thuật – kinh tế?",
       "options": [
-        "Mã hóa bất đối xứng tiêu tốn năng lượng và chu kỳ CPU ít hơn nhiều lần so với mã hóa đối xứng",
-        "Mã hóa đối xứng có tốc độ cao và chi phí năng lượng thấp hơn rất nhiều, nhưng phát sinh chi phí quản lý và phân phối khóa bí mật; do đó cần cân bằng kiến trúc lai tùy quy mô hệ thống",
-        "Dùng hàm băm một chiều để thay thế cả mã hóa đối xứng lẫn bất đối xứng giúp tiết kiệm 100% chi phí bảo mật",
-        "Tăng số vòng lặp vô hạn luôn giúp giảm chi phí vận hành mà không ảnh hưởng tính sẵn dùng"
+        "Dùng thuần túy RSA 2048-bit cho mọi gói dữ liệu cảm biến vì phép lũy thừa modulo tiêu thụ ít năng lượng hơn AES-128",
+        "Dùng mã hóa đối xứng nhẹ để truyền dữ liệu định kỳ, kết hợp cơ chế trao đổi/cấp phát khóa riêng từng thiết bị theo chu kỳ",
+        "Dùng khóa đối xứng chia sẻ chung một giá trị cố định cho cả 10.000 nút để tối ưu năng lượng và giảm rủi ro rò rỉ",
+        "Thay toàn bộ mã hóa dữ liệu bằng hàm băm SHA-256 ở tầng ứng dụng nhằm tiết kiệm pin mà vẫn giải mã được ở máy chủ"
       ],
       "correct": 1,
-      "explanation": "Chi phí mật mã không chỉ là thuật toán mà là sự đánh đổi giữa năng lượng/độ trễ tính toán (ưu thế của đối xứng) và bài toán mở rộng phân phối khóa (ưu thế của bất đối xứng).",
+      "explanation": "Trong môi trường hạn chế năng lượng quy mô lớn, mã hóa đối xứng giảm mạnh tiêu thụ pin khi truyền dữ liệu liên tục, còn cấp khóa riêng từng nút ngăn sụp đổ dây chuyền khi một thiết bị bị chiếm đoạt vật lý.",
       "optionExplanations": [
-        "SAI: Ngược lại: phép toán lũy thừa số nguyên lớn của mã hóa bất đối xứng tốn CPU và năng lượng hơn mã hóa đối xứng hàng trăm đến hàng nghìn lần.",
-        "ĐÚNG: Mã hóa đối xứng nhanh và tiết kiệm năng lượng nhưng tốn chi phí quản lý/phân phối khóa; thực tế cần kiến trúc lai tối ưu theo quy mô.",
-        "SAI: Hàm băm một chiều không thể giải mã lại dữ liệu gốc nên không thể thay thế mã hóa bảo mật nội dung.",
-        "SAI: Tăng số vòng lặp quá mức gây trễ lớn, tốn tài nguyên và ảnh hưởng trực tiếp đến tính sẵn dùng."
+        "SAI: Phép lũy thừa số nguyên lớn của RSA tiêu tốn chu kỳ CPU và năng lượng gấp hàng trăm lần so với mã hóa đối xứng AES.",
+        "ĐÚNG: Kết hợp mã hóa đối xứng tiết kiệm năng lượng cho dữ liệu định kỳ với quản lý khóa riêng từng thiết bị giúp cân bằng hiệu năng và cô lập rủi ro.",
+        "SAI: Dùng chung một khóa cố định cho 10.000 nút tạo ra Điểm nối yếu nhất — chỉ cần lộ một cảm biến là toàn mạng bị giải mã.",
+        "SAI: Hàm băm SHA-256 có tính một chiều nên máy chủ không thể giải mã lại dữ liệu đo đạc gốc từ giá trị băm."
       ]
     },
     {
       "id": "c5_q65",
       "level": "expert",
       "tag": "Kinh tế - Xã hội",
-      "question": "Một doanh nghiệp công nghệ tài chính tự thiết kế thuật toán mã hóa đóng kín, không kiểm định công khai và cấp quyền quản trị khóa chung cho nhiều nhân viên vận hành. Cách làm này đồng thời vi phạm những nguyên tắc cốt lõi nào?",
+      "question": "Một công ty fintech tự thiết kế thuật toán mã hóa nội bộ đóng kín (không công bố để cộng đồng thẩm định) và cấp chung một khóa chủ (master key) cho toàn bộ 15 nhân viên vận hành. Xét 4 nhận định sau về rủi ro của mô hình này:\n(1) Vi phạm Luật Kirchoff vì đặt niềm tin bảo mật vào việc che giấu thuật toán thay vì bí mật của khóa.\n(2) Vi phạm nguyên tắc Least Privilege và khuếch đại rủi ro từ đối tượng bên trong (Insider).\n(3) Tạo ra Điểm nối yếu nhất (Weakest Link) vì chỉ cần một nhân viên sơ suất là toàn bộ dữ liệu bị xâm phạm.\n(4) Đáp ứng tốt chiến lược Đa dạng bảo vệ (Diversity of Defense) nhờ thuật toán độc quyền khác biệt chuẩn mở.\nTổ hợp các nhận định ĐÚNG là gì?",
       "options": [
-        "Chỉ vi phạm chuẩn kích thước khối 64 bit của DES và không liên quan đến quản trị an toàn",
-        "Chỉ ảnh hưởng đến tốc độ xử lý giao dịch chứ không ảnh hưởng độ an toàn bảo mật",
-        "Vi phạm tính không thể chối bỏ của hàm băm MD5 và cấu trúc hoán vị PC-2",
-        "Vi phạm Luật Kirchoff (dựa vào bí mật thuật toán thay vì bí mật khóa), nguyên tắc Least Privilege và làm trầm trọng rủi ro từ Điểm nối yếu nhất cũng như mối đe dọa nội bộ (Insider)"
+        "Nhận định (1), (2) và (4)",
+        "Nhận định (1), (3) và (4)",
+        "Nhận định (1), (2), (3) và (4)",
+        "Nhận định (1), (2) và (3)"
       ],
       "correct": 3,
-      "explanation": "Che giấu thuật toán ngăn cộng đồng phát hiện lỗi thiết kế, còn chia sẻ quyền quản trị khóa rộng rãi biến yếu tố con người nội bộ thành mắt xích dễ bị khai thác nhất.",
+      "explanation": "Thuật toán đóng kín không qua phản biện công khai dễ ẩn chứa lỗ hổng chí mạng, còn chia sẻ khóa chủ rộng rãi biến nhân sự nội bộ thành điểm rủi ro tập trung trái với nguyên tắc quản trị an toàn.",
       "optionExplanations": [
-        "SAI: Thuật toán không nhất thiết phải dùng khối 64 bit của DES; lỗi ở đây thuộc nguyên lý thiết kế mật mã và quản trị khóa.",
-        "SAI: Sai lầm này ảnh hưởng trực tiếp và nghiêm trọng đến độ an toàn bảo mật của hệ thống tài chính.",
-        "SAI: Không liên quan trực tiếp đến cấu trúc bảng PC-2 của DES hay tính chống chối bỏ của MD5.",
-        "ĐÚNG: Tự đóng kín thuật toán vi phạm Luật Kirchoff, còn chia sẻ khóa quản trị chung vi phạm Least Privilege, tạo Weakest Link và rủi ro Insider."
+        "SAI: Nhận định (4) sai vì thuật toán tự chế chưa kiểm chứng là 'bảo mật qua che giấu' (security through obscurity), không phải Đa dạng bảo vệ.",
+        "SAI: Thiếu nhận định (2) và chứa nhận định (4) sai bản chất về Diversity of Defense.",
+        "SAI: Nhận định (4) sai vì Đa dạng bảo vệ yêu cầu kết hợp nhiều lớp/cơ chế phòng thủ đã kiểm chứng chứ không phải viết thuật toán đóng kín.",
+        "ĐÚNG: Mô hình này đồng thời vi phạm Luật Kirchoff (1), Least Privilege & rủi ro Insider (2), và tạo ra Điểm nối yếu nhất (3)."
       ]
     },
     {
       "id": "c5_q66",
       "level": "expert",
       "tag": "Thực tiễn",
-      "question": "Nhận định kỹ thuật nào sau đây giải thích đúng bản chất của hai phép hoán vị khởi tạo IP và hoán vị cuối IP^-1 trong chuẩn mã hóa DES?",
+      "question": "Xét hai phép hoán vị cố định IP (Initial Permutation) ở đầu vào và IP^-1 ở đầu ra của thuật toán DES. Nhận định kỹ thuật nào sau đây là CHÍNH XÁC?",
       "options": [
-        "IP và IP^-1 là hai phép hoán vị cố định, không phụ thuộc khóa nên không trực tiếp tăng cường độ an toàn mật mã chống phá mã mà chủ yếu phục vụ tổ chức nạp/xuất dữ liệu trên phần cứng",
-        "IP và IP^-1 là thành phần tạo tính phi tuyến duy nhất giúp DES chống lại tấn công phân tích tuyến tính",
-        "IP phụ thuộc vào 8 bit kiểm tra chẵn lẻ của khóa nên thay đổi ngẫu nhiên sau mỗi phiên",
-        "Bỏ qua IP và IP^-1 sẽ khiến thuật toán DES không thể giải mã ngược bằng khóa K16..K1"
+        "IP và IP^-1 cố định và không phụ thuộc khóa nên không tăng sức mạnh phá mã, chủ yếu hỗ trợ nạp/xuất bit phần cứng",
+        "IP và IP^-1 là nguồn tạo tính phi tuyến quyết định giúp DES chống lại các tấn công phá mã tuyến tính và vi sai hiện đại",
+        "IP thay đổi bảng ánh xạ theo 8 bit kiểm tra chẵn lẻ của khóa 64 bit, buộc đối thủ phải dò thêm 2^8 trạng thái hoán vị",
+        "Nếu loại bỏ đồng thời cả IP và IP^-1 thì mạng Feistel 16 vòng ở giữa không thể giải mã bằng dãy khóa đảo ngược K_16..K_1"
       ],
       "correct": 0,
-      "explanation": "Vì bảng IP và IP^-1 cố định và công khai theo Luật Kirchoff, đối thủ có thể hoàn tác chúng tức thì; giá trị chính của chúng nằm ở tối ưu hóa mạch nạp bit phần cứng.",
+      "explanation": "Theo Luật Kirchoff, mọi bảng hoán vị cố định và công khai đều có thể bị đối thủ hoàn tác tức thì với chi phí bằng không; IP và IP^-1 được IBM đưa vào chủ yếu để tối ưu nạp byte trên phần cứng thập niên 1970.",
       "optionExplanations": [
-        "ĐÚNG: IP và IP^-1 cố định, công khai và không phụ thuộc khóa nên không tăng độ khó phá mã mà chủ yếu hỗ trợ nạp/xuất bit trên mạch phần cứng.",
-        "SAI: Tính phi tuyến của DES nằm duy nhất ở 8 hộp S-box, không phải ở IP hay IP^-1.",
-        "SAI: Bảng hoán vị IP hoàn toàn cố định, không thay đổi theo khóa hay bit chẵn lẻ.",
-        "SAI: Bỏ cả IP và IP^-1 đi thì mạng Feistel 16 vòng ở giữa vẫn giải mã ngược hoàn toàn chính xác bằng K16..K1."
+        "ĐÚNG: IP và IP^-1 cố định, công khai và không phụ thuộc khóa nên không trực tiếp tăng độ khó phá mã mà chủ yếu phục vụ tổ chức nạp/xuất bit phần cứng.",
+        "SAI: Nguồn tạo tính phi tuyến duy nhất của DES nằm ở 8 hộp S-box bên trong hàm vòng f, không phải ở IP hay IP^-1.",
+        "SAI: Bảng hoán vị IP hoàn toàn cố định theo chuẩn, không phụ thuộc khóa hay 8 bit kiểm tra chẵn lẻ.",
+        "SAI: Bỏ đồng thời cả IP và IP^-1 thì mạng Feistel 16 vòng vẫn hoàn toàn khả nghịch khi giải mã với thứ tự khóa K_16..K_1."
       ]
     },
     {
       "id": "c5_q67",
       "level": "expert",
       "tag": "Thực tiễn",
-      "question": "Trong lịch khóa DES, hai thanh ghi 28 bit C_i và D_i được dịch trái 1 bit ở các vòng 1, 2, 9, 16 và dịch trái 2 bit ở 12 vòng còn lại. Tổng số vị trí dịch trái sau 16 vòng mang lại ý nghĩa thiết kế gì?",
+      "question": "Trong lịch sinh khóa của DES, hai thanh ghi 28 bit C_i và D_i được dịch trái vòng 1 bit ở các vòng 1, 2, 9, 16 và dịch trái vòng 2 bit ở 12 vòng còn lại. Ý nghĩa kỹ thuật trực tiếp của tổng số bit dịch trái sau 16 vòng là gì?",
       "options": [
-        "Tổng số bit dịch bằng 16, khiến mỗi khóa con chỉ chứa các bit ở vị trí chẵn của khóa gốc",
-        "Tổng số bit dịch bằng 28 (bằng đúng độ dài mỗi nửa C_i, D_i), đưa C_16 = C_0 và D_16 = D_0 để phần cứng dễ dàng dịch phải ngược chiều sinh khóa K16..K1 khi giải mã",
-        "Tổng số bit dịch bằng 56, giúp tự động tạo lại 8 bit kiểm tra chẵn lẻ ở vòng cuối",
-        "Tổng số bit dịch bằng 48, trùng khớp trực tiếp với kích thước đầu ra của bảng nén PC-2"
+        "Tổng dịch 16 bit giúp mỗi khóa con 48 bit chứa đúng 24 bit từ nửa C_i và 24 bit luân phiên từ 8 bit kiểm tra chẵn lẻ",
+        "Tổng dịch đúng 28 bit đưa C_16 = C_0 và D_16 = D_0, giúp phần cứng dịch phải ngược chiều để sinh K_16..K_1 khi giải mã",
+        "Tổng dịch đúng 56 bit bằng chiều dài khóa hiệu dụng, đảm bảo toàn bộ 56 bit khóa gốc xuất hiện đúng một lần ở mỗi vòng",
+        "Tổng dịch đúng 48 bit trùng với kích thước đầu ra của bảng nén PC-2, cho phép bỏ qua bước hoán vị PC-2 ở vòng cuối cùng"
       ],
       "correct": 1,
-      "explanation": "Tổng độ dịch tròn bằng đúng kích thước thanh ghi 28 bit giúp trạng thái khóa quay về vị trí ban đầu sau 16 vòng, tối ưu hóa việc đảo ngược lịch khóa ngay trên mạch phần cứng.",
+      "explanation": "Với 4 vòng dịch 1 bit và 12 vòng dịch 2 bit, tổng độ dịch bằng 4×1 + 12×2 = 28 bit (đúng bằng kích thước thanh ghi C_i, D_i), giúp trạng thái khóa quay về vị trí gốc để sinh khóa giải mã trực tiếp bằng phép dịch phải.",
       "optionExplanations": [
-        "SAI: Tổng độ dịch là 4×1 + 12×2 = 28 bit (không phải 16), và các khóa con lấy bit rải đều qua PC-2.",
-        "ĐÚNG: Tổng độ dịch trái bằng 4×1 + 12×2 = 28 bit (đúng độ dài mỗi nửa C_i, D_i), nên C_16 = C_0, D_16 = D_0, cho phép phần cứng dịch phải ngược chiều trực tiếp khi giải mã.",
-        "SAI: Tổng độ dịch của mỗi nửa là 28 bit chứ không phải 56, và 8 bit chẵn lẻ không được tạo lại ở lịch khóa.",
-        "SAI: 48 bit là kích thước đầu ra của PC-2, không phải tổng số vị trí dịch trái."
+        "SAI: Tổng độ dịch là 28 bit (không phải 16 bit) và 8 bit kiểm tra chẵn lẻ đã bị loại bỏ hoàn toàn ngay từ bước PC-1.",
+        "ĐÚNG: Tổng độ dịch trái bằng 4×1 + 12×2 = 28 bit đưa C_16 = C_0, D_16 = D_0, cho phép phần cứng dịch phải ngược chiều tạo ngay K_16..K_1 khi giải mã.",
+        "SAI: Mỗi thanh ghi C_i, D_i chỉ dài 28 bit nên tổng dịch trên mỗi thanh ghi là 28 bit, và mỗi khóa con chỉ chọn 48/56 bit qua PC-2.",
+        "SAI: 48 bit là kích thước đầu ra của bảng nén PC-2, không phải tổng số vị trí dịch trái, và vòng 16 vẫn phải đi qua PC-2."
       ]
     },
     {
       "id": "c5_q68",
       "level": "expert",
       "tag": "Thực tiễn",
-      "question": "Tại sao hệ mã thay thế đơn bảng có không gian khóa 26! ≈ 4 × 10^26 (lớn hơn rất nhiều so với 2^56 ≈ 7.2 × 10^16 của DES), nhưng trên thực tế lại yếu hơn DES hàng bậc độ lớn?",
+      "question": "Hệ mã thay thế đơn bảng trên bảng chữ cái tiếng Anh có không gian khóa 26! ≈ 4 × 10^26 (lớn hơn hàng tỷ lần so với 2^56 ≈ 7,2 × 10^16 của DES), nhưng thực tế lại bị phá nhanh hơn DES rất nhiều. Nguyên nhân mật mã học cốt lõi là gì?",
       "options": [
-        "Vì 26! là số lẻ nên không tồn tại phép nghịch đảo modulo trên máy tính nhị phân",
-        "Vì không gian khóa của mã thay thế chỉ lớn khi văn bản dài dưới 26 ký tự",
-        "Vì độ an toàn không chỉ đo bằng kích thước không gian khóa chống vét cạn mà còn phụ thuộc khả năng che giấu cấu trúc thống kê: mã thay thế bảo toàn tần suất ngôn ngữ, còn DES kết hợp Confusion và Diffusion qua 16 vòng",
-        "Vì DES sử dụng hai khóa khác nhau trong khi mã thay thế dùng chung một khóa"
+        "Mã thay thế đơn bảng không tồn tại phép nghịch đảo modulo 26 nên không thể xây dựng hàm giải mã tất định cho văn bản dài",
+        "Không gian khóa 26! chỉ đạt được khi độ dài văn bản nhỏ hơn 26 ký tự, còn với văn bản dài thì số khóa giảm xuống còn 26",
+        "Mã thay thế giữ nguyên tần suất thống kê của ngôn ngữ, còn DES xóa cấu trúc thống kê nhờ Confusion và Diffusion 16 vòng",
+        "DES sử dụng hai khóa độc lập cho mã hóa và giải mã theo cơ chế khóa công khai, còn mã thay thế chỉ dùng một khóa cố định"
       ],
       "correct": 2,
-      "explanation": "Không gian khóa lớn chỉ là điều kiện cần chứ chưa đủ; một hệ mật dễ dàng bị phá bằng phân tích thống kê nếu không xóa được tính dư thừa của bản rõ như các vòng S-box/hoán vị trong DES.",
+      "explanation": "Kích thước không gian khóa lớn chỉ ngăn vét cạn thuần túy; một hệ mật sẽ sụp đổ nhanh chóng trước phân tích tần suất nếu không kết hợp làm rối (Confusion) và khuếch tán (Diffusion) như DES.",
       "optionExplanations": [
-        "SAI: 26! là số chẵn (chứa thừa số 2) và độ an toàn của mã thay thế không phụ thuộc vào tính chẵn lẻ của 26!.",
-        "SAI: Không gian khóa 26! không phụ thuộc vào độ dài văn bản (dù văn bản dài hơn giúp phá dễ hơn).",
-        "ĐÚNG: Không gian khóa lớn chỉ ngăn vét cạn; mã thay thế giữ nguyên cấu trúc thống kê ngôn ngữ nên dễ bị phá, còn DES xóa cấu trúc thống kê nhờ Confusion và Diffusion qua 16 vòng.",
-        "SAI: Cả mã thay thế đơn bảng lẫn DES đều là hệ mật đối xứng dùng chung một khóa."
+        "SAI: Mọi phép hoán vị trên bảng 26 chữ cái đều là song ánh nên luôn có hàm giải mã ngược duy nhất và tất định.",
+        "SAI: Không gian khóa 26! của mã thay thế là hằng số cố định, không phụ thuộc vào độ dài văn bản đầu vào.",
+        "ĐÚNG: Mã thay thế đơn bảng bảo toàn tần suất ký tự/cặp ký tự nên dễ bị phá bằng phân tích thống kê, còn DES xóa dấu vết thống kê nhờ Confusion và Diffusion qua 16 vòng.",
+        "SAI: Cả mã thay thế đơn bảng lẫn DES đều là hệ mật mã đối xứng sử dụng chung một khóa bí mật."
       ]
     },
     {
       "id": "c5_q69",
       "level": "expert",
       "tag": "Kinh tế - Xã hội",
-      "question": "Để một giao dịch hợp đồng thương mại điện tử xuyên biên giới tại Việt Nam đáp ứng đồng thời cả 5 mục tiêu bảo mật (Bí mật, Toàn vẹn, Sẵn dùng, Xác thực, Không thể chối bỏ), kiến trúc phối hợp nào dưới đây là toàn diện nhất?",
+      "question": "Một doanh nghiệp triển khai cổng ký hợp đồng điện tử xuyên biên giới bằng cách: mã hóa kênh truyền qua HTTPS/TLS, xác thực đăng nhập bằng mật khẩu kèm OTP SMS và sao lưu dữ liệu đa vùng. Tuy nhiên, hệ thống KHÔNG áp dụng chữ ký số gắn chứng chỉ X.509 cho nội dung tệp hợp đồng. Mục tiêu bảo mật nào bị thiếu hụt nghiêm trọng nhất về mặt pháp lý?",
       "options": [
-        "Chỉ cần mã hóa tệp hợp đồng bằng mật khẩu chia sẻ qua điện thoại và lưu trên một máy chủ đơn lẻ",
-        "Chỉ cần băm tài liệu bằng MD5 rồi gửi công khai qua email để mọi bên đối chiếu",
-        "Chỉ triển khai tường lửa chu vi mà không cần chứng chỉ số hay chữ ký điện tử",
-        "Kết hợp mã hóa truyền tải SSL/TLS (đối xứng + bất đối xứng), chữ ký số gắn chứng chỉ X.509 cùng hàm băm mạnh, và hạ tầng quản trị dự phòng – sao lưu theo chiều sâu"
+        "Tính bí mật (Confidentiality) trên đường truyền Internet giữa trình duyệt khách hàng và máy chủ ứng dụng",
+        "Tính sẵn dùng (Availability) của kho lưu trữ hợp đồng khi một trung tâm dữ liệu gặp sự cố mất điện diện rộng",
+        "Tính xác thực phiên đăng nhập (Session Authentication) nhằm ngăn truy cập trái phép bằng mật khẩu bị lộ",
+        "Tính không thể chối bỏ (Non-repudiation) và bằng chứng toàn vẹn lâu dài gắn với danh tính pháp lý bên ký"
       ],
       "correct": 3,
-      "explanation": "Không một cơ chế mật mã đơn lẻ nào đáp ứng đủ cả 5 mục tiêu; cần kết hợp mã hóa bảo mật kênh, chữ ký số/PKI cho xác thực và chống chối bỏ, cùng quản trị hạ tầng cho tính sẵn dùng.",
+      "explanation": "HTTPS/TLS chỉ bảo vệ dữ liệu trên đường truyền, OTP SMS chỉ xác thực phiên đăng nhập, còn sao lưu đảm bảo tính sẵn dùng; thiếu chữ ký số X.509 đồng nghĩa không có bằng chứng mật mã chống chối bỏ sau khi hợp đồng được lưu trữ.",
       "optionExplanations": [
-        "SAI: Chia sẻ mật khẩu qua điện thoại dễ bị nghe lén, còn lưu máy chủ đơn lẻ không đảm bảo tính sẵn dùng và chống chối bỏ.",
-        "SAI: Gửi công khai kèm MD5 không có tính bí mật, không xác thực người ký và MD5 không đủ mạnh cho hợp đồng hiện đại.",
-        "SAI: Tường lửa chu vi không tạo được chữ ký pháp lý, không chống chối bỏ và không mã hóa nội dung hợp đồng đầu cuối.",
-        "ĐÚNG: Phối hợp SSL/TLS (bí mật truyền tải), chữ ký số X.509 + hàm băm mạnh (toàn vẹn, xác thực, chống chối bỏ) và dự phòng/sao lưu (sẵn dùng) đáp ứng đủ cả 5 mục tiêu."
+        "SAI: Tính bí mật trên đường truyền đã được giao thức HTTPS/TLS bảo vệ bằng mã hóa lai.",
+        "SAI: Tính sẵn dùng khi sự cố trung tâm dữ liệu đã được xử lý nhờ cơ chế sao lưu phân tán đa vùng.",
+        "SAI: Xác thực phiên đăng nhập đã được tăng cường bằng cơ chế hai yếu tố mật khẩu kết hợp OTP SMS.",
+        "ĐÚNG: Không có chữ ký số gắn chứng chỉ X.509 trên tệp hợp đồng sẽ thiếu tính không thể chối bỏ (Non-repudiation) và bằng chứng toàn vẹn pháp lý lâu dài."
       ]
     },
     {
       "id": "c5_q70",
       "level": "expert",
       "tag": "Kinh tế - Xã hội",
-      "question": "Phân tích nghịch lý giữa lý thuyết và triển khai kinh tế – xã hội của One-Time Pad (OTP): vì sao hệ mật duy nhất đạt an toàn không điều kiện lại không thể thay thế các hệ mật tính toán (như AES/TLS) trong chuyển đổi số hiện đại?",
+      "question": "One-Time Pad (OTP) là hệ mật duy nhất được chứng minh đạt độ an toàn không điều kiện theo lý thuyết thông tin của Shannon, nhưng hoàn toàn không thể thay thế AES trong hạ tầng ngân hàng và đám mây hiện đại. Nguyên nhân quyết định nhất là gì?",
       "options": [
-        "Vì bài toán sinh khóa bằng TRNG, lưu trữ an toàn và phân phối khóa dài bằng đúng tổng dung lượng dữ liệu (hàng terabyte/petabyte) trên kênh bí mật riêng tạo chi phí vận hành và rủi ro hậu cần bất khả thi",
-        "Vì thuật toán OTP quá phức tạp về mặt toán học khiến các CPU hiện đại không thể thực hiện phép XOR",
-        "Vì OTP chỉ bảo vệ được văn bản tiếng Anh và không tương thích với dữ liệu nhị phân",
-        "Vì pháp luật quốc tế cấm sử dụng phép toán XOR trong các hệ thống thương mại điện tử"
+        "Bài toán sinh khóa TRNG, lưu trữ và phân phối khóa dài bằng toàn bộ dữ liệu qua kênh bí mật có chi phí bất khả thi",
+        "Phép toán XOR trên từng bit của OTP tiêu tốn chu kỳ CPU và năng lượng cao hơn nhiều lần so với 14 vòng biến đổi của AES",
+        "OTP chỉ áp dụng được cho văn bản thuần bảng chữ cái Latinh Z_26 nên không tương thích với dữ liệu nhị phân đa phương tiện",
+        "OTP không có khả năng chống lại máy tính lượng tử do thuật toán Grover rút ngắn độ dài khóa hiệu dụng xuống còn một nửa"
       ],
       "correct": 0,
-      "explanation": "Dù OTP bất khả xâm phạm về lý thuyết thông tin, yêu cầu khóa ngẫu nhiên thực dùng một lần dài bằng bản rõ chuyển gánh nặng bảo mật sang bài toán phân phối khóa không thể mở rộng ở quy mô xã hội số.",
+      "explanation": "OTP chuyển toàn bộ độ khó bảo mật sang bài toán hậu cần quản lý khóa: phải sinh khóa ngẫu nhiên thực (TRNG), không bao giờ tái sử dụng và vận chuyển an toàn khối lượng khóa ngang bằng hàng terabyte/petabyte dữ liệu.",
       "optionExplanations": [
-        "ĐÚNG: Nhu cầu tạo khóa ngẫu nhiên thực (TRNG), lưu trữ và vận chuyển khóa dài bằng toàn bộ dữ liệu (hàng TB/PB) qua kênh bí mật riêng là bất khả thi về chi phí và hậu cần.",
-        "SAI: Phép XOR của OTP cực kỳ đơn giản và nhanh nhất trên mọi CPU hiện đại.",
-        "SAI: OTP hoạt động trực tiếp trên mức bit nhị phân nên mã hóa được mọi định dạng dữ liệu số.",
-        "SAI: Không có luật quốc tế nào cấm phép toán XOR; hạn chế của OTP hoàn toàn đến từ bài toán quản lý và phân phối khóa."
+        "ĐÚNG: Nhu cầu sinh khóa ngẫu nhiên thực (TRNG), lưu trữ và phân phối khóa dài bằng toàn bộ dung lượng dữ liệu qua kênh bí mật riêng là bất khả thi về chi phí và vận hành.",
+        "SAI: Phép XOR từng bit của OTP cực kỳ nhẹ và nhanh hơn nhiều lần so với 10–14 vòng mã hóa của AES.",
+        "SAI: OTP hoạt động trực tiếp trên chuỗi bit nhị phân Z_2 nên mã hóa được mọi định dạng dữ liệu số.",
+        "SAI: Độ an toàn không điều kiện của OTP dùng TRNG đứng vững trước mọi năng lực tính toán, kể cả máy tính lượng tử."
       ]
     }
   ]

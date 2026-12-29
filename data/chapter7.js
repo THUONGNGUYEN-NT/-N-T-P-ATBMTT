@@ -735,261 +735,261 @@ window.QUIZ_CHAPTERS.push({
     {
       id: "c7_q37",
       level: "hard",
-      tag: "Kinh tế - Xã hội",
-      question: "Nhiều doanh nghiệp phần mềm Việt Nam khi xuất khẩu dịch vụ gia công CNTT sang Nhật Bản, EU và Mỹ coi chứng chỉ ISO/IEC 27001 là \"giấy thông hành\" bắt buộc. Ý nghĩa kinh tế – kỹ thuật cốt lõi của việc đạt chứng nhận này (thông qua tổ chức đáp ứng ISO/IEC 27006) là gì?",
+      tag: "ISO/IEC 27000",
+      question: "Khi đối chiếu vai trò và mối quan hệ giữa các tiêu chuẩn cốt lõi trong họ ISO/IEC 27000, nhận định nào sau đây là SAI?",
       options: [
-        "Chứng minh với đối tác quốc tế rằng doanh nghiệp vận hành ISMS đạt chuẩn toàn cầu để bảo vệ dữ liệu và mã nguồn khách hàng",
-        "Giúp doanh nghiệp được miễn toàn bộ nghĩa vụ tuân thủ pháp luật về bảo vệ dữ liệu cá nhân tại thị trường đối tác",
-        "Đảm bảo tuyệt đối 100% rằng doanh nghiệp sẽ không bao giờ bị tin tặc tấn công hay rò rỉ dữ liệu trong tương lai",
-        "Cho phép doanh nghiệp tự cấp chứng chỉ an ninh thông tin cho các công ty con mà không cần kiểm toán độc lập"
+        "ISO/IEC 27001 kế thừa BS 7799:2, quy định yêu cầu ISMS và tập trung vào việc cần làm thay vì cách làm",
+        "ISO/IEC 27002 đổi tên từ ISO/IEC 17799, kế thừa BS 7799:1 và cung cấp 127 điều khuyến nghị thực hành",
+        "ISO/IEC 27005 áp đặt một phương pháp định lượng rủi ro cố định và cấp chứng nhận thay cho ISO/IEC 27006",
+        "ISO/IEC 27003 hướng dẫn thực thi ISMS, còn ISO/IEC 27004 quy định các thước đo và chỉ số đánh giá ATTT"
       ],
-      correct: 0,
-      explanation: "Chứng chỉ ISO/IEC 27001 được cấp bởi tổ chức kiểm toán – chứng nhận uy tín (đáp ứng ISO/IEC 27006) tạo niềm tin thương mại quốc tế, chứng minh doanh nghiệp có quy trình quản lý rủi ro và bảo vệ tài sản thông tin bài bản.",
+      correct: 2,
+      explanation: "ISO/IEC 27005 hỗ trợ quản lý rủi ro cho ISO/IEC 27001 nhưng KHÔNG áp đặt một phương pháp phân tích rủi ro cụ thể nào và không phải chuẩn cấp chứng nhận (chuẩn dành cho tổ chức kiểm toán, chứng nhận ISMS là ISO/IEC 27006).",
       optionExplanations: [
-        "ĐÚNG: Chứng nhận ISO/IEC 27001 từ đơn vị đạt chuẩn ISO/IEC 27006 giúp doanh nghiệp CNTT Việt Nam vượt qua rào cản niềm tin, đáp ứng điều kiện đấu thầu xuất khẩu phần mềm ra toàn cầu.",
-        "SAI: Đạt chứng chỉ ISO 27001 hỗ trợ tuân thủ chứ không bao giờ miễn trừ nghĩa vụ chấp hành luật pháp tại quốc gia sở tại hay thị trường xuất khẩu.",
-        "SAI: Không có chứng chỉ nào đảm bảo an toàn 100% tuyệt đối; ISMS chỉ giúp quản lý và giảm rủi ro về mức chấp nhận được.",
-        "SAI: Doanh nghiệp có chứng chỉ ISO 27001 không trở thành tổ chức chứng nhận (Certification Body theo ISO 27006) để tự cấp chứng chỉ cho bên khác."
+        "SAI: Nhận định này ĐÚNG về bản chất ISO/IEC 27001 (kế thừa BS 7799:2, nêu 'what to do' chứ không chỉ 'how to do').",
+        "SAI: Nhận định này ĐÚNG vì ISO/IEC 27002 đổi tên từ ISO/IEC 17799 (năm 2007), kế thừa BS 7799:1 và gồm 127 điều khuyến nghị.",
+        "ĐÚNG: Đây là nhận định SAI. ISO/IEC 27005 không áp đặt một phương pháp đánh giá rủi ro cố định và không thay thế ISO/IEC 27006 trong việc quy định yêu cầu cho tổ chức chứng nhận.",
+        "SAI: Nhận định này ĐÚNG vì ISO/IEC 27003 là hướng dẫn thực thi ISMS, còn ISO/IEC 27004 là chuẩn về đo kiểm (Measurements and Metrics)."
       ]
     },
     {
       id: "c7_q38",
       level: "hard",
-      tag: "Thực tiễn",
-      question: "Tại một ngân hàng số vận hành ISMS theo ISO/IEC 27001:2005, bộ phận ATTT thực hiện hai nhóm việc: (1) Tiến hành kiểm toán nội bộ định kỳ, rà soát nhật ký sự kiện an ninh; (2) Cập nhật quy trình vá lỗ hổng dựa trên bài học từ sự cố và báo cáo kết quả cải tiến cho ban lãnh đạo. Hai nhóm việc này lần lượt thuộc pha nào của PDCA?",
+      tag: "ISO/IEC 27000",
+      question: "Xét 4 nhận định về phân bổ hoạt động trong chu trình PDCA của ISO/IEC 27001:2005:\n(1) Chuẩn bị Tuyên bố áp dụng (Statement of Applicability) và lựa chọn mục tiêu kiểm soát thuộc pha Plan.\n(2) Triển khai chương trình giáo dục ý thức ATTT và thủ tục phản ứng sự cố thuộc pha Check.\n(3) Thực hiện kiểm toán nội bộ ISMS và ghi nhận các sự kiện ảnh hưởng đến ISMS thuộc pha Check.\n(4) Thực hiện hành động sửa chữa, ngăn chặn và phổ biến bài học kinh nghiệm thuộc pha Do.\nTổ hợp nhận định nào là ĐÚNG?",
       options: [
-        "Nhóm (1) thuộc pha Plan; Nhóm (2) thuộc pha Do",
-        "Nhóm (1) thuộc pha Do; Nhóm (2) thuộc pha Check",
-        "Nhóm (1) thuộc pha Check; Nhóm (2) thuộc pha Act",
-        "Nhóm (1) thuộc pha Act; Nhóm (2) thuộc pha Plan"
+        "(1) và (2) đều đúng",
+        "(1) và (3) đều đúng",
+        "(2) và (4) đều đúng",
+        "(1), (3) và (4) đúng"
       ],
-      correct: 2,
-      explanation: "Theo ISO/IEC 27001:2005, kiểm toán nội bộ và ghi nhận/rà soát sự kiện ảnh hưởng đến ISMS nằm ở pha Check; còn áp dụng bài học kinh nghiệm, thực hiện hành động sửa chữa/ngăn chặn và trao đổi kết quả với các bên quan tâm thuộc pha Act.",
+      correct: 1,
+      explanation: "Trong ISO/IEC 27001:2005: Tuyên bố áp dụng và chọn mục tiêu kiểm soát thuộc pha Plan (1 đúng); kiểm toán nội bộ và ghi nhận sự kiện thuộc pha Check (3 đúng). Ngược lại, đào tạo ý thức và phản ứng sự cố thuộc pha Do (2 sai), còn hành động sửa chữa/ngăn chặn và bài học kinh nghiệm thuộc pha Act (4 sai).",
       optionExplanations: [
-        "SAI: Pha Plan tập trung thiết lập phạm vi, chính sách và đánh giá rủi ro; pha Do triển khai kiểm soát và đào tạo, không phải kiểm toán và cải tiến sau bài học.",
-        "SAI: Kiểm toán nội bộ không thuộc pha Do mà là hoạt động đặc trưng của pha Check.",
-        "ĐÚNG: Kiểm toán nội bộ và ghi nhận sự kiện thuộc pha Check (Kiểm tra); áp dụng bài học, cải tiến và thông tin cho các bên quan tâm thuộc pha Act (Hành động).",
-        "SAI: Thứ tự bị đảo ngược vì phải kiểm tra (Check) phát hiện vấn đề trước khi hành động cải tiến (Act)."
+        "SAI: Nhận định (1) đúng nhưng (2) sai vì đào tạo ý thức và thủ tục phản ứng sự cố thuộc pha Do, không phải pha Check.",
+        "ĐÚNG: Cả (1) và (3) đều khớp chính xác với phân chia công việc của pha Plan và pha Check trong ISO/IEC 27001:2005.",
+        "SAI: Cả (2) và (4) đều gán nhầm pha giữa Do, Check và Act.",
+        "SAI: Nhận định (1) và (3) đúng nhưng (4) sai vì hành động sửa chữa, ngăn chặn và áp dụng bài học kinh nghiệm thuộc pha Act."
       ]
     },
     {
       id: "c7_q39",
       level: "hard",
-      tag: "Thực tiễn",
-      question: "Một sàn thương mại điện tử quy mô vừa và lớn đang tăng trưởng nhanh muốn sớm nhận được sự ủng hộ của ban giám đốc, triển khai ngay kiểm soát bảo vệ ban đầu rồi mới đánh giá sâu hệ thống thanh toán lõi. Doanh nghiệp nên chọn phương pháp đánh giá rủi ro nào và phải cảnh giác nhược điểm nào của nó?",
+      tag: "Quản lý rủi ro",
+      question: "Một sàn thương mại điện tử quy mô vừa và lớn muốn nhanh chóng có mức bảo vệ cơ bản trên toàn hệ thống, đồng thời đánh giá sớm các phân hệ thanh toán trọng yếu trước khi tiến tới đánh giá toàn diện. Cố vấn ATTT đồng thời cảnh báo về nhược điểm đặc thù của phương pháp phù hợp nhất này. Phương pháp và nhược điểm tương ứng là gì?",
       options: [
-        "Chọn Baseline approach; cảnh giác chi phí thuê chuyên gia quá lớn làm chậm dự án",
-        "Chọn Combined approach; cảnh giác đánh giá mức cao ban đầu thiếu chính xác khiến áp dụng kiểm soát sai trong lúc chờ đánh giá chi tiết",
-        "Chọn Informal approach; cảnh giác việc phải viết báo cáo chi tiết 9 bước cho mọi máy trạm nhân viên",
-        "Chọn Detailed risk analysis ngay từ ngày đầu; cảnh giác việc kiểm soát quá sơ sài ở tầng thanh toán"
+        "Baseline approach — rủi ro mức chuẩn chung quá cao gây tốn kém hoặc quá thấp gây hổng an ninh",
+        "Informal approach — rủi ro kết quả đánh giá thiếu toàn diện và dễ chịu tác động quan điểm cá nhân",
+        "Detailed approach — rủi ro kéo dài thời gian phân tích làm chậm triển khai biện pháp bảo vệ kịp thời",
+        "Combined approach — rủi ro phân loại mức cao ban đầu thiếu chuẩn xác khiến chọn sai kiểm soát sớm"
       ],
-      correct: 1,
-      explanation: "Phương pháp kết hợp (Combined approach) phù hợp với tổ chức quy mô vừa và lớn, dễ đạt đồng thuận quản lý và bảo vệ sớm; tuy nhiên nếu đánh giá mức cao giai đoạn đầu sai lệch có thể dẫn đến áp dụng kiểm soát không phù hợp trước khi kịp đánh giá chi tiết.",
+      correct: 3,
+      explanation: "Doanh nghiệp quy mô vừa và lớn cần bảo vệ nhanh theo lộ trình sâu dần (Baseline → Informal cho phân hệ trọng yếu → Detailed) nên chọn Combined approach; nhược điểm đặc thù là nếu đánh giá mức cao ban đầu không chính xác có thể dẫn đến áp dụng kiểm soát chưa phù hợp trong khi chờ đánh giá chi tiết.",
       optionExplanations: [
-        "SAI: Baseline chỉ phù hợp tổ chức quy mô nhỏ và ưu điểm của nó chính là không tốn nhiều chi phí thuê chuyên gia bổ sung.",
-        "ĐÚNG: Combined approach đáp ứng đúng yêu cầu bảo vệ nhanh và có lộ trình sâu dần cho doanh nghiệp vừa và lớn, nhưng tiềm ẩn rủi ro nếu phân loại mức cao ban đầu thiếu chính xác.",
-        "SAI: Informal approach phù hợp quy mô nhỏ và vừa, không thực hiện quy trình 9 bước chi tiết cho toàn bộ máy trạm.",
-        "SAI: Detailed risk analysis tốn nhiều thời gian nên dễ gây chậm trễ giai đoạn đầu, trái với mục tiêu triển khai sớm biện pháp bảo vệ."
+        "SAI: Tuy nêu đúng nhược điểm của Baseline approach, phương pháp này chỉ phù hợp tổ chức quy mô nhỏ, không đáp ứng lộ trình đánh giá sâu phân hệ thanh toán.",
+        "SAI: Tuy nêu đúng nhược điểm của Informal approach, phương pháp này phù hợp quy mô nhỏ và vừa chứ không phải lộ trình tích hợp 3 tầng cho doanh nghiệp vừa và lớn.",
+        "SAI: Tuy nêu đúng nhược điểm của Detailed approach, phương pháp này không đáp ứng yêu cầu triển khai nhanh mức bảo vệ ban đầu trên toàn hệ thống.",
+        "ĐÚNG: Combined approach khớp hoàn toàn mục tiêu bảo vệ nhanh và sâu dần của doanh nghiệp vừa và lớn, đi kèm rủi ro đặc thù nếu đánh giá mức cao ban đầu bị lệch."
       ]
     },
     {
       id: "c7_q40",
       level: "hard",
       tag: "Quản lý rủi ro",
-      question: "Trong quy trình 9 bước phân tích chi tiết rủi ro ATTT, tập hợp yếu tố nào sau đây là ĐẦU VÀO của Bước 5 (Xác định xác suất rủi ro) chứ KHÔNG phải đầu vào của Bước 6 (Phân tích các ảnh hưởng)?",
+      question: "Trong quy trình 9 bước phân tích chi tiết rủi ro ATTT, nhóm dữ liệu đầu vào gồm: động cơ của nguồn đe dọa, năng lực của mối đe dọa, bản chất lỗ hổng và các kiểm soát hiện có được sử dụng trực tiếp tại bước nào để tạo ra đầu ra tương ứng?",
       options: [
-        "Phân tích ảnh hưởng sứ mệnh, tầm quan trọng của tài sản và tính nhạy cảm của dữ liệu",
-        "Báo cáo đánh giá rủi ro trước đây, nhận xét kiểm toán và kết quả kiểm tra an ninh",
-        "Phần cứng, phần mềm, giao diện kết nối, dữ liệu thông tin và sứ mệnh của hệ thống",
-        "Động cơ của nguồn đe dọa, khả năng của đe dọa, bản chất lỗ hổng và các kiểm soát hiện có"
+        "Bước 5 (Xác định xác suất rủi ro) nhằm xuất ra mức đánh giá khả năng xảy ra rủi ro",
+        "Bước 6 (Phân tích các ảnh hưởng) nhằm xuất ra mức tác động đến bí mật, toàn vẹn, sẵn dùng",
+        "Bước 4 (Phân tích các kiểm soát) nhằm xuất ra danh sách kiểm soát hiện có và dự kiến",
+        "Bước 3 (Nhận dạng lỗ hổng bảo mật) nhằm xuất ra danh mục các lỗ hổng tiềm tàng"
       ],
-      correct: 3,
-      explanation: "Bước 5 (Xác định xác suất rủi ro) sử dụng đầu vào gồm: động cơ nguồn đe dọa, khả năng của đe dọa, bản chất lỗ hổng bảo mật và các kiểm soát hiện có. Trong khi Bước 6 (Phân tích ảnh hưởng CIA) dùng phân tích ảnh hưởng sứ mệnh, tầm quan trọng tài sản và tính nhạy cảm dữ liệu.",
+      correct: 0,
+      explanation: "Bước 5 (Xác định xác suất rủi ro) nhận đầu vào gồm động cơ nguồn đe dọa, khả năng của mối đe dọa, bản chất lỗ hổng và các kiểm soát hiện có để xuất ra mức đánh giá xác suất xảy ra rủi ro.",
       optionExplanations: [
-        "SAI: Đây chính là tập hợp các đầu vào của Bước 6 (Phân tích các ảnh hưởng đến tính bí mật, toàn vẹn, sẵn dùng).",
-        "SAI: Đây là các đầu vào của Bước 3 (Nhận dạng các lỗ hổng bảo mật).",
-        "SAI: Đây là các đầu vào của Bước 1 (Mô tả đặc điểm hệ thống).",
-        "ĐÚNG: Xác suất một rủi ro xảy ra phụ thuộc trực tiếp vào động cơ/năng lực của mối đe dọa, bản chất lỗ hổng và mức độ hiệu quả của kiểm soát hiện có."
+        "ĐÚNG: Xác suất một lỗ hổng bị khai thác phụ thuộc trực tiếp vào động cơ/năng lực nguồn đe dọa, bản chất lỗ hổng và hiệu lực kiểm soát hiện có — đây là đầu vào chuẩn của Bước 5.",
+        "SAI: Bước 6 sử dụng đầu vào là phân tích ảnh hưởng sứ mệnh, tầm quan trọng của tài sản và tính nhạy cảm của dữ liệu.",
+        "SAI: Bước 4 sử dụng đầu vào là các kiểm soát hiện có và kiểm soát được lập kế hoạch, không trực tiếp tính xác suất từ động cơ mối đe dọa.",
+        "SAI: Bước 3 sử dụng báo cáo đánh giá rủi ro trước đây, nhận xét kiểm toán và kết quả kiểm tra an ninh hệ thống."
       ]
     },
     {
       id: "c7_q41",
       level: "hard",
       tag: "Quản lý rủi ro",
-      question: "Khi thực hiện 3 bước đầu của quy trình 9 bước phân tích chi tiết rủi ro ATTT, cặp ghép ĐẦU VÀO – ĐẦU RA nào sau đây là CHÍNH XÁC?",
+      question: "Xét 4 nhận định về đầu vào và đầu ra trong quy trình 9 bước phân tích chi tiết rủi ro ATTT:\n(1) Bước 1 nhận phần cứng, phần mềm, dữ liệu, con người, sứ mệnh để xuất ranh giới và tính trọng yếu của hệ thống.\n(2) Bước 2 sử dụng nhận xét kiểm toán hệ thống và kết quả kiểm tra an ninh để xuất danh sách mối đe dọa.\n(3) Bước 6 sử dụng phân tích ảnh hưởng sứ mệnh, tầm quan trọng tài sản và tính nhạy cảm dữ liệu để đánh giá ảnh hưởng.\n(4) Bước 7 trực tiếp xuất Báo cáo đánh giá rủi ro hoàn chỉnh làm tài liệu bàn giao cuối cùng.\nTổ hợp nhận định nào là ĐÚNG?",
       options: [
-        "Bước 1 nhận phần cứng, phần mềm, dữ liệu, con người, sứ mệnh → xuất ranh giới, chức năng, tính trọng yếu và tính nhạy cảm",
-        "Bước 2 nhận nhận xét kiểm toán hệ thống và kết quả kiểm tra an ninh → xuất danh sách các kiểm soát được lập kế hoạch",
-        "Bước 3 nhận lịch sử tấn công và dữ liệu từ phương tiện truyền thông → xuất báo cáo đánh giá rủi ro hoàn chỉnh",
-        "Bước 1 nhận danh sách kiểm soát hiện có → xuất danh sách lỗ hổng bảo mật tiềm tàng của hệ thống"
+        "(1) và (2) đều đúng",
+        "(2) và (3) đều đúng",
+        "(1) và (3) đều đúng",
+        "(1), (2) và (4) đúng"
       ],
-      correct: 0,
-      explanation: "Bước 1 (Mô tả đặc điểm hệ thống) nhận đầu vào là phần cứng, phần mềm, giao diện, dữ liệu, con người, sứ mệnh để cho ra ranh giới, chức năng, tính trọng yếu và tính nhạy cảm của hệ thống/dữ liệu.",
+      correct: 2,
+      explanation: "Bước 1 (Mô tả đặc điểm hệ thống) và Bước 6 (Phân tích các ảnh hưởng) được mô tả chính xác ở (1) và (3). Nhận định (2) sai vì nhận xét kiểm toán và kết quả kiểm tra an ninh là đầu vào của Bước 3 (Nhận dạng lỗ hổng); (4) sai vì Báo cáo đánh giá rủi ro hoàn chỉnh là đầu ra của Bước 9.",
       optionExplanations: [
-        "ĐÚNG: Đây là mô tả chính xác đầu vào và đầu ra của Bước 1 (Mô tả đặc điểm hệ thống).",
-        "SAI: Nhận xét kiểm toán và kết quả kiểm tra an ninh là đầu vào của Bước 3 (Nhận dạng lỗ hổng), còn danh sách kiểm soát là đầu ra của Bước 4.",
-        "SAI: Lịch sử tấn công và dữ liệu truyền thông là đầu vào của Bước 2 (Nhận dạng mối đe dọa), còn báo cáo đánh giá rủi ro là đầu ra của Bước 9.",
-        "SAI: Kiểm soát hiện có là đầu vào Bước 4, còn danh sách lỗ hổng bảo mật tiềm tàng là đầu ra của Bước 3."
+        "SAI: Nhận định (2) sai vì đầu vào của Bước 2 là lịch sử tấn công, thông tin từ cơ quan an ninh và phương tiện truyền thông.",
+        "SAI: Nhận định (3) đúng nhưng (2) nhầm đầu vào của Bước 3 sang Bước 2.",
+        "ĐÚNG: Cả (1) và (3) đều phản ánh chính xác cặp đầu vào – đầu ra của Bước 1 và Bước 6 trong quy trình 9 bước.",
+        "SAI: Dù (1) đúng, cả (2) và (4) đều sai; Báo cáo đánh giá rủi ro là đầu ra của Bước 9 (Viết tài liệu kết quả phân tích), không phải Bước 7."
       ]
     },
     {
       id: "c7_q42",
       level: "hard",
       tag: "Thực thi ATTT",
-      question: "Một doanh nghiệp triển khai đồng bộ: (I) Ban hành chính sách ATTT và quy chuẩn bảo mật; (II) Cài đặt cơ chế xác thực đa yếu tố và tường lửa ngăn truy nhập trái phép; (III) Vận hành hệ thống cảnh báo xâm nhập kết hợp quy trình sao lưu khôi phục dữ liệu. Theo 6 loại kiểm soát trong bài học, (I), (II), (III) lần lượt minh họa tiêu biểu cho nhóm nào?",
+      question: "Một tổ chức triển khai đồng thời ba cơ chế bảo mật: (I) Hạ tầng định danh cơ bản và nền tảng ghi nhật ký dùng chung cho nhiều hệ thống bảo vệ khác; (II) Thủ tục bàn giao ca trực và quy trình kiểm tra ra vào phòng máy chủ do nhân sự thực thi; (III) Hệ thống cảnh báo xâm nhập kết hợp quy trình khôi phục dữ liệu sau sự cố. Theo 6 loại kiểm soát ATTT, (I), (II), (III) lần lượt thuộc nhóm nào?",
       options: [
-        "(I) Vận hành – (II) Hỗ trợ – (III) Quản lý",
-        "(I) Kỹ thuật – (II) Phát hiện & phục hồi – (III) Ngăn ngừa",
-        "(I) Quản lý – (II) Kỹ thuật & Ngăn ngừa – (III) Phát hiện & phục hồi",
-        "(I) Hỗ trợ – (II) Vận hành – (III) Quản lý"
+        "(I) Kiểm soát kỹ thuật — (II) Kiểm soát quản lý — (III) Kiểm soát ngăn ngừa",
+        "(I) Kiểm soát hỗ trợ — (II) Kiểm soát vận hành — (III) Kiểm soát phát hiện và phục hồi",
+        "(I) Kiểm soát ngăn ngừa — (II) Kiểm soát hỗ trợ — (III) Kiểm soát vận hành",
+        "(I) Kiểm soát quản lý — (II) Kiểm soát kỹ thuật — (III) Kiểm soát phát hiện và phục hồi"
       ],
-      correct: 2,
-      explanation: "Chính sách và chuẩn ATTT thuộc Kiểm soát quản lý; xác thực đa yếu tố và tường lửa vừa là Kiểm soát kỹ thuật vừa mang tính Ngăn ngừa; hệ thống cảnh báo kết hợp sao lưu khôi phục thuộc Kiểm soát phát hiện và phục hồi.",
+      correct: 1,
+      explanation: "Kiểm soát hỗ trợ (Supportive) là lớp nền tảng chung phục vụ nhiều kiểm soát khác (I); Kiểm soát vận hành (Operational) gồm các cơ chế/thủ tục thực thi chủ yếu bởi con người (II); Kiểm soát phát hiện và phục hồi (Detection & Recovery) cảnh báo vi phạm và khôi phục tài nguyên (III).",
       optionExplanations: [
-        "SAI: Chính sách và chuẩn ATTT thuộc Kiểm soát quản lý chứ không phải vận hành; cảnh báo và khôi phục thuộc phát hiện & phục hồi.",
-        "SAI: Ban hành chính sách không phải kiểm soát kỹ thuật; tường lửa ngăn truy nhập trái phép là kiểm soát ngăn ngừa chứ không phải phục hồi.",
-        "ĐÚNG: (I) là Management controls, (II) là Technical & Preventive controls, và (III) là Detection and recovery controls.",
-        "SAI: Cách gán nhóm ở phương án này sai lệch ở cả 3 thành phần so với định nghĩa 6 loại kiểm soát."
+        "SAI: Quy trình bàn giao ca trực và kiểm tra vật lý do con người thực hiện thuộc Kiểm soát vận hành, còn cảnh báo và khôi phục thuộc Phát hiện & phục hồi.",
+        "ĐÚNG: (I) là Supportive controls, (II) là Operational controls và (III) là Detection and recovery controls.",
+        "SAI: Cả ba vế đều gán sai bản chất chức năng giữa ngăn ngừa, hỗ trợ và vận hành.",
+        "SAI: Hạ tầng nền tảng chung là Kiểm soát hỗ trợ chứ không phải Kiểm soát quản lý (chính sách, chuẩn), còn quy trình con người không phải Kiểm soát kỹ thuật."
       ]
     },
     {
       id: "c7_q43",
       level: "hard",
       tag: "Thực thi ATTT",
-      question: "Theo chuẩn hướng dẫn quản lý rủi ro năm 2002 của NIST được trích dẫn trong giáo trình, một Kế hoạch đảm bảo an toàn (Security Plan) đầy đủ cần thể hiện rõ yếu tố nào sau đây để chuyển hóa kết quả đánh giá rủi ro thành hành động thực tế?",
+      question: "Trong quy trình 7 bước Thực thi quản lý ATTT (gắn với việc hình thành Kế hoạch đảm bảo an toàn theo hướng dẫn NIST 2002), đoạn trình tự nào sau đây phản ánh ĐÚNG thứ tự từ Bước 2 đến Bước 5?",
       options: [
-        "Chỉ cần liệt kê danh sách các lỗ hổng phần mềm mà không cần nêu nhân sự hay thời gian thực hiện",
-        "Rủi ro, kiểm soát khuyến nghị, ưu tiên, kiểm soát chọn theo lợi ích – chi phí, tài nguyên, nhân sự, mốc thời gian và yêu cầu bảo trì",
-        "Chỉ cần đính kèm bản sao các điều luật hình sự của quốc gia và quy tắc ứng xử nghề nghiệp quốc tế",
-        "Chỉ cần ghi nhận ngân sách tổng thể của phòng CNTT mà không gắn với từng rủi ro cụ thể"
+        "Lựa chọn kiểm soát → Phân tích lợi ích – chi phí → Xây dựng kế hoạch an toàn → Giao trách nhiệm",
+        "Giao trách nhiệm → Đánh giá lựa chọn kiểm soát → Phân tích lợi ích – chi phí → Lựa chọn kiểm soát",
+        "Đánh giá lựa chọn kiểm soát → Xây dựng kế hoạch an toàn → Phân tích lợi ích – chi phí → Giao trách nhiệm",
+        "Đánh giá lựa chọn kiểm soát → Phân tích lợi ích – chi phí → Lựa chọn kiểm soát → Giao trách nhiệm"
       ],
-      correct: 1,
-      explanation: "Kế hoạch đảm bảo an toàn theo NIST 2002 phải chi tiết hóa: các rủi ro (tài sản/đe dọa/lỗ hổng), kiểm soát khuyến nghị, hành động ưu tiên, kiểm soát được chọn (qua phân tích lợi ích – chi phí), tài nguyên, nhân sự chịu trách nhiệm, ngày bắt đầu/kết thúc và yêu cầu bảo trì.",
+      correct: 3,
+      explanation: "Trình tự 7 bước Thực thi quản lý ATTT là: (1) Sắp xếp ưu tiên → (2) Đánh giá các lựa chọn kiểm soát khuyến nghị → (3) Phân tích lợi ích – chi phí → (4) Lựa chọn các kiểm soát → (5) Giao trách nhiệm → (6) Xây dựng kế hoạch đảm bảo an toàn → (7) Thực thi kiểm soát đã chọn.",
       optionExplanations: [
-        "SAI: Thiếu nhân sự chịu trách nhiệm và mốc thời gian thì kế hoạch không thể giám sát và triển khai thực tế.",
-        "ĐÚNG: Đây là 8 nhóm thông tin chi tiết theo hướng dẫn quản lý rủi ro năm 2002 của NIST giúp triển khai nhanh và kiểm soát hiệu quả các vấn đề từ hồ sơ rủi ro.",
-        "SAI: Luật hình sự và quy tắc ứng xử không thay thế được kế hoạch hành động kỹ thuật – quản trị cụ thể cho từng rủi ro.",
-        "SAI: Một kế hoạch đảm bảo an toàn phải gắn từng kiểm soát được chọn với mức ưu tiên rủi ro và nguồn lực thực thi cụ thể."
+        "SAI: Phân tích lợi ích – chi phí (Bước 3) phải thực hiện trước khi Lựa chọn kiểm soát (Bước 4), và Giao trách nhiệm (Bước 5) diễn ra trước Xây dựng kế hoạch (Bước 6).",
+        "SAI: Giao trách nhiệm là Bước 5, chỉ được thực hiện sau khi đã chốt danh sách các kiểm soát được lựa chọn ở Bước 4.",
+        "SAI: Xây dựng kế hoạch đảm bảo an toàn là Bước 6, diễn ra sau Phân tích lợi ích – chi phí (Bước 3), Lựa chọn kiểm soát (Bước 4) và Giao trách nhiệm (Bước 5).",
+        "ĐÚNG: Trình tự Bước 2 → Bước 3 → Bước 4 → Bước 5 là Đánh giá lựa chọn kiểm soát → Phân tích lợi ích – chi phí → Lựa chọn kiểm soát → Giao trách nhiệm."
       ]
     },
     {
       id: "c7_q44",
       level: "hard",
-      tag: "Thực tiễn",
-      question: "Một doanh nghiệp nâng cấp hệ thống ERP để bổ sung tính năng kế toán mới nhưng bỏ qua việc rà soát ảnh hưởng an ninh, khiến quy tắc phân quyền cũ bị vô hiệu hóa. Sự cố này cho thấy doanh nghiệp đã yếu kém trực tiếp ở hai hoạt động nào của giai đoạn Thực thi tiếp tục (Follow-up)?",
+      tag: "Thực thi ATTT",
+      question: "Sau khi hệ thống ERP nâng cấp mô-đun kế toán gây vô hiệu hóa phân quyền cũ và phát sinh truy nhập trái phép, phòng ATTT rà soát 4 hoạt động của giai đoạn Thực thi tiếp tục (Follow-up). Nhận định nào sau đây là SAI về nhiệm vụ của từng hoạt động trong giai đoạn này?",
       options: [
-        "Mô tả đặc điểm hệ thống và viết tài liệu đánh giá rủi ro ban đầu",
-        "Đào tạo nhận thức văn hóa doanh nghiệp và ký cam kết bản quyền phần mềm",
-        "Xây dựng tuyên bố áp dụng và đàm phán hợp đồng bảo hiểm tài sản vật lý",
-        "Quản lý thay đổi & cấu hình và Bảo trì các kiểm soát an ninh"
+        "Kiểm tra hợp chuẩn có nhiệm vụ lưu vết phiên bản phần cứng, phần mềm để khôi phục khi nâng cấp thất bại",
+        "Quản lý thay đổi yêu cầu xem xét tác động vận hành, tính năng và an toàn trước khi áp dụng nâng cấp",
+        "Bảo trì kiểm soát bảo đảm các thay đổi hạ tầng không làm suy giảm hiệu lực của kiểm soát an ninh hiện có",
+        "Xử lý sự cố thiết lập cơ chế phát hiện, ứng phó và khắc phục kịp thời khi phát sinh vi phạm an ninh"
       ],
-      correct: 3,
-      explanation: "Trong Follow-up, Quản lý thay đổi yêu cầu mọi thay đổi hệ thống phải được xem xét kỹ cả vận hành, tính năng và an toàn; đồng thời Bảo trì kiểm soát phải đảm bảo các thay đổi hệ thống không gây ảnh hưởng tiêu cực đến các kiểm soát hiện có.",
+      correct: 0,
+      explanation: "Trong 4 hoạt động Follow-up, việc lưu vết phiên bản phần cứng, phần mềm và dấu vết cấu hình để khôi phục khi nâng cấp thất bại là nhiệm vụ của Quản lý cấu hình (Configuration Management), không phải Kiểm tra hợp chuẩn (Compliance checking).",
       optionExplanations: [
-        "SAI: Đây là Bước 1 và Bước 9 của giai đoạn Phân tích chi tiết rủi ro, không phải hoạt động thuộc giai đoạn Thực thi tiếp tục (Follow-up).",
-        "SAI: Cam kết bản quyền phần mềm không giải quyết lỗi mất phân quyền khi nâng cấp tính năng ERP.",
-        "SAI: Tuyên bố áp dụng thuộc pha Plan của ISO 27001, không phải cơ chế kiểm soát thay đổi trong vận hành.",
-        "ĐÚNG: Quản lý thay đổi & cấu hình (xem xét khía cạnh an toàn trước khi nâng cấp) và Bảo trì kiểm soát (ngăn thay đổi làm hỏng kiểm soát cũ) đã bị bỏ sót."
+        "ĐÚNG: Đây là nhận định SAI. Lưu vết phiên bản để khôi phục khi nâng cấp thất bại thuộc Quản lý cấu hình; Kiểm tra hợp chuẩn (kiểm toán) nhằm đánh giá mức độ tuân thủ quy trình và chính sách an toàn.",
+        "SAI: Nhận định này ĐÚNG về bản chất của Quản lý thay đổi (Change Management) trong giai đoạn Follow-up.",
+        "SAI: Nhận định này ĐÚNG về bản chất của Bảo trì các kiểm soát an ninh (Security Control Maintenance).",
+        "SAI: Nhận định này ĐÚNG về bản chất của hoạt động Xử lý sự cố (Incident Handling) trong Follow-up."
       ]
     },
     {
       id: "c7_q45",
       level: "hard",
       tag: "Kinh tế - Xã hội",
-      question: "Một nhân viên của công ty tài chính tự ý đánh cắp và bán dữ liệu cá nhân của hàng nghìn khách hàng ra bên ngoài, gây thiệt hại kinh tế nghiêm trọng cho khách hàng. Theo nguyên tắc Trách nhiệm của tổ chức (Organization Liability), hệ quả pháp lý nào sau đây là ĐÚNG?",
+      question: "Một nhân viên kỹ thuật tại công ty tài chính lợi dụng quyền truy nhập nội bộ để đánh cắp và bán dữ liệu cá nhân của hàng nghìn khách hàng, trái với nội quy công ty. Theo nguyên tắc Trách nhiệm của tổ chức (Organization Liability), nhận định nào sau đây là CHÍNH XÁC?",
       options: [
-        "Nhân viên có thể bị truy cứu trách nhiệm cá nhân, đồng thời công ty vẫn phải chịu trách nhiệm pháp lý và tài chính để đền bù thiệt hại cho khách hàng",
-        "Chỉ cá nhân nhân viên phải chịu trách nhiệm hình sự, còn công ty được miễn hoàn toàn trách nhiệm bồi thường vì nhân viên làm trái nội quy",
-        "Công ty chỉ phải chịu trách nhiệm nếu trước đó có ký điều khoản bồi thường trong hợp đồng lao động với nhân viên đó",
-        "Trách nhiệm của tổ chức chỉ giới hạn trong phạm vi luật hợp đồng nên khách hàng không có quyền yêu cầu hoàn trả hay đền bù"
+        "Nghĩa vụ bồi thường của công ty chỉ phát sinh nếu công ty chưa từng ban hành chính sách bảo mật dữ liệu",
+        "Trách nhiệm của tổ chức giới hạn trong luật hợp đồng nên khách hàng phải trực tiếp khởi kiện nhân viên",
+        "Trách nhiệm của tổ chức mở rộng ngoài luật hình sự và hợp đồng, bao gồm nghĩa vụ đền bù thiệt hại tài chính",
+        "Trách nhiệm pháp lý đối với khách hàng chấm dứt ngay khi công ty ban hành quyết định sa thải nhân viên đó"
       ],
-      correct: 0,
-      explanation: "Trách nhiệm của tổ chức (Organization Liability) mở rộng ra ngoài luật hình sự và luật hợp đồng, bao gồm cả nghĩa vụ hoàn trả và đền bù tài chính cho thiệt hại do hành vi sai trái/phạm pháp của nhân viên gây ra cho bên thứ ba.",
+      correct: 2,
+      explanation: "Theo giáo trình, Trách nhiệm của tổ chức (Organization Liability) mở rộng ra ngoài phạm vi luật hình sự và luật hợp đồng, bao gồm nghĩa vụ hoàn trả và đền bù tài chính cho thiệt hại do hành vi sai trái của nhân viên gây ra cho khách hàng hoặc bên thứ ba.",
       optionExplanations: [
-        "ĐÚNG: Tương tự ví dụ bảo vệ siêu thị trong giáo trình, nhân viên sai phạm bị điều tra xử lý cá nhân, nhưng tổ chức chủ quản vẫn phải chịu trách nhiệm pháp lý và đền bù tài chính cho khách hàng.",
-        "SAI: Doanh nghiệp không thể rũ bỏ hoàn toàn trách nhiệm với khách hàng chỉ bằng lý do nhân viên tự ý làm trái nội quy.",
-        "SAI: Trách nhiệm pháp lý của tổ chức đối với bên thứ ba bị thiệt hại không phụ thuộc vào việc có điều khoản trong hợp đồng lao động hay không.",
-        "SAI: Tài liệu khẳng định rõ trách nhiệm của tổ chức được mở rộng NGOÀI phạm vi luật hình sự và luật hợp đồng, bao gồm cả nghĩa vụ đền bù."
+        "SAI: Dù công ty đã ban hành nội quy nội bộ, tổ chức vẫn có thể phải chịu trách nhiệm pháp lý và tài chính trước khách hàng bị thiệt hại.",
+        "SAI: Giáo trình khẳng định rõ trách nhiệm của tổ chức được mở rộng NGOÀI phạm vi luật hình sự và luật hợp đồng.",
+        "ĐÚNG: Tương tự ví dụ nhân viên bảo vệ siêu thị trong tài liệu, bên cạnh trách nhiệm cá nhân của nhân viên vi phạm, tổ chức vẫn phải chịu trách nhiệm hoàn trả và đền bù tài chính.",
+        "SAI: Sa thải nhân viên là biện pháp xử lý kỷ luật lao động nội bộ, không làm chấm dứt trách nhiệm bồi thường của tổ chức với khách hàng."
       ]
     },
     {
       id: "c7_q46",
       level: "hard",
       tag: "Thực tiễn",
-      question: "Một doanh nghiệp có vốn đầu tư nước ngoài tại Việt Nam muốn kỷ luật một trưởng phòng vì vi phạm chính sách ATTT, nhưng chính sách này chỉ lưu trong thư mục ẩn bằng tiếng Anh chuyên ngành khó hiểu, chưa từng yêu cầu ký xác nhận, và trước đó giám đốc từng vi phạm tương tự nhưng được bỏ qua. Chính sách này đã vi phạm những yêu cầu nào trong 5 yêu cầu của chính sách?",
+      question: "Một công ty có vốn đầu tư nước ngoài tại Việt Nam đăng tải chính sách ATTT rộng rãi trên cổng nội bộ, yêu cầu nhân viên ký cam kết và xử lý kỷ luật bình đẳng mọi cấp bậc. Tuy nhiên, văn bản chỉ dùng tiếng Anh chuyên ngành phức tạp, không có bản tiếng Việt và không giải thích thuật ngữ khiến nhân viên hiểu nhầm. Hai yêu cầu nào trong 5 yêu cầu của chính sách bị vi phạm trực tiếp nhất?",
       options: [
-        "Chỉ vi phạm duy nhất yêu cầu Phổ biến (Dissemination)",
-        "Chỉ vi phạm yêu cầu Xem xét (Review) và Tuân thủ (Obligation)",
-        "Vi phạm cả 5 yêu cầu: Phổ biến, Xem xét, Có thể hiểu, Tuân thủ và Áp dụng đồng đều",
-        "Không vi phạm yêu cầu nào vì chính sách nội bộ do lãnh đạo ban hành là có hiệu lực ngay"
+        "Yêu cầu Phổ biến chính sách và yêu cầu Tuân thủ cam kết",
+        "Yêu cầu Xem xét ngôn ngữ và yêu cầu Có thể hiểu rõ ràng",
+        "Yêu cầu Tuân thủ cam kết và yêu cầu Áp dụng đồng đều",
+        "Yêu cầu Phổ biến chính sách và yêu cầu Áp dụng đồng đều"
       ],
-      correct: 2,
-      explanation: "Tình huống trên đồng thời vi phạm cả 5 yêu cầu: để trong thư mục ẩn (thiếu Phổ biến), chỉ có tiếng Anh không có tiếng địa phương (thiếu Xem xét), thuật ngữ khó hiểu (thiếu Có thể hiểu), không ký cam kết (thiếu Tuân thủ) và bỏ qua cho giám đốc (thiếu Áp dụng đồng đều).",
+      correct: 1,
+      explanation: "Trong 5 yêu cầu của chính sách ATTT: công ty đã đảm bảo Phổ biến (đăng rộng rãi), Tuân thủ (ký cam kết) và Áp dụng đồng đều (bình đẳng mọi cấp), nhưng vi phạm Xem xét (Review — phải có bản bằng ngôn ngữ địa phương phù hợp) và Có thể hiểu (Comprehension — ngôn từ rõ ràng, dễ hiểu với người đọc).",
       optionExplanations: [
-        "SAI: Ngoài thiếu Phổ biến, tình huống còn thể hiện rõ thiếu đa ngôn ngữ, khó hiểu, thiếu cam kết và thiếu công bằng.",
-        "SAI: Phương án này bỏ sót 3 vi phạm rất rõ ràng là Phổ biến, Có thể hiểu và Áp dụng đồng đều.",
-        "ĐÚNG: Cả 5 tiêu chí (Dissemination, Review, Comprehension, Obligation, Uniform enforcement) đều bị vi phạm, khiến doanh nghiệp rất khó bảo vệ quyết định kỷ luật.",
-        "SAI: Với chính sách nội bộ, nếu không đáp ứng 5 yêu cầu trên thì nhân viên hoàn toàn có thể lấy sự thiếu hiểu biết hoặc thiếu công bằng làm cơ sở phản đối."
+        "SAI: Công ty đã đăng tải rộng rãi trên cổng nội bộ (đạt Phổ biến) và yêu cầu ký cam kết (đạt Tuân thủ).",
+        "ĐÚNG: Thiếu bản dịch tiếng Việt địa phương vi phạm yêu cầu Xem xét (Review), còn dùng thuật ngữ phức tạp không giải thích vi phạm yêu cầu Có thể hiểu (Comprehension).",
+        "SAI: Cả yêu cầu Tuân thủ (ký cam kết) và Áp dụng đồng đều (xử lý bình đẳng mọi cấp bậc) đều đã được đáp ứng trong tình huống.",
+        "SAI: Yêu cầu Phổ biến và Áp dụng đồng đều đều đã được thực hiện, vấn đề nằm ở rào cản ngôn ngữ và mức độ dễ hiểu."
       ]
     },
     {
       id: "c7_q47",
       level: "hard",
-      tag: "Kinh tế - Xã hội",
-      question: "Một công ty công nghệ Việt Nam ký hợp đồng phát triển phần mềm cho hai khách hàng tại Hoa Kỳ: một chuỗi bệnh viện lưu trữ hồ sơ bệnh án điện tử và một tập đoàn ngân hàng – bảo hiểm. Doanh nghiệp bắt buộc phải nghiên cứu tuân thủ cặp đạo luật riêng tư nào của Mỹ tương ứng với hai khách hàng này?",
+      tag: "Pháp luật quốc tế",
+      question: "Xét 4 nhận định về hệ thống pháp luật ATTT của Hoa Kỳ:\n(1) ECPA (1986) điều chỉnh việc bảo vệ quyền riêng tư truyền thông điện tử, còn HIPAA (1996) bảo vệ dữ liệu y tế bệnh nhân.\n(2) GLBA (1999) điều chỉnh hoạt động ATTT của các ngân hàng, công ty bảo hiểm và tổ chức dịch vụ tài chính.\n(3) FOIA (1966) cho phép công dân truy nhập mọi tài liệu chính phủ kể cả thông tin gây tổn hại an ninh quốc gia.\n(4) NIIPA (1996) sửa đổi CFAA theo hướng giảm khung hình phạt tội phạm máy tính xuống dưới 5 năm tù.\nTổ hợp nhận định nào là ĐÚNG?",
       options: [
-        "CFAA (1986) cho chuỗi bệnh viện và FOIA (1966) cho tập đoàn ngân hàng – bảo hiểm",
-        "HIPAA (1996) cho chuỗi bệnh viện và GLBA (1999) cho tập đoàn ngân hàng – bảo hiểm",
-        "DMCA (1998) cho chuỗi bệnh viện và Economic Espionage Act (1996) cho ngân hàng – bảo hiểm",
-        "USA PATRIOT Act (2001) cho chuỗi bệnh viện và Computer Security Act (1987) cho ngân hàng – bảo hiểm"
+        "(1) và (3) đều đúng",
+        "(2) và (4) đều đúng",
+        "(1), (3) và (4) đúng",
+        "(1) và (2) đều đúng"
       ],
-      correct: 1,
-      explanation: "Trong hệ thống luật riêng tư của Mỹ: HIPAA (1996) bảo vệ tính bí mật và an toàn dữ liệu y tế bệnh nhân (vi phạm có thể bị phạt đến 250.000 USD hoặc 10 năm tù), còn GLBA / Financial Services Modernization Act (1999) điều chỉnh hoạt động ATTT của ngân hàng, bảo hiểm và các hãng an ninh.",
+      correct: 3,
+      explanation: "ECPA 1986, HIPAA 1996 và GLBA 1999 đều được mô tả chính xác ở (1) và (2). Ngược lại, FOIA 1966 chỉ cho phép truy nhập thông tin KHÔNG gây tổn hại an ninh quốc gia (3 sai), còn NIIPA 1996 nâng mức phạt một số tội phạm máy tính lên đến 20 năm tù (4 sai).",
       optionExplanations: [
-        "SAI: CFAA là luật tội phạm máy tính nói chung, còn FOIA là luật tự do tiếp cận thông tin chính phủ.",
-        "ĐÚNG: HIPAA 1996 chuyên bảo vệ dữ liệu y tế bệnh nhân, còn Gramm-Leach-Bliley Act (GLBA 1999) chuyên điều chỉnh ATTT ngành tài chính, ngân hàng và bảo hiểm.",
-        "SAI: DMCA là luật bản quyền số, còn Economic Espionage Act là luật chống gián điệp kinh tế.",
-        "SAI: USA PATRIOT Act tập trung vào quyền hạn phòng chống khủng bố, còn Computer Security Act 1987 đặt ra nguyên tắc an toàn hệ thống máy tính liên bang."
+        "SAI: Nhận định (3) sai vì FOIA 1966 có ngoại lệ rõ ràng là loại trừ các thông tin gây tổn hại đến an ninh quốc gia.",
+        "SAI: Nhận định (4) sai vì NIIPA 1996 tăng mạnh khung hình phạt một số tội phạm máy tính lên tới 20 năm tù.",
+        "SAI: Dù (1) đúng, cả (3) và (4) đều mô tả ngược lại quy định thực tế của FOIA 1966 và NIIPA 1996.",
+        "ĐÚNG: Cả (1) và (2) đều chính xác về phạm vi điều chỉnh của ECPA 1986, HIPAA 1996 và GLBA 1999."
       ]
     },
     {
       id: "c7_q48",
       level: "hard",
-      tag: "Kinh tế - Xã hội",
-      question: "Khi nghiên cứu hệ thống luật Mỹ liên quan đến an ninh quốc gia, chống gián điệp kinh tế và tự do thông tin, nhận định nào sau đây là CHÍNH XÁC?",
+      tag: "Pháp luật Việt Nam",
+      question: "Khi đối chiếu phạm vi điều chỉnh của các văn bản quy phạm pháp luật Việt Nam về ATTT được giới thiệu trong giáo trình, nhận định nào sau đây là SAI?",
       options: [
-        "FOIA (1966) cho phép công dân truy cập toàn bộ tài liệu mật quốc phòng và dữ liệu tình báo không có bất kỳ giới hạn nào",
-        "Economic Espionage Act (1996) chỉ áp dụng xử lý hành vi sao chép nhạc, phim ảnh giải trí và tranh chấp tên miền trên mạng",
-        "USA PATRIOT Act (2001) thu hẹp quyền điều tra của cơ quan chính quyền liên bang và hủy bỏ các đạo luật phòng chống khủng bố",
-        "NIIPA (1996) tăng phạt một số tội phạm máy tính đến 20 năm tù, còn Economic Espionage Act (1996) chống đánh cắp bí mật kinh tế"
+        "Nghị định 72/2013/NĐ-CP chuyên quy định chống thư rác, còn Nghị định 90/2008/NĐ-CP điều chỉnh mạng xã hội",
+        "Luật An toàn thông tin mạng 86/2015/QH13 và Luật An ninh mạng 24/2018/QH14 là hai đạo luật trụ cột",
+        "Quyết định 63/QĐ-TTg năm 2010 phê duyệt Quy hoạch phát triển an toàn thông tin số quốc gia đến năm 2020",
+        "Thông tư 23/2011/TT-BTTTT quy định về quản lý, vận hành mạng truyền số liệu chuyên dùng của cơ quan Đảng, Nhà nước"
       ],
-      correct: 3,
-      explanation: "National Information Infrastructure Protection Act (NIIPA 1996) sửa đổi CFAA và nâng khung hình phạt một số tội phạm máy tính lên đến 20 năm tù; Economic Espionage Act (1996) phòng chống hành vi liên quan đến bí mật kinh tế và công nghệ.",
+      correct: 0,
+      explanation: "Phạm vi điều chỉnh ở phương án A bị đảo ngược: Nghị định 72/2013/NĐ-CP quy định về quản lý, cung cấp, sử dụng dịch vụ Internet và thông tin trên mạng (gồm mạng xã hội), còn Nghị định 90/2008/NĐ-CP (sửa đổi bởi 77/2012/NĐ-CP) quy định về chống thư rác.",
       optionExplanations: [
-        "SAI: FOIA 1966 chỉ cho phép cá nhân truy nhập các thông tin KHÔNG gây tổn hại đến an ninh quốc gia.",
-        "SAI: Sao chép phim ảnh, nhạc số thuộc phạm vi Luật bản quyền (U.S. Copyright Law / DMCA), còn Economic Espionage Act nhắm vào gián điệp bí mật kinh tế và công nghệ.",
-        "SAI: Ngược lại, USA PATRIOT Act (2001) và bản mở rộng trao cho các cơ quan chính quyền NHIỀU quyền hạn hơn để phòng chống khủng bố.",
-        "ĐÚNG: NIIPA 1996 nâng mạnh chế tài tội phạm máy tính lên tới 20 năm tù, còn Economic Espionage Act 1996 bảo vệ bí mật kinh tế và công nghệ quốc gia/doanh nghiệp."
+        "ĐÚNG: Đây là nhận định SAI do hoán đổi ngược phạm vi giữa Nghị định 72/2013/NĐ-CP (Internet & thông tin mạng) và Nghị định 90/2008/NĐ-CP (chống thư rác).",
+        "SAI: Nhận định này ĐÚNG về hai đạo luật nền tảng trong lĩnh vực ATTT và an ninh mạng tại Việt Nam.",
+        "SAI: Nhận định này ĐÚNG về nội dung của Quyết định 63/QĐ-TTg ban hành năm 2010.",
+        "SAI: Nhận định này ĐÚNG về phạm vi điều chỉnh của Thông tư 23/2011/TT-BTTTT."
       ]
     },
     {
       id: "c7_q49",
       level: "hard",
-      tag: "Kinh tế - Xã hội",
-      question: "Theo phân tích trong phần Đạo đức ATTT của tài liệu, nguyên nhân sâu xa nào khiến tỷ lệ vi phạm bản quyền phần mềm ở nhiều nước đang phát triển châu Á (trong đó tài liệu nêu khoảng 90% tại Việt Nam) cao hơn rất nhiều so với Mỹ và châu Âu?",
+      tag: "Đạo đức ATTT",
+      question: "Khi so sánh cơ chế ràng buộc của Quy tắc ứng xử nghề nghiệp (Code of Conduct) giữa ngành y tế/luật sư với lĩnh vực CNTT & ATTT trong trường hợp vi phạm đạo đức nhưng chưa cấu thành tội phạm hình sự, nhận định nào phản ánh ĐÚNG thực tiễn?",
       options: [
-        "Sự khác biệt về nhận thức văn hóa và việc người dùng coi dùng phần mềm lậu là bình thường do thiếu quy định hoặc xử lý chưa nghiêm",
-        "Do người dùng tại các nước đang phát triển hoàn toàn không biết khái niệm bản quyền phần mềm là gì",
-        "Do Hiệp ước TRIPS của WTO chỉ áp dụng cho các nước châu Âu và miễn trừ hoàn toàn cho châu Á",
-        "Do 10 điều đạo đức máy tính cho phép sao chép phần mềm không bản quyền phục vụ mục đích kinh doanh"
+        "Hiệp hội ATTT Việt Nam có thẩm quyền thu hồi giấy phép hành nghề nếu thành viên vi phạm Bộ Quy tắc 2015",
+        "ACM và ISSA trực tiếp áp dụng chế tài hình sự đối với chuyên gia ATTT vi phạm quy tắc ứng xử nghề nghiệp",
+        "Các bộ quy tắc ứng xử ATTT chủ yếu mang tính khuyến nghị do hiệp hội không có thẩm quyền cưỡng chế",
+        "Ngành y tế và luật sư áp dụng quy tắc đạo đức tự nguyện tương tự ngành CNTT, không có cơ chế cấm hành nghề"
       ],
-      correct: 0,
-      explanation: "Tài liệu chỉ rõ: đa số người dùng thực chất có hiểu biết về bản quyền phần mềm, nhưng do khác biệt văn hóa và nhiều quốc gia chưa có chế tài đủ mạnh hoặc chưa xử lý nghiêm nên việc dùng phần mềm bất hợp pháp bị xem là bình thường.",
+      correct: 2,
+      explanation: "Theo giáo trình, khác với bác sĩ hay luật sư (có thể bị cấm hành nghề nếu vi phạm nghiêm trọng Code of Conduct), các hiệp hội CNTT & ATTT như ACM, ISSA hay Hiệp hội ATTT Việt Nam (2015) không có thẩm quyền cưỡng chế nên bộ quy tắc chủ yếu mang tính khuyến nghị.",
       optionExplanations: [
-        "ĐÚNG: Nguyên nhân kết hợp giữa khác biệt văn hóa nhận thức và sự thiếu nghiêm minh trong thực thi chế tài khiến người dùng dù biết vẫn coi việc dùng phần mềm lậu là bình thường.",
-        "SAI: Tài liệu nêu rõ người dùng đa số CÓ hiểu biết về bản quyền phần mềm, không phải hoàn toàn không biết.",
-        "SAI: TRIPS là hiệp ước toàn cầu do WTO chủ trì đàm phán (1986–1994), áp dụng cho các thành viên WTO chứ không miễn trừ châu Á.",
-        "SAI: Điều 6 trong 10 điều đạo đức máy tính cấm rõ ràng việc sao chép hoặc sử dụng phần mềm không có bản quyền."
+        "SAI: Hiệp hội ATTT Việt Nam là tổ chức xã hội – nghề nghiệp, không có thẩm quyền pháp lý thu hồi giấy phép hành nghề của thành viên.",
+        "SAI: ACM và ISSA không phải cơ quan tư pháp nhà nước nên không có quyền áp dụng chế tài hình sự.",
+        "ĐÚNG: Do đặc thù lĩnh vực CNTT & ATTT chưa có cơ chế cấp/tước giấy phép hành nghề bắt buộc, các bộ quy tắc của ACM, ISSA và Hiệp hội ATTT VN chỉ mang tính khuyến nghị.",
+        "SAI: Ngành y tế và luật sư có cơ chế kỷ luật nghề nghiệp bắt buộc, bao gồm cả hình thức đình chỉ hoặc cấm hành nghề."
       ]
     },
 
@@ -997,121 +997,121 @@ window.QUIZ_CHAPTERS.push({
     {
       id: "c7_q50",
       level: "expert",
-      tag: "Kinh tế - Xã hội",
-      question: "Một tập đoàn tài chính – bảo hiểm lớn muốn vừa xây dựng ISMS đạt chứng nhận quốc tế, vừa tích hợp với chuẩn quản lý dịch vụ CNTT (ISO/IEC 20000-1), vừa tách bạch giữa kiểm toán hệ thống quản lý với kiểm toán các biện pháp kiểm soát an ninh kỹ thuật. Tổ hợp các chuẩn con nào trong họ ISO/IEC 27000 đáp ứng ĐẦY ĐỦ và CHÍNH XÁC nhất lộ trình này?",
+      tag: "ISO/IEC 27000",
+      question: "Một tập đoàn tài chính – bảo hiểm đang vận hành song song ISMS và hệ thống quản lý dịch vụ CNTT (ISO/IEC 20000-1). Ban kiểm soát đặt ra 4 yêu cầu cụ thể: (a) tích hợp quản trị hai hệ thống trên; (b) kiểm toán riêng các biện pháp kiểm soát an ninh; (c) kiểm toán hệ thống quản lý ATTT; (d) tham chiếu hướng dẫn đặc thù ngành tài chính – bảo hiểm. Chuỗi 4 chuẩn con nào trong họ ISO/IEC 27000 khớp CHÍNH XÁC theo đúng thứ tự (a) – (b) – (c) – (d)?",
       options: [
-        "Chỉ cần áp dụng ISO/IEC 27000 và ISO/IEC 27004 vì hai tiêu chuẩn này bao quát toàn bộ yêu cầu quản trị tài chính và kiểm toán độc lập",
-        "Phối hợp 27001/27002/27005/27006 (lõi ISMS & chứng nhận) với 27007 & 27008 (kiểm toán), 27013 (tích hợp 20000-1) và 27015 (tài chính – bảo hiểm)",
-        "Sử dụng ISO/IEC 27002 để cấp chứng nhận ISMS, bỏ qua ISO/IEC 27005 và áp dụng ISO/IEC 27006 để tự kiểm toán nội bộ phần mềm",
-        "Thay thế ISO/IEC 27001 bằng khung quản trị 27014, dùng 27008 để kiểm toán hệ thống quản lý và dùng 27007 để kiểm toán kiểm soát kỹ thuật"
+        "ISO/IEC 27014 — ISO/IEC 27007 — ISO/IEC 27008 — ISO/IEC 27015",
+        "ISO/IEC 27013 — ISO/IEC 27008 — ISO/IEC 27007 — ISO/IEC 27015",
+        "ISO/IEC 27013 — ISO/IEC 27007 — ISO/IEC 27008 — ISO/IEC 27014",
+        "ISO/IEC 27006 — ISO/IEC 27008 — ISO/IEC 27007 — ISO/IEC 27013"
       ],
       correct: 1,
-      explanation: "Theo bảng danh sách đầy đủ các chuẩn con họ ISO/IEC 27000 trong giáo trình: 27001/27002/27005/27006 là lõi ISMS và chứng nhận; 27007 tập trung kiểm toán hệ thống quản lý còn 27008 tập trung kiểm toán kiểm soát an ninh; 27013 hướng dẫn tích hợp với ISO 20000-1; và 27015 hướng dẫn riêng cho ngành tài chính – bảo hiểm.",
+      explanation: "Theo bảng họ chuẩn ISO/IEC 27000: 27013 hướng dẫn tích hợp ISO 27001 với ISO 20000-1 (a); 27008 hướng dẫn kiểm toán các biện pháp kiểm soát an ninh (b); 27007 hướng dẫn kiểm toán hệ thống quản lý ISMS (c); và 27015 hướng dẫn quản lý ATTT cho ngành tài chính – bảo hiểm (d).",
       optionExplanations: [
-        "SAI: ISO 27000 chỉ định nghĩa thuật ngữ và ISO 27004 chỉ về đo kiểm, hoàn toàn không đủ để chứng nhận, tích hợp hay áp dụng đặc thù tài chính.",
-        "ĐÚNG: Sự phối hợp đồng bộ 27001, 27002, 27005, 27006 cùng nhóm chuyên sâu 27007 (kiểm toán hệ thống quản lý), 27008 (kiểm toán kiểm soát), 27013 (tích hợp ISO 20000-1) và 27015 (tài chính – bảo hiểm) khớp hoàn hảo yêu cầu bài toán.",
-        "SAI: Không thể chứng nhận theo 27002 (chỉ là quy phạm thực hành), 27005 rất cần để hỗ trợ quản lý rủi ro cho 27001, và 27006 dành cho tổ chức chứng nhận độc lập.",
-        "SAI: Bị hoán đổi ngược vai trò: ISO 27007 tập trung vào kiểm toán hệ thống quản lý (management systems), còn ISO 27008 tập trung vào kiểm soát an ninh (security controls); và 27014 là khung quản trị (Governance), không thay thế chứng nhận 27001."
+        "SAI: ISO 27014 là khung quản trị (Governance), không phải chuẩn tích hợp ISO 20000-1; đồng thời hoán đổi ngược vai trò giữa 27007 và 27008.",
+        "ĐÚNG: Khớp chính xác cả 4 chuẩn con theo đúng thứ tự: 27013 (tích hợp 20000-1) → 27008 (kiểm toán kiểm soát an ninh) → 27007 (kiểm toán hệ thống quản lý) → 27015 (tài chính – bảo hiểm).",
+        "SAI: Hoán đổi ngược 27007 với 27008, đồng thời nhầm 27014 (khung quản trị) sang hướng dẫn ngành tài chính – bảo hiểm (27015).",
+        "SAI: ISO 27006 là yêu cầu đối với tổ chức chứng nhận ISMS, không phải chuẩn tích hợp ISO 20000-1; vị trí (d) cũng gán sai 27013."
       ]
     },
     {
       id: "c7_q51",
       level: "expert",
-      tag: "Kinh tế - Xã hội",
-      question: "Trong bối cảnh thương mại điện tử và dịch vụ số xuyên biên giới, một nhóm đối tượng đặt máy chủ ở quốc gia A để phát tán phần mềm lậu và xâm nhập hệ thống thanh toán của doanh nghiệp tại quốc gia B. Phân tích nào sau đây phản ánh ĐÚNG vai trò của khung pháp lý quốc tế (Công ước châu Âu về tội phạm mạng 2001, Hiệp ước TRIPS và DMCA)?",
+      tag: "Pháp luật quốc tế",
+      question: "Trong bối cảnh tội phạm mạng và vi phạm bản quyền số xuyên biên giới, xét 4 nhận định về khung pháp lý quốc tế và Hoa Kỳ:\n(1) Công ước châu Âu về tội phạm mạng (2001) tạo khung hợp tác quốc tế phòng chống tội phạm mạng xuyên biên giới.\n(2) Hiệp ước TRIPS do WTO chủ trì đàm phán (1986–1994) thiết lập chuẩn mực bảo vệ quyền sở hữu trí tuệ trong thương mại.\n(3) DMCA (1998) là công ước của Liên Hợp Quốc thay thế toàn bộ luật bản quyền nội địa của các nước thành viên.\n(4) USA PATRIOT Act (2001) thu hẹp thẩm quyền điều tra số của cơ quan hành pháp liên bang để mở rộng quyền ẩn danh.\nTổ hợp nhận định nào là ĐÚNG?",
       options: [
-        "Luật nội địa của một quốc gia đơn lẻ luôn đủ sức điều tra, bắt giữ và thu hồi tài sản số ở mọi nước khác mà không cần điều ước quốc tế",
-        "Hiệp ước TRIPS chỉ bảo vệ phần cứng máy tính, còn Công ước châu Âu về tội phạm mạng chỉ xử lý tranh chấp thương hiệu doanh nghiệp",
-        "Cần phối hợp đa phương: Công ước châu Âu (2001) tạo khung hợp tác chống tội phạm mạng xuyên biên giới, còn TRIPS (WTO) và DMCA củng cố bảo vệ quyền sở hữu trí tuệ và bản quyền số",
-        "DMCA là nghị quyết bắt buộc của Liên Hợp Quốc thay thế toàn bộ luật dân sự và hình sự của các quốc gia thành viên WTO"
+        "(1) và (2) đều đúng",
+        "(1) và (3) đều đúng",
+        "(2) và (4) đều đúng",
+        "(1), (2) và (3) đúng"
       ],
-      correct: 2,
-      explanation: "Tội phạm mạng và vi phạm bản quyền số không bị giới hạn bởi biên giới địa lý. Vì vậy cần cơ chế quốc tế song hành: Công ước châu Âu về tội phạm mạng (2001) cho hợp tác chống tội phạm mạng, cùng Hiệp ước TRIPS (WTO 1986–1994) và luật bản quyền số như DMCA để bảo vệ quyền sở hữu trí tuệ.",
+      correct: 0,
+      explanation: "Công ước châu Âu về tội phạm mạng (2001) và Hiệp ước TRIPS (WTO 1986–1994) được mô tả chính xác ở (1) và (2). DMCA 1998 là đạo luật bản quyền số của Hoa Kỳ chứ không phải công ước Liên Hợp Quốc thay thế luật nội địa (3 sai), còn USA PATRIOT Act 2001 mở rộng quyền hạn cơ quan chính quyền để phòng chống khủng bố (4 sai).",
       optionExplanations: [
-        "SAI: Luật của một quốc gia bị giới hạn bởi chủ quyền lãnh thổ, nên nếu thiếu hiệp ước và hợp tác quốc tế sẽ rất khó điều tra, thu thập chứng cứ và xử lý tội phạm xuyên biên giới.",
-        "SAI: Bị hiểu sai phạm vi: TRIPS bảo vệ quyền sở hữu trí tuệ trong thương mại (bao gồm phần mềm), còn Công ước châu Âu 2001 tập trung vào tội phạm mạng.",
-        "ĐÚNG: Sự kết hợp giữa Công ước châu Âu về chống tội phạm mạng (2001) với TRIPS (WTO) và DMCA giải quyết đồng thời hai trụ cột xuyên biên giới: tội phạm mạng và bảo vệ sở hữu trí tuệ số.",
-        "SAI: DMCA là Đạo luật bản quyền số Thiên niên kỷ của Hoa Kỳ (có ảnh hưởng rộng toàn cầu trên nền tảng số), không phải nghị quyết thay thế luật quốc gia của Liên Hợp Quốc."
+        "ĐÚNG: Cả (1) và (2) đều phản ánh chính xác vai trò của Công ước châu Âu 2001 (tội phạm mạng) và Hiệp ước TRIPS của WTO (sở hữu trí tuệ).",
+        "SAI: Nhận định (3) sai vì DMCA là đạo luật quốc gia của Hoa Kỳ, không phải công ước đa phương của Liên Hợp Quốc.",
+        "SAI: Nhận định (4) sai vì USA PATRIOT Act 2001 mở rộng chứ không thu hẹp quyền hạn điều tra của cơ quan chính quyền.",
+        "SAI: Dù (1) và (2) đúng, nhận định (3) sai về bản chất pháp lý của DMCA 1998."
       ]
     },
     {
       id: "c7_q52",
       level: "expert",
       tag: "Kinh tế - Xã hội",
-      question: "Trong bài toán quản trị xã hội số tại Việt Nam, việc thực thi Luật ATTT mạng (86/2015/QH13), Luật An ninh mạng (24/2018/QH14) và Nghị định 72/2013/NĐ-CP đặt ra yêu cầu cân bằng giữa tự do tiếp cận/chia sẻ thông tin trên mạng xã hội với bảo vệ an ninh quốc gia và quyền lợi người dân. Nhận định tổng hợp nào sau đây là CHUẨN XÁC nhất?",
+      question: "Khi so sánh nguyên tắc cân bằng giữa quyền tiếp cận/chia sẻ thông tin trên không gian mạng với bảo vệ an ninh quốc gia giữa pháp luật Việt Nam (Luật 86/2015, Luật 24/2018, Nghị định 72/2013) và pháp luật Hoa Kỳ (FOIA 1966, USA PATRIOT Act 2001), kết luận nào sau đây là CHÍNH XÁC nhất?",
       options: [
-        "Tự do thông tin trên không gian mạng đồng nghĩa với việc người dùng được quyền chia sẻ mọi thông tin mà không chịu bất kỳ ràng buộc pháp lý nào",
-        "Chỉ duy nhất Việt Nam áp đặt giới hạn an ninh quốc gia đối với thông tin số, còn các nước phương Tây hoàn toàn không có giới hạn nào",
-        "Nghị định 72/2013/NĐ-CP và Luật An ninh mạng 2018 cấm hoàn toàn hoạt động thương mại điện tử và mạng xã hội xuyên biên giới",
-        "Tự do thông tin luôn gắn với trách nhiệm pháp lý và giới hạn bảo vệ an ninh quốc gia, trật tự xã hội — nguyên tắc phổ quát cũng thể hiện ở FOIA (1966) và USA PATRIOT Act của Mỹ"
+        "Cả hai hệ thống đều coi tự do chia sẻ thông tin mạng là quyền tuyệt đối, tách rời khỏi nghĩa vụ pháp lý",
+        "Hệ thống Mỹ không đặt giới hạn an ninh quốc gia với dữ liệu số, còn Việt Nam áp dụng cơ chế kiểm soát chặt",
+        "Các đạo luật an ninh mạng của hai nước đều nhằm thay thế luật dân sự và cấm dịch vụ mạng xuyên biên giới",
+        "Cả hai hệ thống đều gắn quyền tiếp cận thông tin với giới hạn bảo vệ an ninh quốc gia và trật tự xã hội"
       ],
       correct: 3,
-      explanation: "Ở Việt Nam cũng như quốc tế, quyền tự do thông tin luôn đi kèm giới hạn bảo vệ an ninh quốc gia và lợi ích hợp pháp của cộng đồng: tại Việt Nam là Luật ATTT mạng 2015, Luật ANM 2018, Nghị định 72/2013; tại Mỹ ngay cả FOIA 1966 cũng giới hạn ở thông tin không gây tổn hại an ninh quốc gia và PATRIOT Act mở rộng quyền phòng chống khủng bố.",
+      explanation: "Tại cả Việt Nam lẫn Hoa Kỳ, tự do thông tin luôn đi kèm giới hạn bảo vệ an ninh quốc gia và quyền lợi hợp pháp cộng đồng: Việt Nam điều chỉnh qua Luật 86/2015, Luật 24/2018, NĐ 72/2013; Hoa Kỳ đặt ngoại lệ an ninh quốc gia ngay trong FOIA 1966 và mở rộng quyền phòng chống khủng bố qua USA PATRIOT Act 2001.",
       optionExplanations: [
-        "SAI: Tự do thông tin không phải tự do tuyệt đối; hành vi tung tin giả, xâm phạm bí mật nhà nước hoặc quyền riêng tư đều vi phạm pháp luật.",
-        "SAI: Thực tế các nước phương Tây như Mỹ cũng đặt giới hạn an ninh quốc gia rất chặt (ví dụ ngoại lệ an ninh quốc gia của FOIA 1966 và quyền hạn trong USA PATRIOT Act).",
-        "SAI: Các văn bản này nhằm quản lý, điều chỉnh hoạt động cung cấp và sử dụng dịch vụ mạng an toàn, lành mạnh chứ không cấm thương mại điện tử hay mạng xã hội.",
-        "ĐÚNG: Cân bằng giữa tự do chia sẻ thông tin với chủ quyền, an ninh quốc gia và quyền lợi hợp pháp của công dân là nguyên tắc quản trị số phổ quát tại cả Việt Nam lẫn quốc tế."
+        "SAI: Không có hệ thống pháp luật hiện đại nào coi tự do thông tin là tuyệt đối, tách rời khỏi nghĩa vụ tuân thủ pháp luật và bảo vệ quyền người khác.",
+        "SAI: Hoa Kỳ đặt giới hạn an ninh quốc gia rất rõ ràng ngay trong FOIA 1966 và mở rộng mạnh mẽ thẩm quyền phòng chống khủng bố trong USA PATRIOT Act.",
+        "SAI: Luật an ninh mạng không thay thế luật dân sự và không nhằm mục đích cấm dịch vụ thương mại hay mạng xã hội xuyên biên giới.",
+        "ĐÚNG: Cân bằng giữa quyền tiếp cận, chia sẻ thông tin với chủ quyền, an ninh quốc gia và trật tự xã hội là nguyên tắc quản trị phổ quát ở cả hai hệ thống."
       ]
     },
     {
       id: "c7_q53",
       level: "expert",
       tag: "Kinh tế - Xã hội",
-      question: "Một câu hỏi bẫy tư duy trong quản trị rủi ro và kinh tế ATTT: Tại sao định nghĩa Quản lý ATTT đặt mục tiêu \"giảm rủi ro về mức chấp nhận được với chi phí phù hợp\" thay vì \"triệt tiêu 100% mọi rủi ro\", và quyết định đầu tư nào sau đây thể hiện TƯ DUY QUẢN TRỊ ĐÚNG?",
+      question: "Dưới góc độ kinh tế học ATTT và nguyên tắc cân đối lợi ích – chi phí trong quản lý rủi ro, quyết định quản trị nào sau đây là SAI LẦM?",
       options: [
-        "Chi phí đạt an toàn 100% tiến tới vô hạn và vượt xa giá trị tài sản; cần phân tích lợi ích – chi phí (Bước 3 thực thi) và chọn phương pháp đánh giá rủi ro tương xứng quy mô để tối ưu nguồn lực",
-        "Vì công nghệ bảo mật hiện nay chưa đủ mạnh nên doanh nghiệp nhỏ phải bỏ ra toàn bộ lợi nhuận để thực hiện phân tích chi tiết 9 bước cho mọi máy in văn phòng",
-        "Vì mục tiêu tối ưu chi phí là cắt giảm tối đa ngân sách ATTT về mức thấp nhất bất chấp giá trị dữ liệu khách hàng và nghĩa vụ đền bù pháp lý",
-        "Vì chỉ cần áp dụng mức đường cơ sở (Baseline) thật cao cho mọi bộ phận là tự động đạt hiệu quả kinh tế tối ưu nhất"
+        "Chấp nhận mức rủi ro tồn dư hợp lý khi chi phí kiểm soát bổ sung vượt quá giá trị tài sản cần bảo vệ",
+        "Áp đặt mức đường cơ sở (Baseline) thật cao đồng loạt cho mọi phân hệ để đạt hiệu quả tối ưu chi phí",
+        "Thực hiện phân tích lợi ích – chi phí trước khi chốt danh mục kiểm soát đưa vào kế hoạch bảo đảm an toàn",
+        "Áp dụng phương pháp kết hợp cho doanh nghiệp lớn nhằm tập trung nguồn lực đánh giá sâu vào phân hệ lõi"
       ],
-      correct: 0,
-      explanation: "Trong kinh tế ATTT, chi phí kiểm soát không được lớn hơn giá trị tài sản và thiệt hại tiềm ẩn. Do đó Bước 3 của Thực thi quản lý ATTT bắt buộc phải phân tích lợi ích – chi phí, đồng thời lựa chọn phương pháp đánh giá rủi ro phù hợp quy mô để giữ rủi ro trong ngưỡng chấp nhận được.",
+      correct: 1,
+      explanation: "Theo giáo trình, việc đặt mức đường cơ sở (Baseline) quá cao đồng loạt cho mọi phân hệ mà không xét điều kiện rủi ro đặc thù sẽ gây tốn kém, lãng phí nguồn lực — đây chính là nhược điểm kinh tế điển hình của Baseline approach.",
       optionExplanations: [
-        "ĐÚNG: Triệt tiêu 100% rủi ro là bất khả thi về mặt kinh tế – kỹ thuật; quản trị hiện đại dựa trên phân tích lợi ích – chi phí và đánh giá rủi ro phù hợp quy mô để cân bằng giữa an toàn và chi phí.",
-        "SAI: Bắt doanh nghiệp nhỏ dồn toàn bộ lợi nhuận để phân tích chi tiết 9 bước cho máy in văn phòng vi phạm nghiêm trọng nguyên tắc cân đối lợi ích – chi phí.",
-        "SAI: Cắt giảm ngân sách bất chấp giá trị dữ liệu sẽ khiến rủi ro vượt ngưỡng chấp nhận và gây thiệt hại đền bù (Organization Liability) khổng lồ khi sự cố xảy ra.",
-        "SAI: Đặt mức Baseline quá cao cho mọi bộ phận chính là nhược điểm gây tốn kém lãng phí đã được cảnh báo trong tài liệu."
+        "SAI: Đây là tư duy quản trị ĐÚNG vì mục tiêu của quản lý ATTT là đưa rủi ro về mức chấp nhận được với chi phí phù hợp, không phải đầu tư vô hạn.",
+        "ĐÚNG: Đây là quyết định SAI LẦM. Áp đặt mức Baseline quá cao đồng loạt cho mọi phân hệ gây lãng phí chi phí ở các bộ phận ít rủi ro, trái nguyên tắc phân bổ nguồn lực tối ưu.",
+        "SAI: Đây là quy trình ĐÚNG theo Bước 3 (Phân tích lợi ích – chi phí) trước Bước 4 (Lựa chọn kiểm soát) và Bước 6 (Kế hoạch đảm bảo an toàn).",
+        "SAI: Đây là lựa chọn ĐÚNG vì Combined approach giúp doanh nghiệp lớn cân bằng tốc độ bảo vệ ban đầu với độ sâu phân tích ở các phân hệ trọng yếu."
       ]
     },
     {
       id: "c7_q54",
       level: "expert",
       tag: "Thực tiễn",
-      question: "Trong xu hướng làm việc linh hoạt và mang thiết bị cá nhân (BYOD), nhiều nhân viên đồng thời sử dụng máy tính công ty vào việc riêng, dùng email cá nhân gửi tài liệu nội bộ và tự cài phần mềm không bản quyền. Giải pháp quản trị toàn diện nào sau đây giải quyết ĐÚNG gốc rễ vấn đề theo lý thuyết Chính sách và Đạo đức ATTT?",
+      question: "Một doanh nghiệp triển khai mô hình làm việc kết hợp (BYOD) phát hiện nhiều nhân viên tự cài phần mềm không bản quyền trên máy công ty và gửi tài liệu nội bộ qua email cá nhân. Để vừa đủ cơ sở pháp lý xử lý kỷ luật vừa ngăn ngừa tái diễn tận gốc theo lý thuyết Chính sách và Đạo đức ATTT, giải pháp nào hiệu quả và bền vững nhất?",
       options: [
-        "Chỉ dựa vào lời nhắc nhở đạo đức tự nguyện vì mọi quy định nội bộ về sử dụng tài nguyên công ty đều xâm phạm quyền cá nhân",
-        "Ban hành chính sách sử dụng tài nguyên & BYOD rõ ràng đáp ứng đủ 5 yêu cầu (có cam kết, thực thi đồng đều và chế tài nghiêm), kết hợp kiểm soát kỹ thuật và đào tạo nâng cao ý thức",
-        "Chỉ xử phạt nhân viên cấp dưới để làm gương, còn miễn trừ cho lãnh đạo cấp cao vì họ thường xuyên phải xử lý công việc ngoài giờ",
-        "Cho phép nhân viên tự cài đặt phần mềm không phép trên máy công ty miễn là họ không sử dụng máy in văn phòng vào việc riêng"
+        "Phổ biến 10 điều đạo đức máy tính qua bản tin nội bộ và kêu gọi nhân viên tự giác chấp hành",
+        "Xử phạt nghiêm nhân viên cấp dưới để làm gương nhưng linh hoạt miễn trừ cho cấp quản lý trực tiếp",
+        "Ban hành chính sách đạt 5 yêu cầu kèm chế tài đồng đều, kết hợp kiểm soát kỹ thuật và đào tạo",
+        "Quy định cấm cài phần mềm lậu trong văn bản lưu nội bộ nhưng lược bỏ bước ký cam kết tuân thủ"
       ],
-      correct: 1,
-      explanation: "Tài liệu chỉ ra nguyên nhân phổ biến của lạm dụng tài nguyên công ty là thiếu quy định rõ ràng hoặc thực thi thiếu chặt chẽ, chưa có chế tài nghiêm minh. Giải pháp bền vững phải kết hợp chính sách đạt 5 tiêu chuẩn (đặc biệt Obligation & Uniform enforcement), chế tài rõ ràng, kiểm soát kỹ thuật và đào tạo nhận thức.",
+      correct: 2,
+      explanation: "Nguyên nhân gốc rễ của lạm dụng tài nguyên và vi phạm bản quyền tại doanh nghiệp là thiếu quy định chặt chẽ hoặc thực thi thiếu nghiêm minh. Giải pháp bền vững phải đáp ứng đủ 5 yêu cầu của chính sách (gồm cam kết tuân thủ và áp dụng đồng đều), đi kèm kiểm soát kỹ thuật và đào tạo nâng cao ý thức.",
       optionExplanations: [
-        "SAI: Đạo đức không có tính cưỡng chế; nếu chỉ trông chờ tự nguyện sẽ không ngăn chặn được tình trạng lạm dụng tài nguyên và rò rỉ dữ liệu doanh nghiệp.",
-        "ĐÚNG: Kết hợp chính sách chặt chẽ đáp ứng 5 yêu cầu (Phổ biến, Xem xét, Có thể hiểu, Tuân thủ, Áp dụng đồng đều), kiểm soát kỹ thuật và đào tạo ý thức là cách tiếp cận toàn diện nhất.",
-        "SAI: Miễn trừ cho lãnh đạo vi phạm trực tiếp yêu cầu Áp dụng đồng đều, bình đẳng (Uniform enforcement) của chính sách.",
-        "SAI: Cài đặt phần mềm không bản quyền vừa vi phạm đạo đức (Điều 6), vừa gây rủi ro mã độc và trách nhiệm pháp lý cho tổ chức (Organization Liability)."
+        "SAI: Đạo đức không có tính cưỡng chế pháp lý nên việc kêu gọi tự giác không đủ cơ sở kỷ luật và khó ngăn chặn hành vi tái diễn.",
+        "SAI: Miễn trừ cho cấp quản lý vi phạm trực tiếp yêu cầu Áp dụng đồng đều (Uniform enforcement), làm mất hiệu lực thực thi của chính sách.",
+        "ĐÚNG: Chính sách đáp ứng đủ 5 yêu cầu (Phổ biến, Xem xét, Có thể hiểu, Tuân thủ, Áp dụng đồng đều) kết hợp kiểm soát kỹ thuật và đào tạo là giải pháp toàn diện và bền vững nhất.",
+        "SAI: Nếu không phổ biến rõ ràng và thiếu bước xác nhận tuân thủ (Obligation), nhân viên có thể viện dẫn lý do không biết chính sách để phản đối kỷ luật."
       ]
     },
     {
       id: "c7_q55",
       level: "expert",
       tag: "Kinh tế - Xã hội",
-      question: "Khi các công nghệ đột phá mới (như AI tạo sinh, phân tích dữ liệu lớn hành vi người dùng) phát triển nhanh hơn tốc độ sửa đổi luật pháp, một chuyên gia ATTT cần vận dụng mối quan hệ giữa 3 trụ cột \"Pháp luật – Chính sách – Đạo đức\" (đặc biệt Điều 9 và Điều 10 của 10 điều đạo đức máy tính) như thế nào?",
+      question: "Khi doanh nghiệp triển khai hệ thống AI phân tích hành vi người dùng trong giai đoạn pháp luật chưa có quy định chi tiết cho từng kịch bản mới, chuyên gia ATTT cần định vị mối quan hệ giữa Pháp luật, Chính sách và Đạo đức (gắn với Điều 9 và Điều 10 trong 10 điều đạo đức máy tính) theo nguyên tắc nào?",
       options: [
-        "Tận dụng tối đa khoảng trống pháp lý để thu thập và khai thác dữ liệu người dùng, bởi mọi hành vi chưa bị luật cấm đều được xem là hợp đạo đức",
-        "Tạm ngừng toàn bộ hoạt động nghiên cứu và ứng dụng công nghệ mới trong nhiều năm cho đến khi quốc hội ban hành đầy đủ nghị định hướng dẫn",
-        "Tuân thủ luật hiện hành, lấp khoảng trống bằng chính sách quản trị rủi ro nội bộ và lấy đạo đức nghề nghiệp (hậu quả xã hội, tôn trọng cộng đồng) làm chuẩn",
-        "Giao toàn bộ trách nhiệm đánh giá tác động xã hội và tuân thủ cho bộ phận kinh doanh vì chuyên gia ATTT chỉ phụ trách cấu hình thiết bị kỹ thuật"
+        "Tuân thủ luật hiện hành, dùng chính sách kiểm soát rủi ro và lấy đạo đức nghề nghiệp làm chuẩn mực",
+        "Tạm dừng mọi hoạt động nghiên cứu công nghệ mới cho đến khi văn bản dưới luật quy định chi tiết",
+        "Khai thác tối đa dữ liệu hành vi người dùng vì hành vi chưa bị luật cấm đều hợp chuẩn đạo đức",
+        "Chuyển toàn bộ đánh giá tác động đạo đức cho bộ phận kinh doanh vì ATTT chỉ phụ trách kỹ thuật"
       ],
-      correct: 2,
-      explanation: "Luật pháp thường được xây dựng từ các chuẩn mực đạo đức nhưng luôn có độ trễ trước công nghệ mới. Khi xuất hiện khoảng trống pháp lý, chuyên gia ATTT phải tuân thủ luật hiện hành, thiết lập chính sách nội bộ kiểm soát rủi ro và thực hành Điều 9 & 10 trong Ten Commandments: suy nghĩ về hậu quả xã hội của hệ thống mình thiết kế và sử dụng công nghệ có trách nhiệm, tôn trọng cộng đồng.",
+      correct: 0,
+      explanation: "Pháp luật thường có độ trễ trước công nghệ mới. Khi có khoảng trống pháp lý, chuyên gia ATTT phải tuân thủ luật hiện hành, thiết lập chính sách nội bộ kiểm soát rủi ro và thực hành Điều 9 & 10 của 10 điều đạo đức máy tính: cân nhắc hậu quả xã hội của hệ thống thiết kế và sử dụng công nghệ có trách nhiệm, tôn trọng cộng đồng.",
       optionExplanations: [
-        "SAI: Quan niệm \"chưa bị luật cấm nghĩa là có đạo đức\" là sai lầm nguy hiểm, dễ gây tổn hại xã hội, mất niềm tin khách hàng và tạo rủi ro pháp lý về sau.",
-        "SAI: Đóng băng đổi mới công nghệ là không khả thi về kinh tế; thay vào đó cần quản trị rủi ro chủ động thông qua chính sách và kiểm soát phù hợp.",
-        "ĐÚNG: Sự kết hợp giữa tuân thủ pháp luật hiện hành, chủ động ban hành chính sách kiểm soát nội bộ và dẫn dắt bởi đạo đức nghề nghiệp (Điều 9 & 10) là chuẩn mực quản trị ATTT bền vững.",
-        "SAI: Tài liệu nhấn mạnh nhân viên ATTT đóng vai trò rất quan trọng trong việc hiểu rõ và giáo dục ý thức về cả pháp lý lẫn đạo đức ATTT cho toàn tổ chức."
+        "ĐÚNG: Kết hợp tuân thủ luật hiện hành, lấp khoảng trống bằng chính sách kiểm soát rủi ro nội bộ và dẫn dắt bởi đạo đức nghề nghiệp (Điều 9 & 10) là chuẩn mực quản trị bền vững.",
+        "SAI: Đóng băng đổi mới công nghệ là không khả thi về mặt kinh tế; thay vào đó tổ chức cần quản trị rủi ro chủ động thông qua chính sách và đánh giá tác động.",
+        "SAI: Hành vi chưa bị pháp luật cấm không đồng nghĩa với hợp đạo đức; khai thác thiếu kiểm soát dễ gây tổn hại xã hội và rủi ro pháp lý về sau.",
+        "SAI: Theo giáo trình, chuyên gia ATTT giữ vai trò nòng cốt trong việc hiểu rõ, tư vấn và giáo dục nhận thức về cả pháp lý lẫn đạo đức ATTT cho tổ chức."
       ]
     }
   ]

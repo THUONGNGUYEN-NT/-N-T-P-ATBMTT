@@ -796,300 +796,300 @@ window.QUIZ_CHAPTERS.push({
       id: "c6_q40",
       level: "hard",
       tag: "Chứng thực",
-      question: "Trong giao thức chứng thực ap4.0, Bob gửi cho Alice một số ngẫu nhiên R (Nonce – chỉ dùng một lần) và yêu cầu Alice trả về KA-B(R). Cơ chế này khắc phục được nhược điểm của ap3.1 như thế nào, nhưng vẫn còn hạn chế gì trong thực tế quy mô lớn?",
+      question: "Xét 4 nhận định sau về tiến trình nâng cấp từ giao thức chứng thực ap3.1 lên ap4.0:\n(1) Ở ap3.1, dù mật khẩu được mã hóa nhưng vẫn bị tấn công phát lại vì chuỗi bản mã không đổi qua các phiên.\n(2) Ở ap4.0, Bob gửi số Nonce R khác nhau mỗi phiên và Alice trả về KA-B(R) để chứng minh Alice đang trực tuyến.\n(3) Giao thức ap4.0 loại bỏ hoàn toàn nhu cầu chia sẻ trước khóa bí mật giữa Alice và Bob.\n(4) Ở ap4.0, nếu Trudy biết được số R gửi dạng rõ, hắn có thể tự tính KA-B(R) mà không cần khóa KA-B.\nTổ hợp các nhận định ĐÚNG là:",
       options: [
-        "Chống được giả mạo IP nhưng vẫn bị tấn công phát lại vì R luôn cố định qua mọi phiên kết nối.",
-        "Không cần chia sẻ trước khóa bí mật nhưng đòi hỏi mọi người dùng phải có chứng chỉ số từ CA.",
-        "Chống được tấn công nghe lén thụ động nhưng không chứng minh được Alice đang \"sống\" ở thời điểm xác thực.",
-        "Chứng minh Alice đang \"sống\" và chống tấn công phát lại vì mỗi phiên có R mới khác nhau; tuy nhiên vẫn đòi hỏi Alice và Bob phải chia sẻ trước khóa đối xứng KA-B."
+        "Chỉ gồm hai nhận định (1) và (2).",
+        "Chỉ gồm hai nhận định (1) và (3).",
+        "Chỉ gồm hai nhận định (2) và (4).",
+        "Chỉ gồm ba nhận định (1), (2) và (3)."
       ],
-      correct: 3,
-      explanation: "Vì R là số dùng 1 lần duy nhất do Bob sinh ngẫu nhiên mỗi phiên, gói KA-B(R) cũ không còn giá trị cho phiên mới (chống replay và chứng minh Alice đang trực tuyến). Hạn chế của ap4.0 là yêu cầu hai bên phải thiết lập sẵn khóa bí mật đối xứng trước đó.",
+      correct: 0,
+      explanation: "ap3.1 vẫn dính Replay vì mật khẩu mã hóa mang tính tĩnh. ap4.0 dùng Nonce R tươi mới mỗi phiên để chống Replay và chứng minh tính sống (liveness), nhưng vẫn đòi hỏi hai bên chia sẻ trước khóa đối xứng KA-B.",
       optionExplanations: [
-        "SAI: Nonce R thay đổi ở mỗi phiên (chỉ dùng một lần trong suốt vòng đời), nhờ đó chặn đứng tấn công phát lại.",
-        "SAI: ap4.0 dùng khóa đối xứng chia sẻ sẵn KA-B, không dùng CA hay khóa công khai.",
-        "SAI: Mục đích cốt lõi của việc Alice mã hóa đúng số R mới do Bob vừa gửi chính là chứng minh Alice đang \"sống\" (liveness) ngay lúc đó.",
-        "ĐÚNG: Nonce R chống replay và chứng minh Alice đang hoạt động, nhưng nhược điểm là đòi hỏi chia sẻ trước khóa bí mật đối xứng KA-B – rất khó mở rộng với người chưa từng gặp nhau."
+        "ĐÚNG: Cả (1) và (2) đều chính xác; (3) sai vì ap4.0 vẫn cần chia sẻ trước KA-B, (4) sai vì không có KA-B thì Trudy không thể mã hóa R.",
+        "SAI: Nhận định (3) sai vì ap4.0 sử dụng khóa đối xứng chia sẻ sẵn KA-B giữa Alice và Bob.",
+        "SAI: Nhận định (4) sai vì biết Nonce R dạng rõ không giúp tính được KA-B(R) nếu thiếu khóa bí mật KA-B.",
+        "SAI: Nhận định (3) sai vì bài toán không cần chia sẻ trước khóa chỉ được giải quyết khi chuyển sang khóa công cộng ở ap5.0."
       ]
     },
     {
       id: "c6_q41",
       level: "hard",
       tag: "Chứng thực",
-      question: "Trong giao thức ap5.0 (sử dụng Nonce R kết hợp mã hóa khóa công cộng), Trudy thực hiện tấn công kẻ đứng giữa (Man-in-the-Middle) bằng cách đóng giả Alice với Bob và giả Bob với Alice. Tại sao cả Alice và Bob đều rất khó phát hiện sự hiện diện của Trudy?",
+      question: "Trong giao thức chứng thực ap5.0 (dùng Nonce R kết hợp mã hóa khóa công cộng), Trudy thực hiện tấn công kẻ đứng giữa (MITM) giữa Alice và Bob. Cơ chế kỹ thuật nào giúp Trudy duy trì phiên liên lạc trơn tru mà cả Alice lẫn Bob đều khó phát hiện?",
       options: [
-        "Vì Trudy chặn toàn bộ gói tin khiến kết nối bị ngắt ngay lập tức nên Bob tưởng mạng bị đứt cáp.",
-        "Vì Trudy gửi khóa công cộng KT+ của mình cho Bob thay vì KA+, giải mã thông điệp từ Bob bằng KT- rồi mã hóa lại bằng KA+ gửi tiếp cho Alice, nên cả hai bên vẫn nhận đủ mọi thông điệp bình thường trong khi Trudy đọc được tất cả.",
-        "Vì Trudy đã đánh cắp được khóa riêng KA- trực tiếp từ bộ nhớ máy tính của Alice thông qua số Nonce R.",
-        "Vì giao thức ap5.0 mã hóa thông điệp bằng thuật toán DES 56-bit nên Trudy giải mã được trong 1 giây."
+        "Trudy chặn gói chứa Nonce R từ Bob, giải mã ngược khóa riêng KA- của Alice rồi tự thiết lập kênh mã hóa đối xứng trực tiếp.",
+        "Trudy sửa địa chỉ IP nguồn trên gói tin của Bob để ép Alice hạ cấp giao thức từ ap5.0 xuống ap3.0 rồi thu thập mật khẩu rõ.",
+        "Trudy gửi khóa công cộng KT+ thay cho KA+ tới Bob, tự ký Nonce R bằng KT- rồi chuyển tiếp dữ liệu hai chiều giữa hai bên.",
+        "Trudy sao chép bản mã KA-(R) từ một phiên kết nối cũ của Alice rồi phát lại liên tục để đánh lừa cơ chế kiểm tra của Bob."
       ],
-      correct: 1,
-      explanation: "Ở ap5.0, Bob không có cách nào xác minh khóa công cộng nhận được có thực sự thuộc về Alice hay không. Trudy chen giữa tráo khóa KT+ của mình cho Bob, trung chuyển thông điệp trơn tru giữa hai bên nên không gây gián đoạn bất thường nào.",
+      correct: 2,
+      explanation: "Ở ap5.0, Bob không có chứng chỉ CA để xác minh chủ sở hữu khóa công cộng. Trudy tráo KT+ cho Bob, tự giải mã/mã hóa lại trung gian bằng KA+ cho Alice nên luồng trao đổi vẫn diễn ra bình thường.",
       optionExplanations: [
-        "SAI: Nếu kết nối bị ngắt hoàn toàn, hai bên sẽ phát hiện sự cố ngay; điểm nguy hiểm của MITM là kết nối vẫn diễn ra trôi chảy.",
-        "ĐÚNG: Trudy tráo KT+ với Bob và dùng KA+ chuyển tiếp dữ liệu cho Alice; Bob và Alice vẫn nhận đủ mọi thứ của nhau nên khó phát hiện Trudy đang nghe lén toàn bộ.",
-        "SAI: Trudy không cần và không thể suy ra khóa riêng KA- của Alice từ số Nonce R.",
-        "SAI: Lỗ hổng của ap5.0 nằm ở việc thiếu cơ chế chứng thực chủ sở hữu khóa công cộng, không phải do dùng DES."
+        "SAI: Trudy không thể suy ra khóa riêng KA- của Alice từ số Nonce R hay khóa công cộng KA+.",
+        "SAI: Lỗi cốt lõi của ap5.0 là không xác thực được khóa công cộng nhận về, không phải lỗi hạ cấp xuống ap3.0.",
+        "ĐÚNG: Trudy đóng vai Alice với Bob (dùng KT+/KT-) và đóng vai Bob với Alice (dùng KA+), trung chuyển thông điệp liên tục nên không gây gián đoạn.",
+        "SAI: Phát lại KA-(R) cũ sẽ thất bại vì mỗi phiên ap5.0 đều dùng một giá trị Nonce R mới."
       ]
     },
     {
       id: "c6_q42",
       level: "hard",
-      tag: "Thực tiễn",
-      question: "Một hành khách kết nối Wi-Fi giả mạo tại sân bay để truy cập hệ thống giao dịch không kiểm tra chứng chỉ số CA (chỉ tin khóa công cộng máy chủ tự gửi về như mô hình ap5.0). Cơ chế nào trong thực tế giải quyết triệt để lỗ hổng tráo khóa công cộng này?",
+      tag: "Toàn vẹn",
+      question: "Khi so sánh tổng kiểm tra Internet Checksum 16-bit với các hàm băm mật mã như MD5 (128-bit) và SHA-1 (160-bit) trong ứng dụng ký số, nhận định nào sau đây là SAI?",
       options: [
-        "Yêu cầu máy chủ gửi khóa công cộng kèm chứng chỉ số do một tổ chức CA đáng tin cậy ký bằng khóa riêng KCA-, để thiết bị khách kiểm tra bằng khóa công cộng KCA+ đã tin cậy sẵn.",
-        "Tăng độ dài số Nonce R từ 64-bit lên 512-bit trong khi vẫn nhận khóa công cộng trực tiếp từ mạng Wi-Fi.",
-        "Chuyển từ giao thức ap5.0 quay ngược về sử dụng giao thức ap3.1 để giảm bớt bước trao đổi khóa.",
-        "Yêu cầu máy chủ gửi địa chỉ IP nguồn vào tiêu đề gói tin giống giao thức ap2.0."
+        "Internet Checksum tạo ra chuỗi đầu ra cố định và ánh xạ nhiều-một tương tự hàm băm mật mã.",
+        "Internet Checksum không kháng đụng độ nên dễ sửa \"IOU100.99BOB\" thành \"IOU900.19BOB\" giữ nguyên tổng.",
+        "Hàm băm mật mã như MD5 hay SHA-1 có tính một chiều nên từ H(m) rất khó suy ngược lại bản gốc m.",
+        "Internet Checksum có thể thay thế SHA-1 để ký số an toàn nếu tăng kích thước bản tin đầu vào m."
       ],
-      correct: 0,
-      explanation: "Tấn công MITM ở ap5.0 xảy ra vì thiếu sự ràng buộc tin cậy giữa danh tính và khóa công cộng. Chứng chỉ số do CA ký giải quyết triệt để vấn đề này vì kẻ giả mạo không có KCA- để làm giả chứng chỉ hợp lệ cho khóa KT+ của hắn.",
+      correct: 3,
+      explanation: "Internet Checksum chỉ phát hiện lỗi truyền dẫn ngẫu nhiên, không có tính kháng đụng độ mật mã. Tăng kích thước bản tin m không khắc phục được bản chất cộng tuyến tính dễ tạo xung đột của checksum 16-bit.",
       optionExplanations: [
-        "ĐÚNG: CA ký số ràng buộc danh tính máy chủ với khóa công cộng thật; phía khách dùng KCA+ xác minh nên phát hiện ngay nếu kẻ đứng giữa tráo khóa giả.",
-        "SAI: Tăng độ dài Nonce R không ngăn được kẻ đứng giữa tráo khóa công cộng KT+ vì kẻ tấn công tự ký R bằng KT-.",
-        "SAI: ap3.1 yếu hơn rất nhiều và dễ bị tấn công phát lại.",
-        "SAI: Địa chỉ IP nguồn ở ap2.0 dễ dàng bị giả mạo (IP spoofing) ngay tại điểm truy cập Wi-Fi giả."
+        "SAI: Nhận định này đúng; cả Internet Checksum và hàm băm mật mã đều nén đầu vào tùy ý thành chuỗi độ dài cố định.",
+        "SAI: Nhận định này đúng; phép cộng bù 1 của checksum cho phép tăng/giảm bù trừ các byte cùng vị trí mà tổng 16-bit không đổi.",
+        "SAI: Nhận định này đúng; tính một chiều (preimage resistance) là yêu cầu nền tảng của hàm băm mật mã.",
+        "ĐÚNG: Đây là nhận định sai; bản tin càng dài càng dễ điều chỉnh byte để tạo xung đột checksum, không thể dùng thay SHA-1 cho chữ ký số."
       ]
     },
     {
       id: "c6_q43",
       level: "hard",
       tag: "Phân phối khóa",
-      question: "So sánh cơ chế tin cậy của KDC và CA khi Alice muốn thiết lập liên lạc an toàn với Bob, nhận định nào sau đây mô tả đúng bản chất kỹ thuật của hai mô hình?",
+      question: "Xét 4 nhận định sau về hạ tầng tin cậy KDC và CA:\n(1) KDC chia sẻ khóa đối xứng riêng với từng người dùng (KA-KDC, KB-KDC) để cấp khóa phiên chung R1.\n(2) Chứng chỉ số do CA phát hành gồm số thứ tự, thông tin chủ thể và khóa công cộng, thông tin CA, thời hạn và chữ ký CA.\n(3) Khi Alice xác minh chứng chỉ của Bob bằng KCA+, Alice bắt buộc phải kết nối trực tuyến tới CA cho từng gói tin.\n(4) Chứng chỉ số của Bob chứa khóa riêng KB- đã được mã hóa bằng KCA- để Alice giải mã lấy khóa phiên.\nTổ hợp các nhận định ĐÚNG là:",
       options: [
-        "Trong mô hình KDC, Alice phải chia sẻ sẵn khóa đối xứng riêng với mọi người dùng trên Internet; còn trong mô hình CA, Alice phải liên hệ trực tuyến với CA cho từng gói tin gửi đi.",
-        "Cả KDC và CA đều tự động giải mã toàn bộ nội dung email của người dùng trước khi chuyển cho người nhận.",
-        "Trong mô hình KDC, khóa KA-KDC được công khai cho tất cả mọi người; còn trong mô hình CA, khóa KCA+ được giữ bí mật tuyệt đối.",
-        "Trong mô hình KDC, KDC chia sẻ khóa bí mật riêng với từng người dùng (KA-KDC, KB-KDC) để làm trung gian phân phối khóa phiên đối xứng; còn trong mô hình CA, Alice chỉ cần áp dụng khóa công cộng KCA+ lên chứng chỉ của Bob để trích xuất KB+ hợp lệ."
+        "Chỉ gồm hai nhận định (1) và (3).",
+        "Chỉ gồm hai nhận định (1) và (2).",
+        "Chỉ gồm hai nhận định (2) và (4).",
+        "Chỉ gồm ba nhận định (1), (2) và (3)."
       ],
-      correct: 3,
-      explanation: "KDC giảm số khóa bí mật cần lưu từ O(N^2) xuống còn 1 khóa riêng giữa mỗi người dùng với KDC. Trong khi đó, CA ký chứng chỉ một lần, và Alice dùng KCA+ công khai để tự kiểm tra chứng chỉ của Bob mà không cần gọi CA mỗi lần mã hóa.",
+      correct: 1,
+      explanation: "KDC giữ khóa đối xứng với từng thực thể để phân phối khóa phiên. CA phát hành chứng chỉ gồm 5 thành phần chuẩn chứa khóa công cộng (không bao giờ chứa khóa riêng), và Alice tự xác minh bằng KCA+ mà không cần hỏi CA theo từng gói tin.",
       optionExplanations: [
-        "SAI: KDC sinh ra chính là để tránh việc mỗi người phải chia sẻ sẵn khóa với mọi người dùng khác; còn CA không cần tham gia từng gói tin.",
-        "SAI: KDC và CA là hạ tầng phân phối/chứng thực khóa, không đọc hay giải mã nội dung thông điệp riêng tư của Alice và Bob.",
-        "SAI: Ngược lại hoàn toàn: KA-KDC phải giữ bí mật tuyệt đối, còn KCA+ được công khai rộng rãi trong các trình duyệt/hệ điều hành.",
-        "ĐÚNG: KDC giữ khóa đối xứng riêng với từng người dùng để cấp khóa phiên chung, còn CA cấp chứng chỉ đã ký để Alice tự dùng KCA+ kiểm tra và lấy KB+."
+        "SAI: Nhận định (3) sai vì Alice dùng khóa công cộng KCA+ có sẵn để tự kiểm chứng chữ ký CA trên chứng chỉ của Bob.",
+        "ĐÚNG: Cả (1) và (2) đều mô tả chính xác cơ chế hoạt động của KDC và cấu trúc 5 thành phần của chứng chỉ số CA.",
+        "SAI: Nhận định (4) sai vì khóa riêng KB- được Bob giữ bí mật tuyệt đối, không bao giờ nằm trong chứng chỉ số.",
+        "SAI: Nhận định (3) sai vì Alice không cần truy vấn trực tuyến tới CA cho từng gói tin gửi đi."
       ]
     },
     {
       id: "c6_q44",
       level: "hard",
       tag: "Toàn vẹn",
-      question: "Bob gửi cho Alice thông điệp gốc m kèm chữ ký số là KB-(H(m)). Nếu trên đường truyền, Trudy sửa đổi chỉ 1 ký tự trong thông điệp m thành m' rồi chuyển tiếp cặp (m', KB-(H(m))) tới Alice, quá trình kiểm tra của Alice sẽ diễn ra như thế nào?",
+      question: "Bob gửi cho Alice thông điệp m kèm chữ ký số S = KB-(H(m)). Trên đường truyền, Trudy sửa 1 ký tự trong m thành m' rồi chuyển cặp (m', S) tới Alice. Điều gì xảy ra tại bước xác minh của Alice?",
       options: [
-        "Alice tính H(m') và giải mã chữ ký bằng KB+ thu được H(m); vì H(m') khác H(m) nên Alice phát hiện ngay thông điệp đã bị sửa đổi trái phép.",
-        "Alice không thể phát hiện vì chữ ký KB-(H(m)) vẫn được tạo bởi đúng khóa riêng của Bob.",
-        "Alice dùng KB+ giải mã chữ ký sẽ tự động khôi phục lại nội dung m gốc ban đầu bị mất.",
-        "Trudy có thể dễ dàng tính lại chữ ký KB-(H(m')) mới khớp với m' chỉ bằng cách dùng hàm băm SHA-1."
+        "Alice dùng KB+ giải mã S khôi phục lại nguyên văn bản gốc m ban đầu rồi tự động thay thế cho bản tin m'.",
+        "Alice dùng KA- giải mã S thu được H(m'), đối chiếu khớp với m' nên không phát hiện hành vi sửa đổi.",
+        "Alice băm cặp (m', S) bằng thuật toán MD5 rồi gửi ngược về cho Bob để yêu cầu cấp lại khóa công cộng KB+.",
+        "Alice dùng KB+ giải mã S lấy H(m), đối chiếu với H(m') tự tính thấy sai khác nên loại bỏ thông điệp."
       ],
-      correct: 0,
-      explanation: "Phía Alice thực hiện song song hai nhánh: băm thông điệp nhận được ra H(m') và dùng KB+ giải mã chữ ký ra H(m). Do đặc tính hàm băm mật mã, thay đổi 1 ký tự tạo ra giá trị băm khác hẳn, làm bước so sánh báo sai lệch ngay lập tức.",
+      correct: 3,
+      explanation: "Alice tính H(m') từ thông điệp nhận được và dùng KB+ giải mã S để lấy H(m). Do hàm băm thay đổi mạnh khi sửa 1 ký tự, H(m') khác H(m) nên Alice phát hiện ngay vi phạm toàn vẹn.",
       optionExplanations: [
-        "ĐÚNG: So sánh giữa giá trị băm tự tính H(m') và giá trị băm giải mã từ chữ ký H(m) sẽ không khớp, giúp Alice phát hiện vi phạm toàn vẹn.",
-        "SAI: Chữ ký hợp lệ cho m nhưng không khớp với giá trị băm H(m') của thông điệp đã bị sửa.",
-        "SAI: Giải mã chữ ký chỉ thu lại chuỗi băm H(m) (một chiều), không thể đảo ngược để phục hồi văn bản gốc m.",
-        "SAI: Trudy tính được H(m') nhưng không có khóa riêng KB- của Bob nên không thể tạo ra chữ ký số KB-(H(m'))."
+        "SAI: Hàm băm H(m) có tính một chiều nên từ H(m) không thể khôi phục lại nội dung văn bản gốc m.",
+        "SAI: Chữ ký do Bob tạo bằng KB- nên phải xác minh bằng KB+ của Bob, không dùng KA- của Alice.",
+        "SAI: Quy trình xác minh chữ ký số được Alice thực hiện độc lập tại chỗ bằng KB+ mà không cần gửi ngược về Bob.",
+        "ĐÚNG: So sánh giá trị băm tự tính H(m') với giá trị băm trích xuất từ chữ ký KB+(S) = H(m) sẽ phát hiện sai lệch ngay lập tức."
       ]
     },
     {
       id: "c6_q45",
       level: "hard",
-      tag: "Kinh tế - Xã hội",
-      question: "Nếu một tổ chức CA công cộng được tích hợp sẵn trong các trình duyệt phổ biến bị tin tặc xâm nhập và đánh cắp khóa riêng KCA- (tương tự khủng hoảng DigiNotar trong lịch sử), hậu quả nghiêm trọng nhất đối với hệ sinh thái thương mại điện tử là gì?",
+      tag: "Phân phối khóa",
+      question: "Giả sử khóa riêng KCA- của một tổ chức CA công cộng được cài sẵn trong trình duyệt bị tin tặc đánh cắp. Tác động kỹ thuật trực tiếp và nguy hiểm nhất xảy ra đối với giao thức HTTPS là gì?",
       options: [
-        "Tất cả các thuật toán mã hóa đối xứng như AES-256 trên toàn cầu lập tức trở nên vô hiệu.",
-        "Tin tặc có thể tự ký phát hành chứng chỉ số giả mạo cho bất kỳ tên miền ngân hàng hay sàn thương mại điện tử nào và được trình duyệt tin cậy hợp lệ, làm sụp đổ niềm tin xác thực HTTPS.",
-        "Mọi máy chủ DNS sẽ tự động xóa tên miền của các doanh nghiệp thương mại điện tử.",
-        "Các tường lửa lọc gói tin không còn đọc được địa chỉ IP nguồn của gói tin đến."
+        "Kẻ tấn công ký được chứng chỉ số giả cho bất kỳ tên miền nào mà trình duyệt vẫn tin cậy hợp lệ khi MITM.",
+        "Kẻ tấn công giải mã được ngay mọi phiên AES-256 cũ đã lưu lại mà không cần can thiệp vào luồng mạng.",
+        "Kẻ tấn công suy ra được toàn bộ khóa riêng K_server- của các máy chủ ngân hàng từng mua chứng chỉ tại CA.",
+        "Kẻ tấn công tự động xóa bỏ các bản ghi phân giải tên miền DNS của ngân hàng trên hệ thống máy chủ gốc."
       ],
-      correct: 1,
-      explanation: "Mô hình tin cậy PKI/HTTPS phụ thuộc vào việc bảo vệ tuyệt đối khóa riêng của CA. Khi KCA- bị lộ, kẻ tấn công có thể tạo chứng chỉ giả hợp lệ về mặt toán học cho các website lớn để thực hiện MITM mà trình duyệt không cảnh báo.",
+      correct: 0,
+      explanation: "Có KCA-, tin tặc có thể tự ký chứng chỉ giả gắn tên miền bất kỳ với cặp khóa công khai do hắn tạo ra. Trình duyệt dùng KCA+ kiểm tra sẽ thấy chữ ký hợp lệ và không cảnh báo khi MITM.",
       optionExplanations: [
-        "SAI: Lộ khóa riêng của một CA không làm suy yếu độ an toàn toán học của thuật toán AES-256.",
-        "ĐÚNG: Với KCA- bị đánh cắp, kẻ tấn công ký được chứng chỉ giả cho bất kỳ tên miền nào, vượt qua bước kiểm tra của trình duyệt và gây khủng hoảng niềm tin diện rộng.",
-        "SAI: DNS và CA là hai hệ thống khác nhau; lộ khóa CA không làm xóa bản ghi tên miền DNS.",
-        "SAI: Tường lửa lọc gói tin dựa trên tiêu đề IP/TCP, không phụ thuộc vào khóa riêng của CA."
+        "ĐÚNG: Lộ KCA- cho phép kẻ tấn công phát hành chứng chỉ giả hợp lệ về mặt toán học cho mọi tên miền để thực hiện MITM qua mặt trình duyệt.",
+        "SAI: Lộ khóa riêng của CA không làm suy yếu thuật toán đối xứng AES-256 hay tự động giải mã lưu lượng thụ động đã ghi trước đó.",
+        "SAI: CA không nắm giữ khóa riêng K_server- của máy chủ khách hàng; lộ KCA- không làm lộ K_server-.",
+        "SAI: Hạ tầng CA và hệ thống phân giải tên miền DNS hoạt động tách biệt nhau."
       ]
     },
     {
       id: "c6_q46",
       level: "hard",
       tag: "Tường lửa",
-      question: "Xét hai quy tắc cấu hình trên một router tường lửa lọc gói tin: Quy tắc 1 chặn các gói tin có trường giao thức IP = 17 và cổng nguồn/đích = 23; Quy tắc 2 chặn các đoạn TCP đi từ ngoài vào có cờ ACK = 0. Ý nghĩa thực sự của hai quy tắc này là gì?",
+      question: "Một router tường lửa lọc gói tin áp dụng đồng thời hai quy tắc: (R1) Chặn gói có IP protocol = 17 và chặn gói có port nguồn/đích = 23; (R2) Chặn đoạn TCP đi từ ngoài vào có cờ ACK = 0. Kết quả kiểm soát lưu lượng nào sau đây là CHÍNH XÁC?",
       options: [
-        "Quy tắc 1 chặn dịch vụ web HTTPS; Quy tắc 2 cho phép mọi máy bên ngoài tự do khởi tạo kết nối TCP vào mạng nội bộ.",
-        "Quy tắc 1 chặn giao thức ICMP; Quy tắc 2 chặn toàn bộ lưu lượng email gửi đi từ mạng nội bộ.",
-        "Quy tắc 1 chặn tất cả lưu lượng UDP (protocol 17) và kết nối Telnet (port 23); Quy tắc 2 ngăn máy bên ngoài khởi tạo kết nối TCP (gói SYN đầu tiên có ACK=0) vào trong nhưng vẫn cho phép máy nội bộ kết nối ra ngoài.",
-        "Cả hai quy tắc đều chỉ dùng để ghi log thống kê băng thông chứ không chặn bất kỳ gói tin nào."
+        "Chặn toàn bộ lưu lượng ICMP và SSH; đồng thời ngăn máy nội bộ mở kết nối TCP mới ra Internet.",
+        "Chặn toàn bộ lưu lượng UDP và Telnet; đồng thời ngăn máy bên ngoài khởi tạo kết nối TCP vào mạng nội bộ.",
+        "Chặn toàn bộ lưu lượng TCP và HTTP; đồng thời cho phép máy bên ngoài tự do gửi gói SYN vào máy chủ nội bộ.",
+        "Chặn toàn bộ lưu lượng ESP và Telnet; đồng thời chặn cả các gói phản hồi SYN-ACK cho kết nối từ trong ra."
       ],
-      correct: 2,
-      explanation: "Trong IP, số hiệu giao thức 17 là UDP, cổng 23 là Telnet. Trong bắt tay 3 bước TCP, gói SYN khởi tạo kết nối đầu tiên có cờ ACK = 0; chặn gói vào có ACK = 0 giúp ngăn bên ngoài chủ động mở phiên TCP vào trong, còn gói trả về (SYN-ACK hay dữ liệu) cho kết nối do nội bộ mở đều có ACK = 1 nên vẫn qua được.",
+      correct: 1,
+      explanation: "IP protocol = 17 là UDP, cổng 23 là Telnet. Gói TCP SYN khởi tạo kết nối đầu tiên có cờ ACK = 0; chặn gói đi vào có ACK = 0 ngăn bên ngoài mở kết nối vào trong, còn gói phản hồi (ACK = 1) cho kết nối từ trong ra vẫn qua được.",
       optionExplanations: [
-        "SAI: HTTPS dùng TCP cổng 443; và chặn gói vào có ACK=0 là để ngăn (chứ không phải cho phép) bên ngoài khởi tạo kết nối TCP.",
-        "SAI: ICMP có mã giao thức IP = 1 (không phải 17), và TCP ACK=0 liên quan đến khởi tạo kết nối TCP nói chung.",
-        "ĐÚNG: IP protocol 17 tương ứng UDP, port 23 là Telnet; chặn đoạn TCP chiều đi vào có ACK=0 sẽ chặn gói SYN khởi tạo kết nối từ bên ngoài trong khi các kết nối từ nội bộ đi ra vẫn nhận được gói phản hồi (ACK=1).",
-        "SAI: Hai quy tắc này là luật lọc chủ động (chặn/drop gói tin), không phải chỉ ghi log."
+        "SAI: ICMP có mã giao thức là 1, SSH dùng cổng 22, và quy tắc (R2) chỉ lọc chiều từ ngoài đi vào.",
+        "ĐÚNG: Protocol 17 là UDP, cổng 23 là Telnet; chặn TCP chiều đi vào có ACK = 0 sẽ chặn gói SYN khởi tạo phiên từ bên ngoài.",
+        "SAI: Protocol 17 là UDP (không phải TCP = 6), và chặn ACK = 0 là để ngăn gói SYN đầu tiên từ bên ngoài.",
+        "SAI: ESP có mã giao thức là 50; gói phản hồi SYN-ACK có cờ ACK = 1 nên không bị quy tắc (R2) chặn."
       ]
     },
     {
       id: "c6_q47",
       level: "hard",
       tag: "Tường lửa",
-      question: "Để triển khai Application Gateway cho phép CHỈ một số người dùng nội bộ được cấp phép thực hiện phiên Telnet ra máy chủ bên ngoài, kiến trúc phối hợp 3 bước giữa Application Gateway và Router lọc gói phải thiết lập như thế nào?",
+      question: "Để triển khai Application Gateway cho phép chọn lọc một số tài khoản nội bộ sử dụng Telnet ra ngoài mà không bị nhân viên khác đi vòng vượt qua kiểm soát, kiến trúc phối hợp bắt buộc phải thiết lập như thế nào?",
       options: [
-        "Mở toàn bộ cổng 23 trên router cho mọi máy nội bộ, sau đó cài phần mềm chống virus trên máy chủ bên ngoài.",
-        "Yêu cầu người dùng kết nối Telnet tới Gateway; Gateway xác thực và mở kết nối thứ hai tới đích rồi chuyển tiếp dữ liệu; đồng thời Router lọc gói chặn MỌI kết nối Telnet không xuất phát từ địa chỉ của Gateway.",
-        "Cho phép người dùng gửi trực tiếp mật khẩu lên Internet rồi dùng Gateway để mã hóa lại sau khi gói tin đã ra khỏi router.",
-        "Tắt hoàn toàn router lọc gói và kết nối thẳng máy tính người dùng nội bộ vào mạng Internet công cộng."
+        "Người dùng Telnet thẳng tới đích qua Router, Router chuyển bản sao gói tin về Gateway để ghi nhật ký hậu kiểm.",
+        "Router mở cổng 23 cho dải IP nội bộ, còn Gateway chạy độc lập ở chế độ nghe lén thụ động để gửi cảnh báo.",
+        "Người dùng Telnet tới Gateway để xác thực, Gateway mở phiên thứ hai tới đích, Router chặn Telnet không từ Gateway.",
+        "Gateway cấp khóa phiên đối xứng DES cho máy trạm nội bộ để tự mã hóa phiên Telnet đi thẳng qua Router biên."
       ],
-      correct: 1,
-      explanation: "Application Gateway chỉ phát huy hiệu lực nếu không có đường đi vòng qua nó. Vì vậy router biên bắt buộc phải chặn mọi lưu lượng Telnet trực tiếp từ các máy nội bộ khác và chỉ cho phép lưu lượng đi ra từ chính Application Gateway.",
+      correct: 2,
+      explanation: "Application Gateway hoạt động như điểm trung gian cắt đôi kết nối (xác thực user rồi mở kết nối thứ hai tới đích), đồng thời bắt buộc phải kết hợp Router lọc gói chặn mọi lưu lượng Telnet đi trực tiếp không qua Gateway.",
       optionExplanations: [
-        "SAI: Mở cổng 23 cho mọi máy sẽ khiến người dùng vượt qua Application Gateway dễ dàng.",
-        "ĐÚNG: Quy trình 3 bước chuẩn gồm: user kết nối vào gateway → gateway xác thực và mở phiên thứ hai tiếp vận dữ liệu tới host đích → router chặn mọi kết nối telnet không xuất phát từ gateway.",
-        "SAI: Nếu gói tin đã ra khỏi router thì Gateway không thể can thiệp kiểm soát hay mã hóa lại được nữa.",
-        "SAI: Kết nối thẳng máy nội bộ ra Internet phá vỡ hoàn toàn mô hình cô lập của tường lửa."
+        "SAI: Nếu cho phép kết nối thẳng qua Router rồi mới hậu kiểm thì không ngăn chặn được người dùng trái phép.",
+        "SAI: Chế độ nghe lén thụ động và cảnh báo là cơ chế của IDS, không phải kiến trúc chặn lọc của Application Gateway.",
+        "ĐÚNG: Quy trình chuẩn gồm xác thực tại Gateway, Gateway mở kết nối thứ hai tới đích và Router chặn mọi kết nối Telnet không xuất phát từ Gateway.",
+        "SAI: Application Gateway không cấp khóa DES để máy trạm kết nối thẳng ra ngoài vượt qua điểm kiểm soát trung gian."
       ]
     },
     {
       id: "c6_q48",
       level: "hard",
       tag: "Tường lửa",
-      question: "Tường lửa giúp ngăn chặn tấn công từ chối dịch vụ SYN Flooding như thế nào, và vì sao một tường lửa lọc gói tin đơn thuần vẫn có thể bất lực trước tấn công khai thác lỗ hổng ứng dụng web chạy trên cổng 443?",
+      question: "Xét khả năng và giới hạn của tường lửa lọc gói tin (Packet Filtering Firewall) khi triển khai tại biên mạng doanh nghiệp, tình huống tấn công nào sau đây CÓ THỂ được tường lửa kiểm soát hiệu quả thay vì thuộc nhóm 4 điểm yếu cố hữu?",
       options: [
-        "Tường lửa lọc gói tin hoàn toàn không thể chặn được SYN Flooding mà chỉ chặn được lỗi chính tả trong email.",
-        "Tường lửa ngăn SYN Flooding bằng cách đóng vĩnh viễn mọi cổng TCP, nhưng cổng 443 chạy trên UDP nên tường lửa không lọc được.",
-        "Tường lửa ngăn SYN Flooding nhờ hàm băm MD5, nhưng không chặn được tấn công web vì máy chủ web không có địa chỉ IP.",
-        "Tường lửa kiểm soát và giới hạn các kết nối TCP \"ảo\" chưa hoàn tất bắt tay; nhưng với cổng 443 được phép mở cho dịch vụ web, lưu lượng tấn công khai thác lỗ hổng ứng dụng nằm sâu trong dữ liệu HTTPS hợp lệ nên bộ lọc gói không phân biệt được."
+        "Nhân viên bị kẻ gian lừa qua điện thoại (Social Engineering) để tiết lộ mật khẩu đăng nhập hệ thống.",
+        "Tin tặc khai thác lỗ hổng logic trong mã nguồn ứng dụng web chạy trên cổng HTTPS 443 đang được mở.",
+        "Kẻ tấn công phát động SYN Flooding tạo hàng loạt kết nối TCP nửa mở từ Internet vào máy chủ biên.",
+        "Người dùng tải về tệp đính kèm được nén và mã hóa chứa mã độc qua phiên kết nối mạng hợp lệ."
       ],
-      correct: 3,
-      explanation: "Tấn công SYN Flooding làm cạn tài nguyên bằng hàng loạt kết nối TCP nửa mở (\"ảo\"). Tuy nhiên, khi doanh nghiệp buộc phải mở cổng 443 cho khách hàng truy cập web, tấn công nhắm vào lỗ hổng phần mềm ứng dụng (hướng dữ liệu) đi qua đúng cổng hợp lệ đó nên lọc gói đơn thuần không phát hiện được.",
+      correct: 2,
+      explanation: "Bốn điểm yếu cố hữu của Firewall gồm: tấn công bỏ qua tường lửa (Social Engineering), lỗ hổng ứng dụng/hướng dữ liệu, mối đe dọa nội bộ và mã độc ẩn trong tệp nén/mã hóa. Ngược lại, kiểm soát và giảm thiểu SYN Flooding ở tầng TCP là mục tiêu tường lửa có thể xử lý.",
       optionExplanations: [
-        "SAI: Tài liệu nêu rõ ngăn chặn DoS như SYN Flooding là một trong những lý do chính phải dùng firewall.",
-        "SAI: HTTPS truyền thống chạy trên TCP cổng 443 (không chỉ UDP), và tường lửa không đóng vĩnh viễn mọi cổng TCP.",
-        "SAI: Phòng chống SYN Flooding không dùng MD5, và mọi máy chủ web trên Internet đều có địa chỉ IP.",
-        "ĐÚNG: Firewall bảo vệ trước SYN Flooding (ngăn cạn tài nguyên vì kết nối TCP ảo), nhưng tấn công vào lỗ hổng phần mềm nằm trong payload hợp lệ qua cổng 443 được phép mở vượt quá phạm vi lọc tiêu đề gói tin."
+        "SAI: Social Engineering không đi qua cơ chế lọc gói mạng nên thuộc điểm yếu cố hữu của tường lửa.",
+        "SAI: Lưu lượng khai thác lỗ hổng ứng dụng nằm trong payload hợp lệ qua cổng 443 mở nên bộ lọc gói không chặn được.",
+        "ĐÚNG: Tường lửa có khả năng giám sát và giới hạn các kết nối TCP nửa mở (SYN Flooding) tại biên mạng.",
+        "SAI: Tệp nén/mã hóa chứa mã độc đi qua kênh được phép nằm trong 4 điểm yếu kinh điển của tường lửa."
       ]
     },
     {
       id: "c6_q49",
       level: "hard",
-      tag: "Kinh tế - Xã hội",
-      question: "Xét bài toán kinh tế – vận hành trung tâm giám sát an ninh mạng (SOC) với IDS/IPS giữa một doanh nghiệp vừa và nhỏ (SME) và một ngân hàng thương mại lớn, chiến lược triển khai nào sau đây hợp lý nhất?",
+      tag: "IDS/IPS",
+      question: "Xét 4 nhận định sau về hệ thống phát hiện và ngăn chặn xâm nhập IDS/IPS:\n(1) Phân loại NIDS và HIDS dựa trên nguồn dữ liệu thu thập (lưu lượng mạng so với nhật ký/hành vi trên máy chủ).\n(2) Phương pháp Anomaly-based đối chiếu sai lệch so với mức chuẩn bình thường nên có khả năng phát hiện tấn công mới.\n(3) Phương pháp Signature-based có tỷ lệ cảnh báo giả rất cao và luôn phát hiện tốt hơn Anomaly-based với tấn công zero-day.\n(4) Điểm khác biệt cốt lõi của IPS so với IDS là khả năng chủ động can thiệp ngăn chặn hoặc dừng luồng tấn công.\nTổ hợp các nhận định ĐÚNG là:",
       options: [
-        "Cả SME và ngân hàng đều chỉ cần dùng IDS phát hiện bất thường (Anomaly-based) không cần nhân sự giám sát vì công nghệ này không bao giờ có cảnh báo giả.",
-        "Ngân hàng nên tắt hoàn toàn IPS để tránh ảnh hưởng tốc độ giao dịch, còn SME phải tự xây dựng SOC 24/7 với hàng chục kỹ sư.",
-        "Doanh nghiệp SME có ngân sách hạn chế thường ưu tiên giải pháp tích hợp hoặc dịch vụ quản trị (MSSP) kết hợp Signature-based ít cảnh báo giả; còn ngân hàng lớn phải đầu tư chuyên sâu cả NIDS/HIDS và IPS kết hợp chữ ký lẫn bất thường cùng đội ngũ SOC 24/7 để giảm rủi ro tài chính và tuân thủ pháp lý.",
-        "Ngân hàng chỉ cần cài HIDS trên máy tính giám đốc là đủ, không cần giám sát lưu lượng mạng NIDS tại vùng máy chủ giao dịch."
+        "Chỉ gồm ba nhận định (1), (2) và (3).",
+        "Chỉ gồm ba nhận định (1), (3) và (4).",
+        "Chỉ gồm ba nhận định (1), (2) và (4).",
+        "Gồm cả bốn nhận định (1), (2), (3) và (4)."
       ],
       correct: 2,
-      explanation: "Anomaly-based mạnh trong phát hiện tấn công mới nhưng thường phát sinh nhiều cảnh báo giả đòi hỏi nhân lực SOC phân tích. Do đó tổ chức cần cân đối giữa mức độ rủi ro tài sản, yêu cầu tuân thủ và chi phí vận hành.",
+      explanation: "NIDS/HIDS phân theo nguồn dữ liệu; Anomaly-based phát hiện được tấn công mới nhờ so với ngưỡng chuẩn nhưng dễ có cảnh báo giả; Signature-based chính xác với mẫu đã biết nhưng kém với zero-day; IPS chủ động chặn tấn công.",
       optionExplanations: [
-        "SAI: Anomaly-based trên thực tế có tỷ lệ cảnh báo giả (false positive) cao, rất cần chuyên viên SOC rà soát và tinh chỉnh.",
-        "SAI: Ngân hàng chịu rủi ro tổn thất tài chính và pháp lý rất lớn nên không thể tắt phòng vệ chủ động; còn SME khó đủ kinh phí nuôi đội SOC 24/7 nội bộ quy mô lớn.",
-        "ĐÚNG: Đây là bài toán tối ưu chi phí – rủi ro phù hợp thực tiễn: SME tối ưu chi phí và giảm tải vận hành, còn ngân hàng triển khai phòng thủ đa lớp NIDS/HIDS/IPS kết hợp SOC 24/7.",
-        "SAI: Hệ thống lõi và lưu lượng giao dịch của ngân hàng là mục tiêu hàng đầu, bắt buộc phải giám sát ở cả mức mạng (NIDS) và máy chủ (HIDS)."
+        "SAI: Nhận định (3) sai vì Signature-based ít cảnh báo giả với mẫu đã biết nhưng không phát hiện tốt tấn công zero-day chưa có mẫu.",
+        "SAI: Nhận định (3) sai do đảo ngược ưu và nhược điểm giữa Signature-based và Anomaly-based.",
+        "ĐÚNG: Các nhận định (1), (2) và (4) đều chính xác; riêng (3) sai về bản chất của Signature-based.",
+        "SAI: Nhận định (3) sai vì Signature-based phụ thuộc vào cơ sở dữ liệu mẫu tấn công đã biết nên không vượt trội với zero-day."
       ]
     },
     {
       id: "c6_q50",
       level: "hard",
       tag: "Email & PGP",
-      question: "Khi Alice gửi cho Bob một bức email PGP đảm bảo đồng thời 3 mục tiêu (bí mật, toàn vẹn, xác thực người gửi), Bob nhận được gói tin gồm phần mã hóa đối xứng KS(m || KA-(H(m))) và khóa phiên đã mã hóa KB+(KS). Trình tự thao tác chính xác Bob phải thực hiện là gì?",
+      question: "Alice dùng PGP gửi email m cho Bob đáp ứng đồng thời Bí mật, Toàn vẹn và Xác thực nguồn gửi bằng cách truyền cặp gói: KS(m || KA-(H(m))) và KB+(KS). Khi nhận được gói tin, Bob phải áp dụng 3 khóa theo đúng trình tự nào?",
       options: [
-        "Bước 1: Dùng KA+ giải mã lấy KS → Bước 2: Dùng KS giải mã lấy chữ ký → Bước 3: Dùng KB- kiểm tra hàm băm.",
-        "Bước 1: Dùng khóa riêng KB- giải mã KB+(KS) để thu lại KS → Bước 2: Dùng KS giải mã thu được thông điệp m và chữ ký KA-(H(m)) → Bước 3: Tính H(m) và dùng khóa công cộng KA+ giải mã chữ ký để so sánh đối chiếu.",
-        "Bước 1: Băm toàn bộ bản mã nhận được bằng MD5 → Bước 2: Dùng KB+ giải mã nội dung m → Bước 3: Gửi lại khóa KS cho Alice xác nhận.",
-        "Bước 1: Dùng khóa công cộng KB+ giải mã KB+(KS) → Bước 2: Dùng khóa riêng KA- của Alice để mở chữ ký số."
+        "Dùng KA+ giải mã lấy khóa phiên KS, dùng KS giải mã gói tin, rồi dùng KB- xác minh chữ ký H(m).",
+        "Dùng KB- giải mã lấy khóa phiên KS, dùng KS giải mã lấy m và chữ ký, rồi dùng KA+ xác minh H(m).",
+        "Dùng KB+ giải mã lấy khóa phiên KS, dùng KA- giải mã lấy chữ ký, rồi dùng KS đối chiếu H(m).",
+        "Dùng KS giải mã trực tiếp gói tin nhận được, dùng KB- băm lại m, rồi dùng KA+ giải mã khóa phiên."
       ],
       correct: 1,
-      explanation: "Phía nhận phải \"bóc lớp\" ngược lại hoàn toàn với phía gửi: mở lớp khóa công cộng bằng KB- lấy KS → mở lớp mã hóa đối xứng bằng KS lấy (m, chữ ký) → xác minh chữ ký bằng KA+ và đối chiếu với H(m).",
+      explanation: "Phía nhận phải tháo lớp mật mã theo thứ tự ngược lại với phía gửi: dùng khóa riêng KB- mở khóa phiên KS, dùng KS giải mã lấy (m, chữ ký), sau đó dùng KA+ giải mã chữ ký để đối chiếu với H(m) tự tính.",
       optionExplanations: [
-        "SAI: KS được mã hóa bằng KB+ của Bob nên KA+ không thể giải mã được KS.",
-        "ĐÚNG: Bob lần lượt dùng KB- lấy khóa phiên KS, dùng KS giải mã lấy m và chữ ký, sau đó tự băm m và dùng KA+ giải mã chữ ký để xác thực toàn vẹn và nguồn gửi.",
-        "SAI: Không thể băm bản mã để so với H(m) của bản rõ, và KB+ là khóa dùng để mã hóa chứ không dùng để giải mã.",
-        "SAI: Không thể dùng KB+ để giải mã thứ đã mã hóa bằng KB+, và Bob không sở hữu khóa riêng KA- của Alice."
+        "SAI: Khóa phiên KS được mã hóa bằng KB+ của Bob nên KA+ không thể giải mã lấy KS.",
+        "ĐÚNG: Thứ tự mở lớp chính xác tại Bob là KB- (lấy KS) → KS (lấy m và chữ ký) → KA+ (xác minh chữ ký trên H(m)).",
+        "SAI: Không thể dùng KB+ để giải mã bản mã tạo bởi KB+, và Bob không sở hữu khóa riêng KA- của Alice.",
+        "SAI: Bob chưa có KS ở dạng rõ trước khi dùng KB- giải mã thành phần KB+(KS)."
       ]
     },
     {
       id: "c6_q51",
       level: "hard",
-      tag: "Thực tiễn",
-      question: "Khi khách hàng truy cập cổng thanh toán trực tuyến, trình duyệt đột ngột chặn trang và hiển thị cảnh báo \"Kết nối của bạn không phải là kết nối riêng tư / Chứng chỉ không hợp lệ\". Xét theo cơ chế SSL/TLS, nguyên nhân kỹ thuật nào dưới đây KHÔNG hợp lý để giải thích cảnh báo này?",
+      tag: "SSL/TLS",
+      question: "Khi khách hàng truy cập trang thanh toán HTTPS chạy trên SSL/TLS, trình duyệt chặn kết nối và báo lỗi chứng chỉ không hợp lệ. Nguyên nhân kỹ thuật nào sau đây KHÔNG phải là lý do gây ra cảnh báo chứng chỉ này?",
       options: [
-        "Chứng chỉ số của máy chủ thanh toán đã quá ngày hết hạn kiểm tra tính hợp lệ.",
-        "Chứng chỉ do một tổ chức CA không nằm trong danh sách CA đáng tin cậy của trình duyệt phát hành (hoặc bị kẻ tấn công MITM giả mạo).",
-        "Tên miền trang web khách hàng truy cập không khớp với thông tin chủ sở hữu ghi trong chứng chỉ số.",
-        "Tốc độ mạng Wi-Fi của khách hàng đang chậm hơn 10 Mbps nên trình duyệt tự động vô hiệu hóa SSL/TLS."
+        "Thời hạn hiệu lực ghi trong chứng chỉ số của máy chủ thanh toán đã quá ngày hết hạn.",
+        "Tên miền trang web đang truy cập không trùng khớp với định danh chủ thể trong chứng chỉ số.",
+        "Chứng chỉ số do một CA không nằm trong danh sách CA tin cậy của trình duyệt ký phát hành.",
+        "Đường truyền Wi-Fi của khách hàng có băng thông thấp và độ trễ gói tin TCP tăng cao."
       ],
       correct: 3,
-      explanation: "Cảnh báo chứng chỉ SSL/TLS xuất phát từ việc kiểm tra tính hợp lệ của chứng chỉ số (hết hạn, không khớp tên miền, CA không tin cậy hoặc bị chỉnh sửa chữ ký), hoàn toàn không phụ thuộc vào băng thông mạng nhanh hay chậm.",
+      explanation: "Cảnh báo chứng chỉ SSL/TLS xuất phát từ việc kiểm tra tính hợp lệ mật mã và thông tin trong chứng chỉ (hết hạn, sai tên miền, CA không tin cậy). Mạng chậm chỉ gây trễ hoặc timeout, không gây lỗi chứng chỉ.",
       optionExplanations: [
-        "SAI: Chứng chỉ hết hạn là một nguyên nhân rất phổ biến khiến trình duyệt từ chối tin cậy.",
-        "SAI: Nếu chứng chỉ tự ký hoặc do CA không tin cậy cấp (dấu hiệu có thể là MITM), trình duyệt sẽ lập tức cảnh báo.",
-        "SAI: Sai lệch giữa tên miền truy cập và chủ thể trong chứng chỉ là lỗi xác thực danh tính nghiêm trọng.",
-        "ĐÚNG: Băng thông mạng chậm chỉ làm tải trang lâu hoặc quá thời gian chờ (timeout), tuyệt đối không làm trình duyệt báo chứng chỉ không hợp lệ hay tắt bảo mật SSL/TLS."
+        "SAI: Chứng chỉ hết hạn là một trong các lỗi phổ biến khiến trình duyệt từ chối xác thực SSL/TLS.",
+        "SAI: Sai lệch tên miền giữa URL truy cập và chứng chỉ là dấu hiệu bất thường khiến trình duyệt cảnh báo.",
+        "SAI: Nếu CA phát hành không có trong kho tin cậy của trình duyệt, chuỗi xác minh KCA+ sẽ thất bại.",
+        "ĐÚNG: Băng thông thấp hoặc độ trễ cao chỉ ảnh hưởng tốc độ tải trang, không làm sai lệch tính hợp lệ của chứng chỉ số."
       ]
     },
     {
       id: "c6_q52",
       level: "hard",
       tag: "IPsec",
-      question: "Xét cấu trúc một gói tin IPsec ESP (Protocol = 50) truyền dữ liệu giữa hai chi nhánh doanh nghiệp. Phát biểu nào sau đây đúng về phạm vi bảo vệ và số lượng SA cần thiết cho kết nối VPN hai chiều?",
+      question: "Một doanh nghiệp thiết lập kết nối VPN hai chiều giữa Trụ sở chính và Chi nhánh bằng giao thức IPsec ESP (Protocol = 50). Phát biểu nào sau đây đúng về số lượng Security Association (SA) tối thiểu và phạm vi bảo vệ của gói tin ESP?",
       options: [
-        "ESP mã hóa phần dữ liệu (TCP/UDP segment) cùng ESP trailer (chứa trường header kế tiếp), đồng thời xác thực từ ESP header đến hết ESP trailer; và do mỗi SA là một chiều nên giao tiếp VPN hai chiều cần tối thiểu 2 SA.",
-        "ESP mã hóa luôn cả IP header ngoài cùng nên các router trên Internet không cần biết địa chỉ IP đích vẫn chuyển tiếp được gói tin; chỉ cần 1 SA cho cả hai chiều.",
-        "ESP chỉ xác thực phần IP header ngoài cùng và giữ nguyên phần TCP/UDP segment ở dạng rõ để tăng tốc độ truyền.",
-        "ESP hoạt động bên trong giao thức HTTP nên chỉ cần thiết lập 1 SA duy nhất tại trình duyệt web."
+        "Cần tối thiểu 2 SA (mỗi chiều 1 SA); ESP mã hóa phần dữ liệu kèm ESP trailer và xác thực từ ESP header đến hết ESP trailer.",
+        "Cần tối thiểu 1 SA dùng chung hai chiều; ESP mã hóa toàn bộ cả IP header ngoài cùng lẫn dữ liệu để ẩn địa chỉ định tuyến.",
+        "Cần tối thiểu 2 SA (mỗi chiều 1 SA); ESP chỉ xác thực phần tiêu đề IP và dữ liệu nhưng giữ nguyên payload ở dạng văn bản rõ.",
+        "Cần tối thiểu 4 SA (2 cho AH và 2 cho ESP); ESP chạy trên nền TCP nên chỉ bảo vệ được lưu lượng HTTP và HTTPS."
       ],
       correct: 0,
-      explanation: "Theo sơ đồ gói tin ESP trong tài liệu: phần được mã hóa gồm dữ liệu (TCP/UDP segment) và ESP trailer (chứa Next Header); phần được xác thực bao gồm ESP header + dữ liệu mã hóa + ESP trailer (kiểm chứng qua ESP authent.). Vì SA có tính đơn hướng, truyền thông hai chiều cần ít nhất 2 SA.",
+      explanation: "Mỗi SA trong IPsec là kênh logic đơn hướng (xác định bởi giao thức, IP nguồn, ID 32-bit), nên giao tiếp hai chiều cần tối thiểu 2 SA. ESP mã hóa TCP/UDP payload + ESP trailer và xác thực từ ESP header đến hết ESP trailer.",
       optionExplanations: [
-        "ĐÚNG: Đây là mô tả chính xác cấu trúc bảo vệ của ESP (mã hóa payload + ESP trailer; xác thực từ ESP header đến hết ESP trailer) và tính đơn hướng của SA (cần 2 SA cho hai chiều).",
-        "SAI: IP header ngoài cùng không bị mã hóa để router định tuyến được gói tin; ngoài ra mỗi SA chỉ có 1 chiều.",
-        "SAI: Không mã hóa dữ liệu là đặc điểm của AH, còn ESP có mã hóa phần dữ liệu TCP/UDP segment và ESP trailer.",
-        "SAI: IPsec ESP hoạt động ở tầng Network, độc lập và nằm dưới tầng TCP/HTTP."
+        "ĐÚNG: Giao tiếp hai chiều cần ít nhất 2 SA đơn hướng; ESP mã hóa payload + ESP trailer và xác thực từ ESP header tới hết ESP trailer.",
+        "SAI: Mỗi SA chỉ hoạt động một chiều, và IP header ngoài cùng phải để rõ để các router trên Internet định tuyến được gói tin.",
+        "SAI: Giữ nguyên payload ở dạng rõ (không mã hóa) là đặc điểm của giao thức AH (Protocol = 51), không phải ESP.",
+        "SAI: IPsec ESP hoạt động độc lập ở tầng Network (không cần AH đi kèm) và bảo vệ cả TCP, UDP, ICMP."
       ]
     },
     {
       id: "c6_q53",
       level: "hard",
       tag: "Wi-Fi 802.11",
-      question: "Trong quy trình 4 giai đoạn thiết lập bảo mật của chuẩn Wi-Fi IEEE 802.11i, chuỗi phân cấp khóa được sinh ra theo đúng thứ tự nào và Access Point (AP) đóng vai trò gì ở giai đoạn 2?",
+      question: "Trong quy trình 4 giai đoạn của chuẩn bảo mật mạng không dây IEEE 802.11i, chuỗi dẫn xuất khóa và vai trò giao tiếp ở giai đoạn chứng thực giữa trạm di động (STA), điểm truy cập (AP) và máy chủ chứng thực (AS) diễn ra như thế nào?",
       options: [
-        "TK → PMK → MK; ở giai đoạn 2, AP tự tạo Master Key và gửi cho máy chủ AS phê duyệt.",
-        "PMK → MK → TK; ở giai đoạn 2, AP ngắt kết nối với AS để tự chứng thực STA giống như WEP.",
-        "MK (Master Key) → PMK (Pairwise Master Key) → TK (Temporal Key); ở giai đoạn 2, STA và AS chứng thực lẫn nhau tạo MK còn AP chỉ đóng vai trò trung chuyển (\"pass through\").",
-        "IV 24-bit → Khóa 40-bit → Khóa 64-bit; ở giai đoạn 2, AP phát công khai khóa bí mật cho mọi trạm."
+        "Dẫn xuất theo thứ tự PMK → MK → TK; AP tự xác thực STA qua EAPoL mà không cần chuyển tiếp tới máy chủ AS.",
+        "Dẫn xuất theo thứ tự TK → PMK → MK; AP sinh khóa phiên TK trước rồi gửi lên máy chủ AS qua giao thức ICMP.",
+        "Dẫn xuất theo thứ tự MK → PMK → TK; STA và AS chứng thực nhau tạo MK qua EAPoL/RADIUS còn AP chỉ chuyển tiếp.",
+        "Dẫn xuất theo thứ tự MK → TK → PMK; STA kết nối trực tiếp tới AS bằng giao thức RADIUS rồi cấp khóa cho AP."
       ],
       correct: 2,
-      explanation: "4 giai đoạn 802.11i: (1) Discovery khám phá năng lực bảo mật; (2) STA và AS chứng thực lẫn nhau tạo MK, AP chỉ làm \"pass through\"; (3) STA và AS cùng dẫn xuất PMK rồi AS gửi PMK cho AP; (4) STA và AP dùng PMK sinh TK để mã hóa và bảo vệ toàn vẹn khung tin.",
+      explanation: "Chuỗi phân cấp khóa 802.11i là MK (giai đoạn 2, STA và AS chứng thực lẫn nhau, AP làm pass-through qua EAPoL và RADIUS) → PMK (giai đoạn 3, AS gửi PMK cho AP) → TK (giai đoạn 4, STA và AP sinh khóa tạm mã hóa khung).",
       optionExplanations: [
-        "SAI: Thứ tự phân cấp khóa bị đảo ngược (MK là khóa gốc tạo trước, TK là khóa phiên tạm tạo cuối cùng).",
-        "SAI: Sai cả thứ tự khóa lẫn vai trò của AP; 802.11i tách hẳn chứng thực về AS.",
-        "ĐÚNG: Chuỗi dẫn xuất khóa là MK → PMK → TK, trong đó ở giai đoạn 2 STA và AS chứng thực nhau tạo MK còn AP chỉ chuyển tiếp thông điệp (pass through).",
-        "SAI: Khóa 40-bit và IV 24-bit thuộc chuẩn WEP cũ đã lỗi thời, không phải 802.11i."
+        "SAI: Sai thứ tự khóa (MK có trước PMK) và sai vai trò của AP (chứng thực được chuyển về máy chủ AS).",
+        "SAI: Thứ tự khóa bị đảo ngược hoàn toàn và chặng AP–AS dùng RADIUS trên UDP/IP, không dùng ICMP.",
+        "ĐÚNG: Khóa dẫn xuất theo đúng thứ tự MK → PMK → TK; ở giai đoạn 2, STA và AS xác thực tạo MK còn AP chỉ đóng vai trò chuyển tiếp (pass-through).",
+        "SAI: PMK được dẫn xuất từ MK trước rồi mới dùng để sinh TK ở giai đoạn 4; chặng STA–AP dùng EAPoL chứ không dùng RADIUS trực tiếp."
       ]
     },
     {
       id: "c6_q54",
       level: "hard",
-      tag: "Thực tiễn",
-      question: "Một chuỗi cửa hàng bán lẻ vẫn dùng chuẩn WEP cũ cho hệ thống máy quét mã vạch và máy POS kết nối Wi-Fi. Với cơ chế mã hóa từng byte ci = di XOR k_IV^i, nguyên nhân toán học cốt lõi khiến kẻ nghe lén có thể giải mã được lưu lượng giao dịch là gì?",
+      tag: "Wi-Fi 802.11",
+      question: "Chuẩn WEP mã hóa từng byte dữ liệu theo công thức ci = di XOR k_IV^i với khóa bán cố định 40-bit và vector khởi tạo IV 24-bit gửi dạng rõ. Vì sao cơ chế này nhanh chóng bị phá vỡ trên một mạng Wi-Fi có lưu lượng cao?",
       options: [
-        "Phép toán XOR không có tính thuận nghịch nên máy POS phải gửi kèm bản rõ di bên trong mỗi khung tin.",
-        "Khóa đối xứng 40-bit của WEP tự động thay đổi sau mỗi mili-giây khiến máy POS mất đồng bộ với AP.",
-        "Hàm băm SHA-1 trong WEP bị lỗi tràn bộ nhớ khi gặp dữ liệu hóa đơn tiếng Việt.",
-        "Vector khởi tạo IV chỉ dài 24-bit nên sớm bị lặp lại trên mạng bận rộn, lại được truyền dưới dạng văn bản rõ; nếu kẻ tấn công biết một cặp (di, ci) sẽ suy ra dòng khóa k_IV^i và giải mã mọi khung tin sau này dùng lại đúng IV đó."
+        "Không gian 2^24 giá trị IV quá nhỏ nên sớm bị lặp lại; khi biết một cặp (di, ci), kẻ nghe lén suy ra k_IV^i để giải mã các khung trùng IV.",
+        "Phép toán XOR trên khóa 40-bit làm tăng gấp đôi kích thước khung 802.11 khiến Access Point buộc phải tắt mã hóa khi nghẽn.",
+        "Vector IV 24-bit được mã hóa bằng RSA-1024 trong mỗi khung tin nên trạm di động hết tài nguyên CPU và phải gửi bản rõ.",
+        "Thuật toán WEP dùng hàm băm SHA-1 để tạo chuỗi khóa nên mọi khung tin có cùng độ dài byte đều sinh ra bản mã giống hệt nhau."
       ],
-      correct: 3,
-      explanation: "Vì 2^24 (~16,7 triệu) không gian IV là quá nhỏ với lưu lượng mạng liên tục, IV chắc chắn lặp lại. Do IV gửi rõ, kẻ tấn công dễ dàng nhận biết thời điểm lặp IV; khi đã biết k_IV^i = di XOR ci từ một bản rõ đã biết (ví dụ tiêu đề gói tin chuẩn), hắn giải mã được các frame khác cùng IV.",
+      correct: 0,
+      explanation: "Không gian 2^24 (~16,7 triệu) rất nhỏ so với lưu lượng Wi-Fi liên tục nên IV chắc chắn lặp lại. Do IV truyền rõ, kẻ nghe lén nhận diện ngay khung trùng IV và dùng chuỗi khóa k_IV^i = di XOR ci đã suy ra để giải mã.",
       optionExplanations: [
-        "SAI: Phép XOR có tính thuận nghịch hoàn hảo (a XOR b XOR b = a), và máy POS không gửi kèm bản rõ di.",
-        "SAI: Ngược lại, khóa 40-bit của WEP mang tính bán cố định (ít thay đổi) mới càng làm trầm trọng lỗi lặp IV.",
-        "SAI: WEP dùng mã kiểm tra CRC (không dùng SHA-1) và lỗ hổng không liên quan đến tiếng Việt.",
-        "ĐÚNG: Không gian IV 24-bit nhỏ dẫn đến tái sử dụng IV, lại truyền dạng rõ giúp kẻ nghe lén phát hiện ngay việc lặp IV và khai thác lại chuỗi khóa k_IV^i đã suy ra."
+        "ĐÚNG: Lặp IV 24-bit kết hợp với việc truyền IV dạng rõ và khóa 40-bit tĩnh cho phép tái sử dụng dòng khóa k_IV^i đã biết để giải mã khung khác.",
+        "SAI: Phép XOR giữ nguyên độ dài dữ liệu (1 byte ra 1 byte) và không buộc AP tắt mã hóa khi nghẽn mạng.",
+        "SAI: WEP không sử dụng RSA-1024 và IV 24-bit được truyền trực tiếp dưới dạng văn bản rõ trong tiêu đề khung.",
+        "SAI: WEP sử dụng bộ sinh dòng khóa kết hợp khóa 40-bit + IV 24-bit (RC4) và mã kiểm tra CRC, không dùng SHA-1."
       ]
     },
 
@@ -1098,120 +1098,120 @@ window.QUIZ_CHAPTERS.push({
       id: "c6_q55",
       level: "expert",
       tag: "Chứng thực & Mật mã",
-      question: "Tổng hợp toàn bộ tiến trình phát triển giao thức chứng thực từ ap1.0 đến ap5.0 kết hợp CA, chuỗi nhận định nào sau đây phản ánh CHÍNH XÁC quy luật \"vá lỗ hổng trước – nảy sinh/lộ thách thức sau\"?",
+      question: "Xét 4 nhận định tổng kết về tiến trình thiết kế giao thức chứng thực từ ap1.0 đến ap5.0 kết hợp CA:\n(1) ap2.0 dùng địa chỉ IP nguồn để xác thực nên dễ bị vượt qua bằng kỹ thuật giả mạo IP (IP spoofing).\n(2) ap3.1 mã hóa mật khẩu trước khi truyền nên khắc phục triệt để tấn công phát lại (Replay Attack).\n(3) ap4.0 đưa Nonce R vào quy trình thách thức – phản hồi giúp chống phát lại nhưng vẫn đòi hỏi chia sẻ trước khóa đối xứng.\n(4) ap5.0 dùng khóa công cộng bỏ yêu cầu chia sẻ trước khóa nhưng cần bổ sung chứng chỉ CA để ngăn tấn công MITM.\nTổ hợp các nhận định ĐÚNG là:",
       options: [
-        "ap2.0 khắc phục giả mạo danh tính bằng IP nhưng bị IP spoofing → ap3.0/ap3.1 thêm mật khẩu (rõ/mã hóa) nhưng bị replay → ap4.0 thêm Nonce R chống replay nhưng cần chia sẻ trước khóa đối xứng → ap5.0 dùng khóa công cộng bỏ yêu cầu chia sẻ trước khóa nhưng bị MITM → CA giải quyết MITM bằng chứng chỉ số ràng buộc danh tính với khóa công cộng.",
-        "ap2.0 khắc phục replay bằng Nonce R → ap3.0 thêm chứng chỉ CA → ap4.0 chuyển sang mật khẩu dạng rõ để tăng tốc → ap5.0 quay lại dùng khóa đối xứng WEP 40-bit.",
-        "ap1.0 đến ap3.1 đều an toàn trước replay nhưng yếu trước MITM → ap4.0 giải quyết MITM bằng tường lửa → ap5.0 giải quyết IP spoofing bằng hàm băm MD5.",
-        "ap2.0 giải quyết hoàn toàn giả mạo IP → ap3.1 giải quyết hoàn toàn replay nhờ mã hóa mật khẩu → ap4.0 và ap5.0 chỉ khác nhau ở độ dài gói tin TCP."
+        "Chỉ gồm ba nhận định (1), (2) và (3).",
+        "Chỉ gồm ba nhận định (1), (2) và (4).",
+        "Chỉ gồm ba nhận định (1), (3) và (4).",
+        "Gồm cả bốn nhận định (1), (2), (3) và (4)."
       ],
-      correct: 0,
-      explanation: "Tiến trình ap1.0 → ap2.0 → ap3.0 → ap3.1 → ap4.0 → ap5.0 → ap5.0 + CA là bài học kinh điển về thiết kế giao thức mật mã: mỗi bước giải quyết một lớp lỗ hổng cụ thể nhưng chỉ thực sự vững chắc khi có đầy đủ tính tươi mới (Nonce), mật mã phù hợp và gốc tin cậy (CA).",
+      correct: 2,
+      explanation: "Tiến trình chuẩn: ap2.0 dính IP spoofing; ap3.1 vẫn dính Replay vì mật khẩu mã hóa không đổi; ap4.0 chống Replay nhờ Nonce R nhưng cần khóa đối xứng chia sẻ sẵn; ap5.0 bỏ khóa chia sẻ sẵn nhưng dính MITM cho đến khi có CA.",
       optionExplanations: [
-        "ĐÚNG: Chuỗi phân tích này tóm lược chính xác tuyệt đối nguyên lý tiến hóa của từng phiên bản từ ap1.0 đến ap5.0 và vai trò hoàn thiện của CA.",
-        "SAI: Trình tự kỹ thuật và mục tiêu của từng phiên bản bị đảo lộn hoàn toàn so với thực tế thiết kế giao thức.",
-        "SAI: ap1.0–ap3.1 đều dễ bị tấn công phát lại hoặc giả mạo, và ap4.0 không dùng tường lửa để giải quyết MITM.",
-        "SAI: ap2.0 vẫn bị IP spoofing, còn ap3.1 vẫn bị tấn công phát lại dù mật khẩu đã mã hóa."
+        "SAI: Nhận định (2) sai vì ở ap3.1 kẻ tấn công vẫn có thể ghi nhớ và phát lại nguyên gói mật khẩu đã mã hóa.",
+        "SAI: Nhận định (2) sai; mã hóa mật khẩu tĩnh không chống được tấn công phát lại.",
+        "ĐÚNG: Cả (1), (3) và (4) đều phản ánh chính xác lỗ hổng và bước tiến hóa từ ap2.0 đến ap5.0 + CA; riêng (2) sai.",
+        "SAI: Nhận định (2) sai vì Replay Attack chỉ được khắc phục từ phiên bản ap4.0 khi có số Nonce R."
       ]
     },
     {
       id: "c6_q56",
       level: "expert",
       tag: "Kinh tế - Xã hội",
-      question: "Một ngân hàng số tại Việt Nam thiết kế hạ tầng kết nối cho nhân viên văn phòng và khách hàng giao dịch trực tuyến nhằm vừa đáp ứng tuân thủ bảo vệ dữ liệu cá nhân, vừa tối ưu chi phí – hiệu năng. Phương án kiến trúc kết hợp nào sau đây thể hiện tư duy thiết kế chuẩn xác nhất?",
+      question: "Một ngân hàng số cần thiết kế kiến trúc bảo mật cho 4 hạng mục: (a) Mạng Wi-Fi văn phòng nội bộ; (b) Cổng giao dịch web cho khách hàng; (c) Đường hầm VPN kết nối chi nhánh; (d) Trao đổi hợp đồng email đầu-cuối. Tổ hợp ánh xạ công nghệ chuẩn xác nhất tương ứng (a) – (b) – (c) – (d) là:",
       options: [
-        "Dùng WEP cho Wi-Fi nội bộ để tiết kiệm chi phí đầu tư máy chủ RADIUS, dùng DES 56-bit cho giao dịch khách hàng để giảm tải CPU và chỉ dùng IPsec AH cho VPN vì không cần mã hóa dữ liệu.",
-        "Dùng khóa công cộng RSA trực tiếp để mã hóa toàn bộ cơ sở dữ liệu hàng terabyte và bỏ tường lửa biên vì đã có HTTPS.",
-        "Triển khai 802.11i kết hợp AS/RADIUS cho Wi-Fi nội bộ, dùng SSL/TLS (CA tin cậy + khóa phiên đối xứng AES) cho giao dịch khách hàng để cân bằng bảo mật và tốc độ, và dùng VPN IPsec ESP cho kết nối chi nhánh/WFH.",
-        "Yêu cầu mọi khách hàng cá nhân tự thiết lập KDC cục bộ tại nhà và gửi mật khẩu dạng rõ theo giao thức ap3.0 để đơn giản hóa trải nghiệm."
+        "(a) WEP 40-bit; (b) SSL/TLS kết hợp DES; (c) IPsec AH; (d) Chữ ký Internet Checksum.",
+        "(a) 802.11i/RADIUS; (b) SSL/TLS với CA và AES; (c) IPsec ESP; (d) PGP dùng 3 khóa.",
+        "(a) 802.11i/RADIUS; (b) Giao thức ap4.0; (c) IPsec AH; (d) Mã hóa đối xứng 3-DES.",
+        "(a) IPsec ESP; (b) Chứng chỉ KDC; (c) Giao thức EAPoL; (d) SSL/TLS chạy trên UDP."
       ],
-      correct: 2,
-      explanation: "Thiết kế thực tế phải khớp đúng công nghệ với từng lớp bài toán: 802.11i/RADIUS bảo vệ tầng liên kết không dây doanh nghiệp, SSL/TLS với AES cân bằng hiệu năng – bảo mật cho hàng triệu khách hàng web/app, và IPsec ESP bảo vệ đường hầm mạng VPN.",
+      correct: 1,
+      explanation: "Ánh xạ đúng từng lớp ứng dụng: 802.11i/RADIUS cho Wi-Fi doanh nghiệp; SSL/TLS (CA + khóa phiên AES) cho web khách hàng; IPsec ESP (có mã hóa bí mật) cho VPN; PGP (3 khóa KA-, KS, KB+) cho email đầu-cuối.",
       optionExplanations: [
-        "SAI: WEP, DES 56-bit đều đã lỗi thời và dễ bị bẻ khóa; còn IPsec AH không mã hóa dữ liệu nên vi phạm nghiêm trọng yêu cầu bảo mật dữ liệu khách hàng.",
-        "SAI: Mã hóa dữ liệu lớn bằng RSA trực tiếp bất khả thi về hiệu năng; và HTTPS không thể thay thế tường lửa biên bảo vệ hạ tầng mạng.",
-        "ĐÚNG: Sự phối hợp 802.11i/RADIUS, SSL/TLS (CA + AES) và IPsec ESP tối ưu hóa đồng thời bảo mật đa tầng, hiệu năng giao dịch cao và tính tuân thủ pháp lý.",
-        "SAI: Khách hàng đại chúng không thể tự vận hành KDC, và giao thức ap3.0 gửi mật khẩu rõ cực kỳ mất an toàn."
+        "SAI: WEP, DES đã yếu; IPsec AH không mã hóa bí mật dữ liệu; Internet Checksum không phải cơ chế ký số mật mã.",
+        "ĐÚNG: Mỗi công nghệ khớp chính xác với tầng mạng, yêu cầu hiệu năng và mục tiêu bảo mật của từng hạng mục trong ngân hàng số.",
+        "SAI: Khách hàng web đại chúng không thể chia sẻ trước khóa đối xứng kiểu ap4.0, và IPsec AH thiếu tính bí mật cho VPN.",
+        "SAI: KDC không phát hành chứng chỉ công khai cho web, EAPoL là giao thức Wi-Fi không phải VPN, và SSL/TLS chạy trên TCP."
       ]
     },
     {
       id: "c6_q57",
       level: "expert",
       tag: "Bảo mật nhiều lớp",
-      question: "Xét phạm vi bảo vệ theo các tầng kiến trúc mạng giữa PGP (Application), SSL/TLS (Transport), IPsec ESP (Network) và 802.11i (Link), nhận định phân tích sâu nào sau đây là CHÍNH XÁC?",
+      question: "Khi đối chiếu phạm vi bảo vệ theo tầng kiến trúc mạng giữa PGP (Application), SSL/TLS (Transport), IPsec ESP (Network) và 802.11i (Link), nhận định nào sau đây là SAI?",
       options: [
-        "Bật 802.11i trên mạng Wi-Fi đã đủ bảo vệ toàn bộ dữ liệu đi qua Internet tới máy chủ đích nên không cần dùng SSL/TLS hay PGP nữa.",
-        "SSL/TLS bảo vệ được cả lưu lượng UDP (như truy vấn DNS thông thường) và thông điệp ICMP tốt hơn IPsec.",
-        "IPsec ESP bảo vệ mọi lưu lượng tầng mạng (TCP, UDP, ICMP, SNMP) giữa hai điểm cuối mạng; SSL/TLS bảo vệ phiên chạy trên TCP giữa hai ứng dụng; PGP bảo vệ dữ liệu email đầu-cuối ngay cả khi thư nằm lưu trữ trên máy chủ trung gian; còn 802.11i chỉ bảo vệ chặng vô tuyến giữa STA và AP.",
-        "PGP hoạt động ở tầng liên kết nên tự động mã hóa cả tiêu đề địa chỉ IP và khung Wi-Fi 802.11."
+        "802.11i chỉ mã hóa và bảo vệ khung dữ liệu trên chặng vô tuyến giữa trạm di động STA và điểm truy cập AP.",
+        "IPsec ESP bảo vệ mọi gói tin ở tầng mạng (bao gồm TCP, UDP, ICMP) giữa hai điểm cuối thiết lập SA.",
+        "PGP bảo vệ nội dung email đầu-cuối ngay cả khi thư nằm lưu trữ tạm thời trên các máy chủ trung gian.",
+        "SSL/TLS hoạt động ở tầng vận chuyển nên bảo vệ trực tiếp được cả thông điệp ICMP và gói UDP thuần."
       ],
-      correct: 2,
-      explanation: "Mỗi giao thức có biên giới bảo vệ riêng: 802.11i chỉ bảo vệ chặng không dây STA–AP; IPsec bảo vệ toàn bộ IP datagram giữa các nút mạng/cổng VPN; SSL/TLS bảo vệ luồng TCP ứng dụng; PGP bảo vệ nội dung email ngay cả khi lưu trữ nghỉ trên mail server.",
+      correct: 3,
+      explanation: "SSL/TLS được thiết kế chạy trên nền giao thức TCP tin cậy để bảo vệ phiên ứng dụng, do đó không bảo vệ trực tiếp lưu lượng tầng mạng như ICMP hay gói UDP thuần (đó là phạm vi của IPsec).",
       optionExplanations: [
-        "SAI: 802.11i chỉ mã hóa đoạn vô tuyến từ thiết bị đến AP; sau AP dữ liệu đi trên mạng có dây/Internet không còn được 802.11i bảo vệ.",
-        "SAI: SSL/TLS chạy trên nền TCP nên không bảo vệ trực tiếp các gói UDP thuần hay ICMP như IPsec.",
-        "ĐÚNG: Nhận định này phân định chính xác phạm vi, đối tượng lưu lượng và ưu thế đặc thù của cả 4 cơ chế bảo mật ở 4 tầng mạng.",
-        "SAI: PGP thuộc tầng ứng dụng (bảo vệ nội dung email), không mã hóa tiêu đề IP hay khung tầng liên kết 802.11."
+        "SAI: Nhận định này đúng; sau khi rời AP đi vào mạng có dây/Internet, dữ liệu không còn nằm trong phạm vi mã hóa của 802.11i.",
+        "SAI: Nhận định này đúng; vì nằm ở tầng Network, IPsec ESP đóng gói và bảo vệ toàn bộ phần tải tầng trên như TCP, UDP, ICMP.",
+        "SAI: Nhận định này đúng; ưu thế của PGP ở tầng ứng dụng là bảo vệ dữ liệu nghỉ trên mail server trung gian.",
+        "ĐÚNG: Đây là nhận định sai; SSL/TLS chạy trên TCP nên không bảo vệ trực tiếp gói ICMP (tầng Network) hay lưu lượng UDP thuần."
       ]
     },
     {
       id: "c6_q58",
       level: "expert",
       tag: "Kinh tế - Xã hội",
-      question: "Một doanh nghiệp logistics – thương mại điện tử có 500 nhân viên làm việc phân tán từ xa (WFH) thường xuyên truy cập hệ thống quản trị đơn hàng nội bộ. Vì sao chiến lược \"phòng thủ theo chiều sâu\" (Defense-in-Depth) bắt buộc phải kết hợp đồng thời Firewall, Application Gateway, IDS/IPS và VPN IPsec ESP thay vì chỉ chọn một công cụ mạnh nhất?",
+      question: "Xét 4 nhận định về điểm mù của từng lớp bảo vệ trong mô hình làm việc từ xa (WFH), lý giải vì sao doanh nghiệp cần chiến lược Phòng thủ theo chiều sâu (Defense-in-Depth):\n(1) IPsec ESP mã hóa đường truyền VPN nhưng không tự ngăn được mã độc đi bên trong đường hầm hợp lệ.\n(2) Packet Filtering Firewall kiểm soát cổng và hướng nhưng không phân tích sâu lỗ hổng bên trong payload HTTPS.\n(3) Application Gateway kiểm tra dữ liệu tầng ứng dụng nhưng vẫn cần Router biên chặn các kết nối đi vòng.\n(4) Cài đặt đồng thời NIDS và HIDS sẽ loại bỏ nhu cầu sử dụng tường lửa biên và mã hóa kênh truyền.\nTổ hợp các nhận định ĐÚNG là:",
       options: [
-        "Vì mỗi lớp có điểm mù riêng: IPsec ESP mã hóa đường truyền từ xa nhưng không ngăn mã độc đi trong đường hầm; Firewall kiểm soát cổng/hướng nhưng yếu trước lỗ hổng ứng dụng và hiểm họa nội bộ; Application Gateway kiểm tra dữ liệu ứng dụng; còn IDS/IPS giám sát, phát hiện và ngăn chặn hành vi xâm nhập bất thường xuyên suốt hệ thống.",
-        "Vì các hãng thiết bị mạng bắt buộc doanh nghiệp mua trọn gói cả 4 sản phẩm mới cấp phép sử dụng địa chỉ IP trên Internet.",
-        "Vì nếu thiếu một trong 4 công cụ trên, trình duyệt web sẽ không thể hiển thị ngôn ngữ HTML và hình ảnh sản phẩm.",
-        "Vì Firewall chỉ chạy được khi có IPsec AH đi kèm, còn IDS chỉ hoạt động khi có chứng chỉ PGP."
+        "Chỉ gồm ba nhận định (1), (2) và (3).",
+        "Chỉ gồm ba nhận định (1), (2) và (4).",
+        "Chỉ gồm ba nhận định (1), (3) và (4).",
+        "Gồm cả bốn nhận định (1), (2), (3) và (4)."
       ],
       correct: 0,
-      explanation: "Không có giải pháp \"viên đạn bạc\" nào giải quyết hết mọi nguy cơ. Phòng thủ theo chiều sâu bù đắp điểm yếu của lớp này bằng thế mạnh của lớp khác: mã hóa đường truyền (IPsec ESP) + kiểm soát biên & ứng dụng (Firewall/Gateway) + giám sát phản ứng (IDS/IPS).",
+      explanation: "Mỗi lớp công cụ có một giới hạn riêng nên phải bổ trợ lẫn nhau: VPN mã hóa kênh, Firewall lọc biên, Application Gateway lọc ứng dụng, còn IDS/IPS giám sát phát hiện – không công cụ nào thay thế được hoàn toàn lớp khác.",
       optionExplanations: [
-        "ĐÚNG: Đây là lập luận cốt lõi của chiến lược phòng thủ theo chiều sâu, cho thấy cách các lớp bù trừ trực tiếp điểm yếu cố hữu của nhau trong môi trường doanh nghiệp số.",
-        "SAI: Việc cấp phép địa chỉ IP không ràng buộc doanh nghiệp phải mua cả 4 công cụ bảo mật.",
-        "SAI: Trình duyệt vẫn hiển thị HTML bình thường kể cả khi không triển khai các lớp bảo mật này.",
-        "SAI: Firewall và IDS hoạt động độc lập, không có điều kiện kỹ thuật ràng buộc phải đi kèm IPsec AH hay PGP."
+        "ĐÚNG: Cả (1), (2) và (3) đều chỉ đúng điểm mù kỹ thuật của từng lớp; riêng (4) sai vì IDS không thay thế tường lửa hay mã hóa.",
+        "SAI: Nhận định (4) sai vì NIDS/HIDS tập trung phát hiện/cảnh báo, không mã hóa dữ liệu truyền và không thay thế tường lửa biên.",
+        "SAI: Nhận định (4) sai; phòng thủ chiều sâu yêu cầu kết hợp bổ trợ chứ không loại bỏ tường lửa và mã hóa.",
+        "SAI: Nhận định (4) sai vì thiếu mã hóa kênh truyền và lọc biên sẽ để lộ toàn bộ dữ liệu WFH trên Internet."
       ]
     },
     {
       id: "c6_q59",
       level: "expert",
       tag: "Mật mã & Tư duy",
-      question: "(Câu hỏi bẫy tư duy) Giả sử Alice và Bob đã biết chắc chắn khóa công cộng hợp lệ của nhau (KA+, KB+). Xét hai tình huống độc lập: (1) Alice chỉ gửi KA-(m) cho Bob; (2) Alice chỉ gửi KB+(m) cho Bob. Mục tiêu bảo mật nào ĐẠT được và KHÔNG ĐẠT được ở từng tình huống?",
+      question: "Giả sử Alice và Bob đã xác thực chắc chắn khóa công cộng hợp lệ của nhau (KA+, KB+). Xét hai tình huống gửi bản tin độc lập: (I) Alice gửi KA-(m) cho Bob; (II) Alice gửi KB+(m) cho Bob. Đánh giá nào sau đây chính xác về các mục tiêu bảo mật đạt được?",
       options: [
-        "Tình huống (1) đạt cả Bí mật và Xác thực; Tình huống (2) không đạt mục tiêu nào vì ai cũng có KB+.",
-        "Tình huống (1) đạt Xác thực nguồn gửi & Toàn vẹn (vì chỉ Alice có KA-) nhưng KHÔNG đạt Bí mật (vì ai cũng dùng KA+ mở đọc được); Tình huống (2) đạt Bí mật (vì chỉ Bob có KB- mở được) nhưng KHÔNG đạt Xác thực nguồn gửi (vì bất kỳ ai, kể cả Trudy, đều có KB+ để tự mã hóa một thông điệp giả gửi Bob).",
-        "Cả hai tình huống đều đạt tuyệt đối 3 mục tiêu Bí mật, Toàn vẹn và Xác thực mà không cần dùng thêm hàm băm hay khóa phiên.",
-        "Tình huống (1) chỉ đạt Bí mật; Tình huống (2) chỉ đạt Xác thực nguồn gửi và tính Không thể chối bỏ."
+        "(I) đạt Bí mật nhưng thiếu Xác thực nguồn gửi; (II) đạt Xác thực nguồn gửi nhưng thiếu Bí mật.",
+        "(I) đạt Xác thực nguồn gửi & Toàn vẹn nhưng thiếu Bí mật; (II) đạt Bí mật nhưng thiếu Xác thực nguồn gửi.",
+        "(I) đạt cả Bí mật lẫn Xác thực nguồn gửi; (II) đạt cả Toàn vẹn lẫn tính Không thể chối bỏ.",
+        "(I) chỉ đạt Toàn vẹn vì ai cũng tạo được KA-(m); (II) chỉ đạt Xác thực vì chỉ Bob biết KB+."
       ],
       correct: 1,
-      explanation: "Đây là bẫy kinh điển khi học mật mã khóa công cộng: mã hóa bằng khóa riêng người gửi (KA-) tạo chữ ký/xác thực nhưng không giữ bí mật; mã hóa bằng khóa công cộng người nhận (KB+) giữ bí mật nhưng không chứng minh ai là người gửi.",
+      explanation: "Mã hóa bằng khóa riêng người gửi KA- chứng minh nguồn gốc và toàn vẹn nhưng ai có KA+ cũng giải mã đọc được (không bí mật). Mã hóa bằng khóa công cộng người nhận KB+ giữ bí mật cho Bob nhưng bất kỳ ai cũng có KB+ để gửi gói giả (không xác thực nguồn).",
       optionExplanations: [
-        "SAI: KA-(m) không hề bí mật vì KA+ công khai cho mọi người; còn KB+(m) vẫn đạt tính bí mật rất tốt với người nhận Bob.",
-        "ĐÚNG: Tình huống (1) cung cấp xác thực/toàn vẹn nhưng lộ nội dung; Tình huống (2) bảo vệ bí mật nội dung nhưng không xác thực được ai là người gửi thực sự.",
-        "SAI: Mỗi tình huống đơn lẻ đều thiếu ít nhất một mục tiêu quan trọng, đó là lý do thực tế (như PGP) phải kết hợp cả hai cơ chế.",
-        "SAI: Đảo ngược hoàn toàn bản chất công dụng của việc dùng khóa riêng người gửi so với khóa công cộng người nhận."
+        "SAI: Đảo ngược hoàn toàn bản chất công dụng của khóa riêng người gửi (KA-) và khóa công cộng người nhận (KB+).",
+        "ĐÚNG: KA-(m) đảm bảo xác thực & toàn vẹn nhưng lộ nội dung qua KA+; KB+(m) đảm bảo bí mật với Bob nhưng Trudy cũng có KB+ để giả mạo người gửi.",
+        "SAI: Không có tình huống đơn lẻ nào đạt đồng thời cả Bí mật và Xác thực nguồn gửi.",
+        "SAI: Chỉ Alice giữ KA- nên không ai khác tạo được KA-(m), và KB+ là khóa công khai nên mọi người đều biết."
       ]
     },
     {
       id: "c6_q60",
       level: "expert",
       tag: "Kinh tế - Xã hội",
-      question: "Trong kịch bản khủng hoảng an ninh mạng cấp quốc gia: một CA trung gian bị xâm nhập lộ khóa riêng, đồng thời kẻ tấn công dựng các trạm Wi-Fi giả mạo tại khu vực đông người để thực hiện MITM nhắm vào giao dịch thanh toán số. Giải pháp tổng thể nào (kết hợp kỹ thuật, vận hành và quản trị rủi ro theo tinh thần định nghĩa ITU) giúp giảm thiểu thiệt hại và bảo vệ niềm tin kinh tế số bền vững nhất?",
+      question: "Khi xảy ra sự cố kép: khóa riêng KCA- của một CA trung gian bị lộ đồng thời tin tặc dựng trạm Wi-Fi giả mạo để thực hiện MITM nhắm vào giao dịch thanh toán số, tổ hợp hành động ứng phó nào phản ánh đúng cách tiếp cận toàn diện theo định nghĩa bảo mật mạng của ITU?",
       options: [
-        "Ngưng toàn bộ hoạt động thương mại điện tử và quay lại thanh toán tiền mặt vĩnh viễn để loại bỏ hoàn toàn rủi ro mạng.",
-        "Chỉ yêu cầu các ngân hàng nâng độ dài khóa DES lên 64-bit và tắt tính năng kiểm tra chứng chỉ trên ứng dụng di động.",
-        "Giữ bí mật hoàn toàn sự cố lộ khóa CA để tránh gây hoang mang dư luận và chờ đến khi chứng chỉ tự hết hạn sau nhiều năm.",
-        "Thu hồi ngay chứng chỉ của CA bị xâm nhập trên trình duyệt/hệ điều hành; áp dụng cơ chế ghim chứng chỉ/kiểm tra trạng thái thu hồi, xác thực đa yếu tố trên ứng dụng ngân hàng; giám sát bất thường qua SOC/IDS-IPS; đồng thời kết hợp truyền thông cảnh báo, đào tạo người dùng tránh giao dịch nhạy cảm trên Wi-Fi không tin cậy."
+        "Tạm giữ kín sự cố để chờ chứng chỉ tự hết hạn, chỉ nâng cấp tốc độ đường truyền và tắt cảnh báo trình duyệt.",
+        "Thay toàn bộ giao thức HTTPS bằng ap3.1, chuyển VPN từ IPsec ESP sang AH và mở rộng vùng phủ Wi-Fi công cộng.",
+        "Ngắt kết nối Internet toàn bộ hệ thống thanh toán dài hạn và chuyển sang xác thực thủ công bằng địa chỉ IP nguồn.",
+        "Thu hồi ngay chứng chỉ CA bị lộ, củng cố xác thực ứng dụng, giám sát SOC/IDS-IPS và đào tạo cảnh báo người dùng."
       ],
       correct: 3,
-      explanation: "Đúng theo tinh thần định nghĩa bảo mật mạng của ITU, ứng phó khủng hoảng niềm tin hạ tầng PKI đòi hỏi phản ứng đồng bộ: kỹ thuật (thu hồi chứng chỉ CA, củng cố xác thực ứng dụng, giám sát SOC/IDS-IPS), chính sách quản lý rủi ro minh bạch và đào tạo nhận thức người dùng.",
+      explanation: "Theo định nghĩa ITU, bảo mật mạng đòi hỏi kết hợp đồng bộ kỹ thuật (thu hồi chứng chỉ CA bị xâm nhập, tăng cường xác thực, giám sát SOC/IDS-IPS) với chính sách phản ứng sự cố, quản lý rủi ro và đào tạo nhận thức người dùng.",
       optionExplanations: [
-        "SAI: Đóng cửa kinh tế số gây thiệt hại kinh tế – xã hội cực lớn và không phải giải pháp quản trị rủi ro hiện đại.",
-        "SAI: DES đã lỗi thời và việc tắt kiểm tra chứng chỉ càng mở rộng cánh cửa cho tấn công MITM.",
-        "SAI: Che giấu sự cố lộ khóa CA sẽ tạo điều kiện cho kẻ tấn công tiếp tục trục lợi trên diện rộng và làm sụp đổ hoàn toàn uy tín hệ thống tài chính.",
-        "ĐÚNG: Kết hợp xử lý kỹ thuật khẩn cấp (thu hồi CA bị xâm nhập, tăng cường xác thực, giám sát SOC) với quản trị rủi ro và đào tạo người dùng là giải pháp toàn diện, bền vững nhất."
+        "SAI: Che giấu sự cố và tắt cảnh báo sẽ tạo điều kiện cho kẻ tấn công tiếp tục MITM trên diện rộng.",
+        "SAI: ap3.1 dễ bị Replay, IPsec AH không mã hóa dữ liệu, và mở rộng Wi-Fi công cộng không giải quyết sự cố lộ khóa CA.",
+        "SAI: Ngắt dịch vụ dài hạn gây thiệt hại kinh tế nghiêm trọng, còn xác thực theo IP nguồn (ap2.0) rất dễ bị giả mạo.",
+        "ĐÚNG: Kết hợp xử lý kỹ thuật khẩn cấp (thu hồi CA, tăng cường xác thực, giám sát SOC) với quản trị rủi ro và đào tạo người dùng là phản ứng toàn diện chuẩn ITU."
       ]
     }
   ]

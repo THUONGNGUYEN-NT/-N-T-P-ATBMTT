@@ -870,441 +870,441 @@ window.QUIZ_CHAPTERS.push({
     {
       "id": "c2_q44",
       "level": "hard",
-      "tag": "Thực tiễn",
-      "question": "Một doanh nghiệp thương mại điện tử phát hiện nhiều yêu cầu truy cập trái phép đi qua giao diện ngoài (WAN) của tường lửa vào mạng nội bộ `10.10.0.0/16`, trong đó tiêu đề gói tin ghi Source IP là `10.10.0.5` (trùng dải máy chủ kế toán nội bộ). Quản trị viên nên kết luận và xử lý thế nào?",
+      "tag": "Công cụ & Kỹ thuật",
+      "question": "Một tường lửa biên bảo vệ mạng nội bộ `10.10.0.0/16` kết nối ra Internet qua giao diện `WAN` và vào mạng trong qua giao diện `LAN`. Để ngăn đồng thời kẻ ngoài giả mạo máy chủ nội bộ (Ingress) và máy nhiễm mã độc bên trong giả mạo IP ra ngoài (Egress), cặp quy tắc lọc nào sau đây là ĐÚNG?",
       "options": [
-        "Đây là lưu lượng sao lưu hợp lệ từ máy chủ kế toán nên cần mở thêm cổng để tăng tốc độ",
-        "Đây là lỗi hiển thị của trình duyệt nên chỉ cần yêu cầu nhân viên xóa Cookies",
-        "Đây là tấn công Pharming vào máy chủ DNS nên chỉ cần đổi mật khẩu Wi-Fi văn phòng",
-        "Đây là dấu hiệu tấn công IP Spoofing; cần cấu hình quy tắc lọc chặn mọi gói tin từ mạng ngoài mang Source IP thuộc dải nội bộ `10.10.0.0/16`"
+        "Chặn gói tin vào cổng WAN có Destination IP thuộc 10.10.0.0/16 và chặn gói tin vào cổng LAN có Source IP thuộc 10.10.0.0/16",
+        "Chặn gói tin ra cổng WAN có Destination IP ngoài 10.10.0.0/16 và chặn gói tin vào cổng WAN có Source IP ngoài 10.10.0.0/16",
+        "Chặn gói tin vào cổng WAN có Source IP thuộc 10.10.0.0/16 và chặn gói tin vào cổng LAN có Source IP ngoài 10.10.0.0/16",
+        "Chặn gói tin vào cổng LAN có Destination IP ngoài 10.10.0.0/16 và chặn gói tin ra cổng LAN có Source IP ngoài 10.10.0.0/16"
       ],
-      "correct": 3,
-      "explanation": "Gói tin đến từ hướng WAN nhưng mang Source IP nội bộ là dấu hiệu kinh điển của IP Spoofing nhằm giả mạo thiết bị tin cậy vượt qua tường lửa.",
+      "correct": 2,
+      "explanation": "Lọc Ingress chặn gói tin từ WAN mang Source IP nội bộ; lọc Egress chặn gói tin xuất phát từ LAN nhưng mang Source IP ngoài dải nội bộ.",
       "optionExplanations": [
-        "SAI: Máy chủ kế toán nằm trong LAN nên lưu lượng hợp lệ của nó không thể đi ngược từ giao diện WAN bên ngoài vào.",
-        "SAI: Đây là hiện tượng ở tầng mạng (IP Header), hoàn toàn không liên quan đến Cookies trình duyệt.",
-        "SAI: Pharming nhắm vào phân giải tên miền DNS, không phải hành vi giả mạo địa chỉ IP nguồn đi vào tường lửa.",
-        "ĐÚNG: Áp dụng đúng quy tắc lọc chống giả mạo địa chỉ trên tường lửa sẽ ngăn chặn ngay các gói tin bất thường này."
+        "SAI: Quy tắc này chặn nhầm lưu lượng hợp lệ đi vào mạng nội bộ và lưu lượng hợp lệ xuất phát từ chính mạng LAN.",
+        "SAI: Chặn gói tin có Source IP ngoài mạng nội bộ đi vào WAN sẽ cắt đứt toàn bộ kết nối Internet hợp lệ.",
+        "ĐÚNG: Phản ánh chính xác nguyên tắc Ingress Filtering trên WAN và Egress Filtering trên LAN để chống IP Spoofing hai chiều.",
+        "SAI: Chặn Destination IP ngoài mạng nội bộ trên LAN sẽ ngăn người dùng nội bộ truy cập ra Internet."
       ]
     },
     {
       "id": "c2_q45",
       "level": "hard",
       "tag": "Kinh tế - Xã hội",
-      "question": "Một sàn giao dịch trực tuyến bị tấn công DDoS kéo dài 6 giờ đúng vào ngày siêu khuyến mãi lớn nhất năm. Dưới góc độ kinh tế an toàn thông tin trong tài liệu, thiệt hại nào sau đây phản ánh đúng khái niệm 'chi phí cơ hội'?",
+      "question": "Xét 4 nhận định về tổn thất kinh tế và mục tiêu bảo vệ của doanh nghiệp khi xảy ra sự cố an ninh mạng:\n(1) Chi phí cơ hội phản ánh doanh thu và khách hàng tương lai bị mất khi dịch vụ gián đoạn đúng dịp cao điểm.\n(2) Khấu hao phần cứng đã mua từ trước là thành phần chính của chi phí thời gian dịch vụ không hoạt động.\n(3) Tổn thất danh tiếng thường kéo dài hơn chi phí khôi phục kỹ thuật do kéo theo rủi ro mất niềm tin và tuân thủ pháp lý.\n(4) Doanh nghiệp nhỏ không nắm giữ bí mật công nghệ lõi nên ít chịu rủi ro bị chiếm dụng làm máy tính ma (Zombie).\nTổ hợp nhận định ĐÚNG là:",
       "options": [
-        "Lượng đơn hàng đáng lẽ chốt được trong 6 giờ đó cùng các khách hàng chuyển sang mua vĩnh viễn ở đối thủ cạnh tranh",
-        "Tiền điện tiêu thụ hằng tháng của trung tâm dữ liệu trong điều kiện hoạt động bình thường",
-        "Chi phí mua bản quyền hệ điều hành máy chủ đã thanh toán từ 3 năm trước",
-        "Tiền lương cơ bản cố định trả cho bộ phận hành chính nhân sự của công ty"
+        "Chỉ có nhận định (1) và (3)",
+        "Chỉ có nhận định (1) và (4)",
+        "Chỉ có nhận định (2) và (3)",
+        "Các nhận định (1), (2) và (3)"
       ],
       "correct": 0,
-      "explanation": "Chi phí cơ hội là giá trị của lợi ích kinh tế tốt nhất bị bỏ lỡ (doanh thu lẽ ra đạt được và khách hàng tương lai bị mất vào tay đối thủ) khi dịch vụ không sẵn sàng.",
+      "explanation": "Chỉ (1) và (3) đúng; (2) sai vì khấu hao là chi phí cố định/chìm, (4) sai vì doanh nghiệp nhỏ vẫn thường bị chiếm làm botnet do phòng thủ yếu.",
       "optionExplanations": [
-        "ĐÚNG: Mất doanh thu bán hàng đúng dịp cao điểm và mất khách hàng về tay đối thủ là biểu hiện điển hình của chi phí cơ hội.",
-        "SAI: Tiền điện hoạt động bình thường là chi phí vận hành thường xuyên, không phải lợi ích kinh tế bị bỏ lỡ do sự cố.",
-        "SAI: Chi phí đã chi trả trong quá khứ là chi phí chìm, không phải chi phí cơ hội phát sinh từ thời gian ngừng dịch vụ.",
-        "SAI: Lương cố định của bộ phận hành chính không phản ánh phần doanh thu/cơ hội thị trường bị mất."
+        "ĐÚNG: (1) đúng bản chất chi phí cơ hội và (3) đúng tác động dài hạn của tổn thất danh tiếng.",
+        "SAI: Nhận định (4) sai vì doanh nghiệp nhỏ vẫn là mục tiêu phổ biến của tấn công đại trà và mạng botnet.",
+        "SAI: Nhận định (2) sai vì khấu hao phần cứng đã đầu tư không phải chi phí phát sinh do ngừng dịch vụ.",
+        "SAI: Chứa nhận định (2) sai vì khấu hao thiết bị không thuộc chi phí thời gian gián đoạn dịch vụ."
       ]
     },
     {
       "id": "c2_q46",
       "level": "hard",
-      "tag": "Thực tiễn",
-      "question": "Một nhân viên kỹ thuật rời khỏi công ty nhưng trước đó đã bí mật sao chép bản thiết kế sản phẩm ra USB cá nhân và bán tài liệu hợp đồng cho đối thủ. Tình huống này kết hợp những nhóm nguy cơ và tác động nào được đề cập trong Chương 2?",
+      "tag": "Công cụ & Kỹ thuật",
+      "question": "Một nhóm kiểm thử bảo mật thực hiện tuần tự 4 tác vụ: (I) xác định cổng TCP/UDP đang mở, (II) quét lỗ hổng ứng dụng web trên cổng 443, (III) bắt và phân tích gói tin mạng nội bộ, và (IV) kiểm tra độ mạnh mật khẩu dịch vụ HTTP. Chuỗi công cụ phù hợp nhất theo đúng thứ tự (I) → (II) → (III) → (IV) là:",
       "options": [
-        "Thảm họa tự nhiên và tấn công từ chối dịch vụ làm gián đoạn đường truyền mạng",
-        "Lỗ hổng zero-day trên hệ điều hành và tấn công nghe lén trên mạng Wi-Fi công cộng",
-        "Mối đe dọa nội bộ, rủi ro sao chép dữ liệu qua thiết bị di động/USB và tổn thất tài sản trí tuệ, lộ thông tin hợp đồng cho đối thủ",
-        "Tấn công phát lại gói tin (Replay Attack) và chiếm quyền điều khiển trình duyệt web"
+        "Nessus → Netcat → Ettercap → Paros",
+        "Nmap → Acunetix → Wireshark → Hydra",
+        "Havij → Nmap → Medusa → Wireshark",
+        "Netcat → Ettercap → WebScarab → Medusa"
       ],
-      "correct": 2,
-      "explanation": "Tài liệu đặc biệt cảnh báo về mối đe dọa nội bộ (insider threat), việc copy dữ liệu dễ dàng qua USB/điện thoại và hậu quả lộ thông tin hợp đồng cho đối thủ cạnh tranh.",
+      "correct": 1,
+      "explanation": "Nmap là Port Scanner (I), Acunetix là Web Vulnerability Scanner (II), Wireshark là Sniffer (III) và Hydra là Password Cracker (IV).",
       "optionExplanations": [
-        "SAI: Không có yếu tố thiên tai hay gián đoạn dịch vụ DDoS nào xuất hiện trong tình huống này.",
-        "SAI: Nhân viên dùng quyền truy cập nội bộ có sẵn chứ không khai thác lỗ hổng zero-day hay nghe lén Wi-Fi.",
-        "ĐÚNG: Tình huống hội tụ đúng các yếu tố: mối đe dọa nội bộ, rủi ro USB, mất tài sản trí tuệ và tiết lộ hợp đồng cho đối thủ.",
-        "SAI: Không có hành vi phát lại gói tin mạng hay chuyển hướng trình duyệt nào diễn ra."
+        "SAI: Nessus và Paros đều là công cụ quét lỗ hổng, còn Netcat là công cụ quét cổng/kết nối nên sai thứ tự vai trò.",
+        "ĐÚNG: Khớp chính xác 4 nhóm công cụ theo trình tự: Port Scanner → Web Vulnerability Scanner → Sniffer → Password Cracker.",
+        "SAI: Havij là công cụ quét lỗ hổng web và Medusa là công cụ phá mật khẩu, không khớp các bước (I) và (III).",
+        "SAI: Ettercap thuộc nhóm Sniffer còn WebScarab thuộc nhóm quét lỗ hổng web nên bị đảo vị trí giữa (II) và (III)."
       ]
     },
     {
       "id": "c2_q47",
       "level": "hard",
       "tag": "Công cụ & Kỹ thuật",
-      "question": "Vì sao một mật khẩu ngắn chỉ gồm 6 chữ số (ví dụ `198502`) cực kỳ yếu trước tấn công vét cạn (Brute-force), trong khi một mật khẩu dài 14 ký tự nhưng lại là từ ghép quen thuộc như `nguyenvanan123` lại dễ bị tổn thương trước tấn công từ điển/lai (Hybrid Attack)?",
+      "question": "So sánh 4 phương pháp bẻ khóa mật khẩu khi kẻ tấn công có tệp mã băm (không dùng salt): Brute-force, Dictionary, Hybrid và Precomputed Hash (Rainbow Table). Nhận định nào sau đây mô tả SAI bản chất kỹ thuật của các phương pháp này?",
       "options": [
-        "Vì tấn công vét cạn chỉ hoạt động với chữ số, còn tấn công lai chỉ hoạt động với chữ cái tiếng Việt",
-        "Vì không gian tổ hợp của 6 chữ số rất nhỏ nên vét cạn thử hết rất nhanh; còn mật khẩu dựa trên tên/từ phổ biến kèm số dễ khớp với quy tắc biến thể của Hybrid Attack",
-        "Vì hệ điều hành tự động lưu mật khẩu 6 chữ số ở dạng văn bản thuần, còn mật khẩu 14 ký tự được lưu ở Cookies",
-        "Vì hàm băm không thể xử lý chuỗi dài hơn 10 ký tự nên tự động cắt ngắn mật khẩu 14 ký tự"
+        "Precomputed Hash chuyển chi phí tính toán hàm băm sang khâu chuẩn bị trước để rút ngắn thời gian tra cứu khi tấn công",
+        "Hybrid mở rộng tệp từ điển bằng cách thêm ký tự hoặc đảo trật tự từ để dò các mật khẩu biến thể theo thói quen người dùng",
+        "Brute-force thử toàn bộ không gian tổ hợp ký tự nên thời gian tăng theo hàm mũ khi mở rộng độ dài và tập ký tự mật khẩu",
+        "Dictionary luôn tìm ra mọi mật khẩu ngẫu nhiên có độ dài trên 12 ký tự nhanh hơn so với phương pháp tấn công lai Hybrid"
       ],
-      "correct": 1,
-      "explanation": "Độ an toàn mật khẩu phụ thuộc vào cả độ dài lẫn tính khó đoán (entropy): ngắn thì yếu trước vét cạn (10^6 tổ hợp), dài nhưng theo khuôn mẫu quen thuộc thì yếu trước từ điển và tấn công lai.",
+      "correct": 3,
+      "explanation": "Tấn công từ điển (Dictionary) chỉ thử các từ có sẵn trong danh sách nên thất bại trước mật khẩu ngẫu nhiên phức tạp không nằm trong từ điển.",
       "optionExplanations": [
-        "SAI: Cả Brute-force và Hybrid Attack đều xử lý được mọi loại ký tự chứ không giới hạn chữ số hay chữ cái.",
-        "ĐÚNG: Phân tích đúng bản chất: không gian tổ hợp nhỏ dễ bị vét cạn, còn cấu trúc tên riêng + số dễ bị Hybrid Attack dự đoán.",
-        "SAI: Cách lưu trữ mật khẩu phụ thuộc thiết kế hệ thống chứ không thay đổi theo độ dài chuỗi.",
-        "SAI: Các hàm băm mật mã nhận đầu vào độ dài tùy ý và không cắt ngắn mật khẩu 14 ký tự."
+        "SAI: Nhận định này đúng vì bảng băm tính sẵn giúp giai đoạn tấn công chỉ còn là thao tác tra cứu so khớp.",
+        "SAI: Nhận định này đúng vì Hybrid kết hợp từ điển với quy tắc thêm/đảo ký tự để bắt các mật khẩu biến thể.",
+        "SAI: Nhận định này đúng vì không gian tìm kiếm vét cạn tăng theo lũy thừa của kích thước tập ký tự và độ dài.",
+        "ĐÚNG: Đây là nhận định sai cần chọn, vì Dictionary không thể dò ra mật khẩu ngẫu nhiên nằm ngoài tập từ điển."
       ]
     },
     {
       "id": "c2_q48",
       "level": "hard",
-      "tag": "Thực tiễn",
-      "question": "Một máy tính văn phòng không kết nối Internet nhưng vẫn bị kẻ xấu đánh cắp dữ liệu và cài thêm tài khoản quản trị mới sau cuối tuần. Giả sử kẻ tấn công có thể tiếp cận phòng làm việc, kỹ thuật nào trong Chương 2 giải thích hợp lý nhất cho sự cố này?",
+      "tag": "Lý thuyết",
+      "question": "Đối chiếu 5 hồ sơ tội phạm mạng trong Chương 2 (Internet Scammer, Khủng bố chợ đen, Hacker mũ xám, Hacker mũ đen/Cracker, Hacker mũ trắng), tiêu chí nào phân biệt CHÍNH XÁC nhất giữa Hacker mũ xám (Hồ sơ 3) và Hacker mũ đen (Hồ sơ 4)?",
       "options": [
-        "Tấn công Pharming bằng cách đầu độc bộ nhớ đệm DNS công cộng",
-        "Tấn công Phishing qua email đính kèm liên kết giả mạo ngân hàng",
-        "Tấn công nghe lén thụ động qua mạng Tor kết hợp Proxy Chaining",
-        "Tấn công mật khẩu bằng truy cập vật lý (dùng đĩa khởi động để đặt lại mật khẩu, thêm tài khoản và sao chép dữ liệu)"
+        "Hacker mũ xám được tổ chức ủy quyền kiểm thử hợp pháp, còn Hacker mũ đen tự ý xâm nhập trái phép hệ thống",
+        "Hacker mũ xám không sử dụng công cụ xâm nhập kỹ thuật, còn Hacker mũ đen chuyên gửi email lừa quyên góp tiền",
+        "Cả hai đều xâm nhập trái phép, nhưng mũ xám hành động bốc đồng rồi cảnh báo lỗi, còn mũ đen nhằm mục đích gây hại",
+        "Hacker mũ xám chủ yếu giao dịch hàng cấm trên chợ đen, còn Hacker mũ đen chuyên khai thác lỗ hổng phần cứng"
       ],
-      "correct": 3,
-      "explanation": "Khi máy tính tách biệt khỏi Internet, các tấn công mạng từ xa không khả thi; kỹ thuật truy cập vật lý (dùng đĩa khởi động thêm tài khoản/đặt lại mật khẩu/copy dữ liệu) là nguyên nhân phù hợp nhất.",
+      "correct": 2,
+      "explanation": "Điểm chung của mũ xám và mũ đen là đều xâm nhập trái phép không được ủy quyền; điểm khác biệt cốt lõi nằm ở động cơ và ý định gây hại.",
       "optionExplanations": [
-        "SAI: Pharming yêu cầu kết nối mạng và dịch vụ phân giải tên miền DNS.",
-        "SAI: Phishing qua email không thể thực hiện trên một máy tính hoàn toàn không nối mạng.",
-        "SAI: Tor và Proxy Chaining đều đòi hỏi hạ tầng kết nối Internet.",
-        "ĐÚNG: Tài liệu nêu rõ tấn công truy cập vật lý dùng đĩa khởi động để thêm tài khoản, đặt lại password và đánh cắp thông tin."
+        "SAI: Được tổ chức ủy quyền kiểm thử hợp pháp là đặc trưng của Hacker mũ trắng (Hồ sơ 5), không phải mũ xám.",
+        "SAI: Gửi email lừa quyên góp không xâm nhập kỹ thuật là đặc trưng của Internet Scammer (Hồ sơ 1).",
+        "ĐÚNG: Phản ánh chính xác ranh giới giữa Hồ sơ 3 (xâm nhập trái phép, động cơ bốc đồng, tỏ ra có ích) và Hồ sơ 4 (xâm nhập để gây hại).",
+        "SAI: Giao dịch vũ khí, hàng cấm trên chợ đen là đặc trưng của tội phạm khủng bố (Hồ sơ 2)."
       ]
     },
     {
       "id": "c2_q49",
       "level": "hard",
-      "tag": "Thực tiễn",
-      "question": "Khách hàng của một ngân hàng khẳng định đã gõ chính xác từng ký tự tên miền `nganhangxyz.com` vào thanh địa chỉ trình duyệt (không bấm vào liên kết từ email hay tin nhắn), nhưng vẫn bị đưa đến trang web giả mạo giao diện giống hệt để đánh cắp mật khẩu. Đây là dấu hiệu điển hình của cuộc tấn công nào?",
+      "tag": "Công cụ & Kỹ thuật",
+      "question": "Trong một sự cố trên hệ thống nội bộ: nhân viên A đã đăng nhập hợp lệ vào máy chủ ứng dụng; kẻ tấn công chiếm đoạt mã phiên đang hoạt động, đẩy kết nối của A ra ngoài và tiếp tục gửi lệnh dưới danh nghĩa A mà không cần biết mật khẩu gốc. Kịch bản này tương ứng chính xác với kỹ thuật nào?",
       "options": [
-        "Tấn công Wardialing quét dải số điện thoại tổng đài ngân hàng",
-        "Tấn công Phishing đơn thuần qua thay đổi đuôi .org thay vì .com",
-        "Tấn công Pharming (giả mạo/đầu độc hệ thống phân giải tên miền DNS)",
-        "Tấn công vét cạn mật khẩu trên giao thức HTTP"
+        "Session Hijacking (chiếm quyền phiên đang hoạt động và ngắt kết nối của phiên ban đầu)",
+        "Replay Attack (thu thập gói tin từ phiên cũ rồi phát lại nguyên vẹn để lặp lại tác vụ)",
+        "Browser Hijacking (can thiệp cấu hình trình duyệt để chuyển hướng sang trang web khác)",
+        "Man-in-the-Middle (xen giữa chuyển tiếp song song hai đầu mà không ngắt kết nối nạn nhân)"
       ],
-      "correct": 2,
-      "explanation": "Dù người dùng tự gõ đúng tên miền hợp lệ, nếu hệ thống DNS bị can thiệp (Pharming), tên miền đúng sẽ bị phân giải sang địa chỉ IP của máy chủ giả mạo.",
+      "correct": 0,
+      "explanation": "Session Hijacking chiếm đoạt định danh phiên đang tồn tại, chấm dứt kết nối của người dùng hợp lệ và tiếp quản phiên đó.",
       "optionExplanations": [
-        "SAI: Wardialing liên quan đến quét số điện thoại modem, không ảnh hưởng tới phân giải tên miền web.",
-        "SAI: Trong tình huống này người dùng không bấm vào liên kết lạ và đã gõ đúng hoàn toàn đuôi tên miền .com.",
-        "ĐÚNG: Điểm nguy hiểm của Pharming là đánh lừa quá trình phân giải tên miền DNS ngay cả khi người dùng gõ chính xác URL.",
-        "SAI: Vét cạn mật khẩu là dò chuỗi mật khẩu chứ không chuyển hướng người dùng đến trang web giả."
+        "ĐÚNG: Khớp chính xác cơ chế chiếm phiên đang hoạt động và ngắt kết nối ban đầu của Session Hijacking.",
+        "SAI: Replay Attack tái sử dụng thông điệp đã bắt từ trước chứ không tiếp quản và ngắt phiên tương tác trực tiếp.",
+        "SAI: Browser Hijacking thay đổi trang chủ/chuyển hướng trình duyệt chứ không chiếm phiên xác thực máy chủ.",
+        "SAI: MITM bí mật đứng giữa nghe lén/chỉnh sửa trong khi vẫn duy trì cảm giác kết nối bình thường cho nạn nhân."
       ]
     },
     {
       "id": "c2_q50",
       "level": "hard",
-      "tag": "Kinh tế - Xã hội",
-      "question": "Sau vụ rò rỉ gần 4,93 triệu tài khoản Gmail năm 2014, nhiều người dùng tại Việt Nam dù không bị mất tiền ngay trên Gmail nhưng sau đó lại bị chiếm đoạt tài khoản mạng xã hội và ví thanh toán trực tuyến. Nguyên nhân thực tiễn sâu xa nhất là gì?",
+      "tag": "Thực tiễn",
+      "question": "Một ngân hàng hướng dẫn khách hàng luôn tự gõ trực tiếp tên miền chính thức trên trình duyệt thay vì bấm vào liên kết trong email. Tuy nhiên, một số khách hàng dùng Wi-Fi công cộng vẫn bị dẫn tới trang giả mạo do tấn công Pharming. Biện pháp nào sau đây KHÔNG giải quyết được nguyên nhân gốc rễ của sự cố này?",
       "options": [
-        "Vì thói quen sử dụng lại cùng một cặp email/mật khẩu cho nhiều dịch vụ và dữ liệu lộ bị mua bán trên chợ đen",
-        "Vì Gmail tự động đồng bộ toàn bộ mã PIN thẻ ngân hàng vào tệp Cookies công khai",
-        "Vì hệ thống ngân hàng tại Việt Nam dùng chung một cơ sở dữ liệu mật khẩu với diễn đàn bitcointalk.org",
-        "Vì các tệp văn bản chứa danh sách tài khoản Gmail có chứa virus tự phá khóa ví điện tử"
+        "Kiểm tra tính hợp lệ của chứng chỉ số HTTPS và cảnh báo định danh máy chủ trên trình duyệt",
+        "Nâng cấp bộ lọc thư rác trên máy chủ email để chặn các liên kết có đuôi tên miền giả mạo",
+        "Xác thực tính toàn vẹn của dịch vụ phân giải tên miền DNS trước nguy cơ đầu độc bộ nhớ đệm",
+        "Sử dụng kênh truyền mã hóa đáng tin cậy thay vì tin tưởng máy chủ DNS cấp phát từ mạng lạ"
       ],
-      "correct": 0,
-      "explanation": "Tái sử dụng mật khẩu (password reuse) khiến một vụ rò rỉ ở dịch vụ này dẫn tới hiệu ứng dây chuyền sang các dịch vụ tài chính và mạng xã hội khác khi dữ liệu bị khai thác trên chợ đen.",
+      "correct": 1,
+      "explanation": "Pharming tấn công vào khâu phân giải tên miền DNS nên bộ lọc email chống liên kết Phishing không ngăn chặn được nguyên nhân gốc rễ.",
       "optionExplanations": [
-        "ĐÚNG: Thói quen dùng chung mật khẩu cho nhiều tài khoản kết hợp với việc dữ liệu bị phát tán/giao dịch trên chợ đen gây rủi ro dây chuyền.",
-        "SAI: Gmail không lưu hay đồng bộ mã PIN ngân hàng của người dùng vào Cookies công khai.",
-        "SAI: Các ngân hàng hoàn toàn tách biệt cơ sở dữ liệu xác thực với diễn đàn bitcointalk.org.",
-        "SAI: Tệp danh sách tài khoản dạng văn bản không phải mã độc tự động phá khóa ví điện tử."
+        "SAI: Kiểm tra chứng chỉ HTTPS giúp phát hiện máy chủ giả mạo dù DNS đã bị chuyển hướng sai.",
+        "ĐÚNG: Lọc email chỉ hữu hiệu với Phishing qua thư điện tử, không xử lý được việc DNS bị đầu độc trong Pharming.",
+        "SAI: Bảo vệ và xác thực DNS đánh trực tiếp vào cơ chế tấn công của Pharming.",
+        "SAI: Dùng kênh truyền và DNS tin cậy giúp tránh máy chủ DNS độc hại trên mạng Wi-Fi công cộng."
       ]
     },
     {
       "id": "c2_q51",
       "level": "hard",
-      "tag": "Quy trình tấn công",
-      "question": "Một đối tượng gọi điện thoại tới bàn trực kỹ thuật của công ty giả danh nhân viên chi nhánh để hỏi xem máy chủ thư điện tử của công ty đang chạy phần mềm gì, đồng thời tra cứu báo cáo tuyển dụng công khai trên website công ty. Hai hoạt động này lần lượt tương ứng với loại trinh sát nào?",
+      "tag": "Công cụ & Kỹ thuật",
+      "question": "So sánh hai kiến trúc ẩn danh **Tor-to-VPN** (Máy nguồn → Mạng Tor → Máy chủ VPN → Đích) và **VPN-to-Tor** (Máy nguồn → Máy chủ VPN → Mạng Tor → Đích), nhận định nào sau đây là ĐÚNG về khả năng quan sát của các thực thể trung gian?",
       "options": [
-        "Cả hai đều là trinh sát thụ động vì chưa sử dụng công cụ quét cổng",
-        "Cả hai đều là giai đoạn dò quét hệ thống (Scanning) ở tầng mạng",
-        "Gọi điện thoại là trinh sát thụ động; tra cứu website là giai đoạn nâng quyền hệ thống",
-        "Gọi điện thoại là trinh sát chủ động; tra cứu thông tin tuyển dụng công khai là trinh sát thụ động"
+        "Trong Tor-to-VPN, ISP tại mạng nguồn không thể nhận biết máy nguồn đang kết nối vào mạng Tor",
+        "Trong VPN-to-Tor, nhà cung cấp VPN không biết IP thật của máy nguồn nhưng thấy rõ máy chủ đích",
+        "Trong VPN-to-Tor, máy chủ đích nhìn thấy IP của nhà cung cấp VPN thay vì IP của nút thoát Tor",
+        "Trong Tor-to-VPN, nhà cung cấp VPN không thấy IP thật của máy nguồn nhưng thấy lưu lượng ra đích"
       ],
       "correct": 3,
-      "explanation": "Gọi điện thoại có tương tác trực tiếp với mục tiêu nên là trinh sát chủ động (ví dụ chính xác trong tài liệu), còn đọc tin tuyển dụng công khai không tương tác trực tiếp là trinh sát thụ động.",
+      "explanation": "Ở Tor-to-VPN, lưu lượng đi qua Tor trước nên VPN không biết IP thật máy nguồn, nhưng vì VPN đứng cuối nên nó quan sát được kết nối ra đích.",
       "optionExplanations": [
-        "SAI: Gọi điện trực tiếp cho nhân viên công ty có sự tiếp xúc với mục tiêu nên không thể coi là thụ động.",
-        "SAI: Hai hoạt động này thuộc giai đoạn 1 (Trinh sát), chưa phải giai đoạn 2 (Dò quét kỹ thuật trên mạng).",
-        "SAI: Hai nhận định đều bị đảo ngược và nhầm lẫn sang giai đoạn nâng quyền.",
-        "ĐÚNG: Tài liệu lấy chính ví dụ gọi điện thoại cho trinh sát chủ động, còn thu thập không tiếp xúc là trinh sát thụ động."
+        "SAI: Trong Tor-to-VPN, kết nối đầu tiên rời máy nguồn đi thẳng vào nút vào Tor nên ISP vẫn thấy việc dùng Tor.",
+        "SAI: Trong VPN-to-Tor, VPN đứng đầu nên biết IP thật máy nguồn, nhưng không thấy đích cuối vì lưu lượng đi tiếp vào Tor.",
+        "SAI: Trong VPN-to-Tor, mạng Tor đứng sau cùng nên máy chủ đích nhìn thấy địa chỉ IP của nút thoát Tor.",
+        "ĐÚNG: Trong Tor-to-VPN, mạng Tor che IP nguồn khỏi VPN, còn điểm cuối VPN là nơi lưu lượng thoát ra tới máy chủ đích."
       ]
     },
     {
       "id": "c2_q52",
       "level": "hard",
-      "tag": "Công cụ & Kỹ thuật",
-      "question": "Trong quá trình kiểm thử xâm nhập hợp pháp (do chuyên gia mũ trắng thực hiện), một chuyên gia lần lượt dùng Nmap để xác định cổng dịch vụ đang mở trên máy chủ, sau đó dùng Acunetix để kiểm tra các điểm yếu của ứng dụng web chạy trên cổng 80/443. Quy trình này tương ứng với cặp nhóm công cụ nào?",
+      "tag": "Quy trình tấn công",
+      "question": "Xét 4 hoạt động thu thập thông tin trong Giai đoạn 1 của mô hình 8 bước tấn công mạng:\n(1) Đọc tin tuyển dụng công khai để suy đoán hệ quản trị cơ sở dữ liệu là trinh sát thụ động (Footprinting).\n(2) Gọi điện giả danh nhân viên hỗ trợ kỹ thuật để hỏi cấu trúc máy chủ là trinh sát chủ động.\n(3) Dùng Nmap gửi gói tin dò cổng TCP/UDP đang lắng nghe trên máy đích là bước Enumeration.\n(4) Kết nối chủ động để liệt kê tên tài khoản, thư mục chia sẻ và tài nguyên chi tiết là bước Enumeration.\nTổ hợp nhận định ĐÚNG là:",
       "options": [
-        "Sniffer (nghe trộm) trước, sau đó đến Wardialer (quét số điện thoại)",
-        "Port Scanner (quét cổng) trước, sau đó đến Vulnerability Scanner (quét lỗ hổng website)",
-        "Vulnerability Scanner trước, sau đó đến tạo môi trường ẩn danh bằng Tor",
-        "Keylogger (ghi phím) trước, sau đó đến công cụ phá mật khẩu"
+        "Các nhận định (1), (2) và (3)",
+        "Các nhận định (2), (3) và (4)",
+        "Các nhận định (1), (2) và (4)",
+        "Cả bốn nhận định (1), (2), (3), (4)"
       ],
-      "correct": 1,
-      "explanation": "Nmap là Port Scanner giúp lập danh sách cổng/dịch vụ mở (như HTTP/HTTPS), tiếp theo Acunetix là Vulnerability Scanner chuyên kiểm tra lỗ hổng ứng dụng web.",
+      "correct": 2,
+      "explanation": "(1), (2) và (4) đúng; (3) sai vì dùng Nmap dò cổng TCP/UDP đang mở thuộc bước Scanning (Quét mạng), không phải Enumeration.",
       "optionExplanations": [
-        "SAI: Cả Nmap và Acunetix đều không phải công cụ nghe lén gói tin hay quét số điện thoại.",
-        "ĐÚNG: Nmap thuộc nhóm Port Scanner và Acunetix thuộc nhóm Vulnerability Scanner dành cho website.",
-        "SAI: Thứ tự bị đảo ngược và Acunetix không phải công cụ ẩn danh Tor.",
-        "SAI: Chuyên gia không sử dụng công cụ ghi phím hay dò phá mật khẩu trong tình huống này."
+        "SAI: Nhận định (3) sai vì dò cổng mở bằng Nmap là hoạt động của bước Scanning.",
+        "SAI: Chứa nhận định (3) sai và bỏ sót nhận định (1) đúng.",
+        "ĐÚNG: Phản ánh chính xác ranh giới giữa Footprinting (thụ động/chủ động), Scanning và Enumeration.",
+        "SAI: Chứa nhận định (3) sai vì quét cổng bằng Nmap thuộc bước Scanning chứ không phải Enumeration."
       ]
     },
     {
       "id": "c2_q53",
       "level": "hard",
-      "tag": "Công cụ & Kỹ thuật",
-      "question": "Xét tình huống kẻ tấn công sử dụng mô hình 'VPN to Tor' so với dùng 'Tor' đơn thuần: lợi ích về mặt che giấu lưu lượng đối với Nhà cung cấp dịch vụ Internet (ISP) tại mạng nguồn là gì?",
+      "tag": "Thực tiễn",
+      "question": "Một máy trạm kế toán chạy nội bộ, tách biệt vật lý khỏi Internet và mạng LAN bên ngoài (air-gapped), nhưng sau kỳ nghỉ lễ phát hiện có thêm một tài khoản quản trị mới cùng nhiều báo cáo tài chính bị sao chép. Dấu vết này khớp nhất với tổ hợp kỹ thuật và nguy cơ nào?",
       "options": [
-        "ISP chỉ thấy lưu lượng mã hóa đi tới máy chủ VPN mà không thấy trực tiếp việc máy nguồn đang kết nối vào mạng Tor",
-        "ISP hoàn toàn không ghi nhận bất kỳ lưu lượng mạng nào đi ra từ máy nguồn",
-        "Tốc độ truyền dữ liệu tăng gấp đôi so với kết nối Internet trực tiếp không mã hóa",
-        "Máy chủ đích sẽ nhìn thấy địa chỉ IP thật của máy nguồn để tăng độ tin cậy"
+        "Tấn công mật khẩu qua truy cập vật lý (đĩa khởi động) kết hợp sao chép dữ liệu qua thiết bị cá nhân",
+        "Tấn công Pharming đầu độc bộ nhớ đệm DNS cục bộ kết hợp nghe lén gói tin bằng công cụ Wireshark trên mạng",
+        "Tấn công dò phá mật khẩu từ xa bằng công cụ Hydra kết hợp ẩn địa chỉ nguồn qua chuỗi máy chủ Proxy Chaining",
+        "Tấn công kỹ thuật xã hội qua email lừa đảo kết hợp cài đặt trình chiếm quyền trình duyệt Browser Hijacking"
       ],
       "correct": 0,
-      "explanation": "Trong VPN to Tor, kết nối đầu tiên rời khỏi mạng gia đình/ISP đi vào đường hầm VPN mã hóa, nên ISP chỉ thấy kết nối tới VPN mà không biết lưu lượng sau đó đi vào mạng Tor.",
+      "explanation": "Với máy tính cô lập khỏi mạng, kẻ tấn công phải tiếp cận vật lý (dùng đĩa khởi động thêm tài khoản/đặt lại mật khẩu) và sao chép dữ liệu qua USB/thiết bị cá nhân.",
       "optionExplanations": [
-        "ĐÚNG: Đường hầm VPN đứng trước che giấu việc sử dụng mạng Tor khỏi tầm quan sát trực tiếp của ISP.",
-        "SAI: ISP vẫn thấy lưu lượng mạng đi từ máy nguồn tới địa chỉ máy chủ VPN, chỉ là nội dung đã được mã hóa.",
-        "SAI: Đi qua cả đường hầm VPN lẫn nhiều nút trung gian Tor sẽ làm tăng độ trễ chứ không tăng tốc độ.",
-        "SAI: Mục đích của hệ thống ẩn danh là giấu địa chỉ IP thật khỏi máy chủ đích, không phải để lộ nó."
+        "ĐÚNG: Phù hợp hoàn toàn với bối cảnh máy tính không nối mạng nhưng bị tạo tài khoản mới và rò rỉ dữ liệu.",
+        "SAI: Pharming và nghe lén gói tin mạng không thể diễn ra trên thiết bị tách biệt khỏi mạng.",
+        "SAI: Hydra từ xa và Proxy Chaining đều đòi hỏi kết nối mạng tới máy mục tiêu.",
+        "SAI: Email lừa đảo và Browser Hijacking không khả thi khi máy trạm không kết nối mạng."
       ]
     },
     {
       "id": "c2_q54",
       "level": "hard",
-      "tag": "Thực tiễn",
-      "question": "Khi người dùng thanh toán trực tuyến trên quán cà phê có Wi-Fi miễn phí không mã hóa và truy cập một trang web chỉ dùng giao thức HTTP (không có HTTPS), kẻ tấn công ngồi cùng mạng dùng Wireshark/Ettercap có thể kết hợp hai kỹ thuật nào để chiếm tài khoản?",
+      "tag": "Công cụ & Kỹ thuật",
+      "question": "Khi đánh giá rủi ro đánh cắp thông tin xác thực trên máy tính công cộng và mạng Wi-Fi công cộng, nhận định nào sau đây là SAI?",
       "options": [
-        "Wardialing và tấn công truy cập vật lý bằng đĩa khởi động",
-        "Tấn công tràn bộ đệm nhân hệ điều hành và phát tán thư rác",
-        "Nghe lén đường truyền (Sniffing) và tấn công người đứng giữa (MITM) hoặc chiếm quyền phiên (Session Hijacking)",
-        "Tạo cổng hậu phần cứng và xóa nhật ký hệ thống của ngân hàng"
+        "Keylogger phần cứng đòi hỏi kẻ tấn công tiếp cận vật lý máy tính để gắn trực tiếp lên đường nối bàn phím",
+        "Cookies lưu tham số phiên dưới dạng tệp thực thi có khả năng tự nhân bản và phát tán virus sang tệp khác",
+        "Trên Wi-Fi công cộng không mã hóa, lưu lượng giao thức HTTP thuần dễ bị nghe lén hoặc tấn công đứng giữa",
+        "Phòng chống nghe lén hiệu quả cần kết hợp bảo vệ vật lý thiết bị mạng, xác thực mạnh và mã hóa truyền dẫn"
       ],
-      "correct": 2,
-      "explanation": "Trên mạng Wi-Fi công cộng không mã hóa và giao thức HTTP thuần, công cụ Sniffer/MITM như Wireshark và Ettercap có thể chặn bắt thông tin đăng nhập hoặc mã phiên (session) truyền rõ.",
+      "correct": 1,
+      "explanation": "Cookies chỉ là tệp văn bản (text file) lưu trạng thái/tham số phiên, không phải tệp thực thi và không thể tự phát tán virus.",
       "optionExplanations": [
-        "SAI: Wardialing dùng đường dây điện thoại, còn đĩa khởi động đòi hỏi tiếp cận vật lý máy tính nạn nhân.",
-        "SAI: Hai kỹ thuật này không tương ứng với vai trò của Wireshark và Ettercap trên Wi-Fi công cộng.",
-        "ĐÚNG: Giao tiếp không mã hóa trên mạng dùng chung cực kỳ dễ bị nghe lén (Sniffing), đứng giữa (MITM) và chiếm phiên.",
-        "SAI: Kẻ tấn công ở quán cà phê không thể gắn phần cứng hay xóa log trực tiếp trên máy chủ ngân hàng."
+        "SAI: Nhận định này đúng vì thiết bị Keylogger phần cứng phải được lắp đặt vật lý trực tiếp vào máy.",
+        "ĐÚNG: Đây là nhận định sai cần chọn, vì Cookies là tệp văn bản thuần túy và không thể phát tán virus.",
+        "SAI: Nhận định này đúng vì Wi-Fi mở kết hợp HTTP không mã hóa tạo điều kiện cho Sniffing và MITM.",
+        "SAI: Nhận định này đúng với 3 trụ cột phòng chống nghe lén được nêu trong tài liệu."
       ]
     },
     {
       "id": "c2_q55",
       "level": "hard",
       "tag": "Quy trình tấn công",
-      "question": "Trong quy trình tấn công 5 giai đoạn, tại sao giai đoạn 4 (Duy trì truy cập) và giai đoạn 5 (Xóa dấu vết) thường có mối quan hệ tương hỗ chặt chẽ với nhau?",
+      "question": "Điều tra sự cố một máy chủ web ghi nhận: một tài khoản dịch vụ bị leo thang lên quyền quản trị, tệp cấu hình xác thực nội bộ bị thu thập, một tiến trình ẩn tự khởi chạy sau mỗi lần bật máy, và nhật ký an ninh bị xóa sạch từ 02:00–03:00 sáng. Trình tự 4 bước tương ứng trong mô hình 8 bước là:",
       "options": [
-        "Vì xóa dấu vết giúp tạo thêm lỗ hổng zero-day mới để máy tính tự khởi động lại",
-        "Vì duy trì truy cập chỉ nhằm mục đích thu thập số điện thoại, còn xóa dấu vết nhằm gửi thư rác",
-        "Vì kẻ tấn công bắt buộc phải xóa toàn bộ hệ điều hành nạn nhân thì mới cài được cổng hậu",
-        "Vì nếu không xóa log và ẩn giấu mã độc (backdoor/rootkit), quản trị viên sẽ sớm phát hiện và cắt đứt quyền duy trì truy cập"
+        "Enumeration → Pilfering → Covering Tracks → Creating Backdoors",
+        "Scanning → Gaining Access → Creating Backdoors → Pilfering",
+        "Footprinting → Privilege Escalation → Enumeration → Covering Tracks",
+        "Privilege Escalation → Pilfering → Creating Backdoors → Covering Tracks"
       ],
       "correct": 3,
-      "explanation": "Mục tiêu của xóa dấu vết (xóa log, ẩn mã độc duy trì truy cập) là bảo vệ sự tồn tại bí mật của backdoor/rootkit, nhờ đó kẻ tấn công tiếp tục duy trì quyền kiểm soát lâu dài.",
+      "explanation": "Leo thang quyền là Privilege Escalation, thu thập dữ liệu hệ thống là Pilfering, tiến trình ẩn tự khởi chạy là Creating Backdoors và xóa nhật ký là Covering Tracks.",
       "optionExplanations": [
-        "SAI: Xóa log không thể tạo ra lỗ hổng zero-day trong mã nguồn phần mềm.",
-        "SAI: Quét số điện thoại và gửi thư rác không phải bản chất của hai giai đoạn hậu khai thác này.",
-        "SAI: Xóa hệ điều hành sẽ làm sập máy nạn nhân và khiến kẻ tấn công mất luôn quyền truy cập.",
-        "ĐÚNG: Tài liệu nêu rõ xóa dấu vết giúp che giấu bằng chứng và ẩn phần mềm độc hại để tiếp tục truy cập hệ thống đã kiểm soát."
+        "SAI: Sai ở bước đầu (Enumeration là liệt kê mạng) và đảo ngược thứ tự hai bước hậu khai thác cuối.",
+        "SAI: Scanning và Gaining Access là các bước đầu, không khớp các dấu vết nâng quyền và xóa log.",
+        "SAI: Footprinting và Enumeration đều thuộc Giai đoạn 1, không phải hành vi sau khi đã xâm nhập.",
+        "ĐÚNG: Ánh xạ chính xác từng dấu vết kỹ thuật theo đúng trình tự hậu khai thác trong mô hình 8 bước."
       ]
     },
     {
       "id": "c2_q56",
       "level": "hard",
       "tag": "Kinh tế - Xã hội",
-      "question": "Trong nền kinh tế số hiện nay, nhiều tập đoàn công nghệ và ngân hàng triển khai chương trình 'Bug Bounty' (thưởng tiền cho người phát hiện và báo cáo lỗ hổng hợp pháp). Chính sách này giúp chuyển hóa động lực của nhóm đối tượng nào trong 5 hồ sơ tội phạm mạng?",
+      "question": "Báo cáo VNCERT (9 tháng đầu 2023) ghi nhận 1.428 vụ tấn công, 2.405 website bị xâm nhập, thiệt hại virus khoảng 8.000 tỷ đồng/năm và 3,33 tỷ thư rác/ngày phát đi từ Việt Nam. Con số 3,33 tỷ thư rác/ngày cùng vụ lộ gần 4,93 triệu tài khoản Gmail (2014) phản ánh trực tiếp cặp rủi ro nào?",
       "options": [
-        "Biến tội phạm khủng bố chợ đen thành nhân viên chăm sóc khách hàng",
-        "Tạo hành lang pháp lý và lợi ích kinh tế chính đáng để phát huy vai trò Hacker mũ trắng và giảm xu hướng xâm nhập tự phát của Hacker mũ xám",
-        "Khuyến khích các kẻ lừa đảo Internet Scammer tăng cường gửi email quyên góp",
-        "Loại bỏ hoàn toàn nhu cầu xây dựng tường lửa và mã hóa đường truyền của doanh nghiệp"
+        "Tình trạng thiếu băng thông cáp quang quốc tế và lỗi tương thích giữa các phiên bản trình duyệt web",
+        "Hoạt động tiếp thị email quy mô lớn của doanh nghiệp và chi phí bản quyền phần mềm diệt virus tăng cao",
+        "Quy mô máy tính nhiễm mã độc gia nhập mạng Zombie/Botnet và hiệu ứng dây chuyền do dùng lại mật khẩu",
+        "Xu hướng dịch chuyển sang điện toán đám mây công cộng và việc thiếu hụt nhân sự thiết kế giao diện web"
       ],
-      "correct": 1,
-      "explanation": "Bug Bounty thiết lập phạm vi ủy quyền hợp pháp kèm phần thưởng minh bạch, mở rộng lực lượng Hacker mũ trắng và hướng những người có kỹ năng (như mũ xám) báo cáo lỗ hổng đúng luật.",
+      "correct": 2,
+      "explanation": "Lượng thư rác khổng lồ phát từ máy tính người dùng là dấu hiệu của mạng Zombie/Botnet, còn lộ Gmail dẫn tới mất nhiều tài khoản khác do tái sử dụng mật khẩu.",
       "optionExplanations": [
-        "SAI: Chương trình thưởng lỗi không nhằm chuyển hóa nhóm khủng bố giao dịch vũ khí hay hàng cấm.",
-        "ĐÚNG: Cơ chế ủy quyền và thưởng minh bạch giúp hợp thức hóa hoạt động kiểm thử của mũ trắng và định hướng tích cực cho nhóm mũ xám.",
-        "SAI: Internet Scammer hoạt động bằng lừa đảo phi kỹ thuật và luôn là hành vi vi phạm pháp luật.",
-        "SAI: Bug Bounty bổ trợ cho kiểm thử bảo mật, không thay thế các lớp phòng thủ nền tảng như tường lửa hay mã hóa."
+        "SAI: Thiếu băng thông hay lỗi trình duyệt không phải nguyên nhân tạo ra hàng tỷ thư rác và rò rỉ tài khoản.",
+        "SAI: Thư rác thống kê bởi VNCERT mang tính phát tán trái phép từ mã độc, không phải tiếp thị hợp pháp.",
+        "ĐÚNG: Phản ánh chính xác bản chất kỹ thuật - thực tiễn phía sau hai dữ liệu thống kê trọng tâm của Chương 2.",
+        "SAI: Điện toán đám mây hay nhân sự thiết kế web không giải thích trực tiếp hai hiện tượng trên."
       ]
     },
     {
       "id": "c2_q57",
       "level": "hard",
-      "tag": "Thực tiễn",
-      "question": "Một quản trị viên nhận thấy tệp nhật ký (log) bảo mật trên máy chủ web bỗng dưng bị trống hoàn toàn trong khung giờ 02:00–03:00 sáng, đồng thời xuất hiện một tiến trình lạ tự khởi chạy lại mỗi khi máy chủ khởi động. Theo kiến thức Chương 2, hệ thống rất có thể đã bị xâm nhập tới giai đoạn nào?",
+      "tag": "Kinh tế - Xã hội",
+      "question": "Một ngân hàng triển khai chương trình Bug Bounty có phạm vi ủy quyền rõ ràng, quy trình công bố lỗ hổng có trách nhiệm và mức thưởng tương xứng. Xét theo 5 hồ sơ tội phạm mạng, chính sách này tạo ra tác động quản trị nào sau đây?",
       "options": [
-        "Đã vượt qua giai đoạn truy cập và đang ở giai đoạn 4 (Duy trì truy cập) kết hợp giai đoạn 5 (Xóa dấu vết)",
-        "Mới chỉ dừng lại ở giai đoạn 1 (Trinh sát thụ động) từ bên ngoài Internet",
-        "Mới chỉ dừng lại ở giai đoạn 2 (Dò quét cổng bằng Port Scanner)",
-        "Chỉ là sự cố lưu trữ thông thường của tệp Cookies trên trình duyệt nhân viên"
+        "Mở rộng lực lượng kiểm thử hợp pháp (mũ trắng) và định hướng kỹ năng nhóm mũ xám vào hành lang pháp lý",
+        "Chuyển hóa nhóm tội phạm khủng bố chợ đen sang thực hiện kiểm thử xâm nhập định kỳ cho hệ thống ngân hàng",
+        "Triệt tiêu động cơ kinh tế của nhóm Internet Scammer khi phát tán thư điện tử giả mạo quyên góp từ thiện",
+        "Thay thế vai trò vận hành của tường lửa biên, mã hóa đường truyền và quy trình sao lưu dữ liệu định kỳ"
       ],
       "correct": 0,
-      "explanation": "Tiến trình lạ tự khởi động là dấu hiệu của cơ chế duy trì truy cập (backdoor/rootkit/Trojan), còn khoảng trống log bất thường là dấu hiệu của hành vi xóa dấu vết (Covering Tracks).",
+      "explanation": "Bug Bounty tạo cơ chế ủy quyền hợp pháp và thưởng minh bạch, giúp phát huy Hacker mũ trắng và thu hút nhóm mũ xám báo lỗi đúng quy trình.",
       "optionExplanations": [
-        "ĐÚNG: Sự xuất hiện của cơ chế tự khởi chạy và hành vi xóa trắng log cho thấy kẻ tấn công đã vào sâu tới giai đoạn 4 và 5.",
-        "SAI: Trinh sát thụ động không hề tương tác hay thay đổi bất kỳ tệp tin nào trên máy chủ mục tiêu.",
-        "SAI: Quét cổng chỉ thăm dò dịch vụ đang lắng nghe chứ không thể xóa log hay cài tiến trình tự khởi chạy.",
-        "SAI: Cookies nằm trên máy khách (trình duyệt) và không có khả năng xóa nhật ký máy chủ hay tạo tiến trình hệ thống."
+        "ĐÚNG: Chuyển dịch hoạt động phát hiện lỗ hổng từ tự phát (mũ xám) sang hợp pháp có ủy quyền (mũ trắng).",
+        "SAI: Tội phạm khủng bố chợ đen gắn với giao dịch hàng cấm, không phải đối tượng của chương trình thưởng lỗi.",
+        "SAI: Internet Scammer hoạt động bằng lừa đảo phi kỹ thuật và không bị triệt tiêu bởi Bug Bounty.",
+        "SAI: Bug Bounty chỉ bổ trợ kiểm thử lỗ hổng, không thể thay thế các lớp kiểm soát phòng thủ nền tảng."
       ]
     },
     {
       "id": "c2_q58",
       "level": "hard",
-      "tag": "Kinh tế - Xã hội",
-      "question": "Khi một doanh nghiệp bị tin tặc xâm nhập thay đổi giao diện trang chủ (hack trang chủ) và đánh cắp dữ liệu khách hàng, vì sao thiệt hại về 'danh tiếng' thường được đánh giá nghiêm trọng và kéo dài hơn cả chi phí khắc phục kỹ thuật ban đầu?",
+      "tag": "Phòng thủ",
+      "question": "Một ứng dụng nội bộ đã lưu mật khẩu bằng hàm băm một chiều, nhưng các phiên giao tiếp sau đăng nhập không xác thực lẫn nhau giữa hai đầu và không kiểm tra tính toàn vẹn thông điệp. Hệ thống này vẫn dễ bị tổn thương trực tiếp trước nhóm tấn công nào?",
       "options": [
-        "Vì chi phí mua lại tên miền mới luôn vượt quá tổng doanh thu 10 năm của doanh nghiệp",
-        "Vì sau khi bị hack trang chủ, toàn bộ máy chủ vật lý của doanh nghiệp bắt buộc phải tiêu hủy",
-        "Vì mất niềm tin của khách hàng và đối tác làm suy giảm doanh thu dài hạn, kéo theo rủi ro vi phạm quy định pháp luật và mất lợi thế cạnh tranh",
-        "Vì khách hàng sẽ không bao giờ có thể sử dụng lại trình duyệt web trên máy tính của họ nữa"
+        "Tấn công vét cạn mật khẩu ngoại tuyến trên tệp cơ sở dữ liệu đã được băm một chiều",
+        "Các dạng tấn công chiếm quyền như Man-in-the-Middle, Session Hijacking và Replay Attack",
+        "Tấn công quét dải số điện thoại tổng đài bằng phần mềm Wardialer trên đường dây thoại",
+        "Tấn công truy cập vật lý bằng đĩa khởi động trực tiếp vào ổ cứng máy chủ xác thực"
       ],
-      "correct": 2,
-      "explanation": "Tài liệu nhấn mạnh vi phạm an ninh tác động trực tiếp đến uy tín, tài sản và sự tuân thủ pháp luật; khôi phục máy chủ có thể mất vài ngày nhưng khôi phục niềm tin thị trường có thể mất nhiều năm.",
+      "correct": 1,
+      "explanation": "Nguyên lý phòng chống Hijacking (MITM, Session Hijacking, Replay) là xác thực nhận dạng lẫn nhau giữa hai bên và bảo đảm tính toàn vẹn thông điệp.",
       "optionExplanations": [
-        "SAI: Doanh nghiệp vẫn giữ quyền sở hữu tên miền và chỉ cần khôi phục mã nguồn/cấu hình, không phải mua lại tên miền với giá khổng lồ.",
-        "SAI: Sự cố thay đổi giao diện trang chủ là lỗi ở tầng phần mềm/cấu hình, không buộc phải tiêu hủy phần cứng máy chủ.",
-        "ĐÚNG: Mất uy tín dẫn đến khách hàng rời bỏ, đối tác dè dặt, nguy cơ bị xử phạt tuân thủ pháp luật và ảnh hưởng lâu dài đến giá trị doanh nghiệp.",
-        "SAI: Việc một website bị xâm nhập không làm hỏng vĩnh viễn trình duyệt của khách hàng."
+        "SAI: Lưu mật khẩu bằng hàm băm đã trực tiếp làm tăng chi phí cho tấn công vét cạn ngoại tuyến.",
+        "ĐÚNG: Thiếu xác thực hai chiều và thiếu kiểm tra toàn vẹn thông điệp mở đường trực tiếp cho nhóm tấn công chiếm quyền.",
+        "SAI: Wardialer nhắm vào modem quay số qua điện thoại, không liên quan đến bảo vệ phiên truyền thông.",
+        "SAI: Truy cập vật lý phụ thuộc vào kiểm soát an ninh phòng máy thay vì xác thực thông điệp phiên."
       ]
     },
     {
       "id": "c2_q59",
       "level": "expert",
-      "tag": "Kinh tế - Xã hội",
-      "question": "Một tập đoàn tài chính chi hàng triệu USD đầu tư tường lửa thế hệ mới, mã hóa toàn bộ cơ sở dữ liệu bằng hàm băm mạnh và kiểm thử xâm nhập định kỳ, nhưng vẫn bị mất tiền vì kế toán trưởng chuyển khoản theo một email giả mạo chữ ký tổng giám đốc. Bài học tổng hợp sâu sắc nhất rút ra từ Chương 2 là gì?",
+      "tag": "Công cụ & Kỹ thuật",
+      "question": "Xét 4 nhận định chuyên sâu về các mô hình tạo môi trường ẩn danh trong Chương 2:\n(1) Proxy Chaining chuyển tiếp lưu lượng qua nhiều máy chủ proxy nối tiếp nhằm gây khó khăn cho việc truy vết ngược.\n(2) Trong VPN-to-Tor, ISP tại mạng nguồn thấy kết nối mã hóa tới máy chủ VPN mà không thấy trực tiếp việc dùng Tor.\n(3) Kết hợp chồng nhiều lớp (VPN và Tor) luôn giúp giảm độ trễ đường truyền và tăng băng thông so với kết nối trực tiếp.\n(4) Trong Tor-to-VPN, máy chủ đích nhìn thấy địa chỉ IP của điểm cuối VPN thay vì địa chỉ IP của nút thoát Tor.\nTổ hợp nhận định ĐÚNG là:",
       "options": [
-        "Công nghệ tường lửa và hàm băm mật mã đã lỗi thời nên cần loại bỏ để tiết kiệm ngân sách",
-        "Phòng thủ thuần kỹ thuật là chưa đủ; cần kết hợp quy trình xác thực đa kênh và đào tạo nhận thức con người để chống tấn công Social Engineering",
-        "Tấn công kỹ thuật xã hội chỉ có thể xảy ra ở các doanh nghiệp nhỏ không có ngân sách CNTT",
-        "Cần chặn toàn bộ dịch vụ thư điện tử của doanh nghiệp để ngăn chặn mọi nguy cơ lừa đảo"
+        "Các nhận định (1), (2) và (3)",
+        "Cả bốn nhận định (1), (2), (3), (4)",
+        "Các nhận định (2), (3) và (4)",
+        "Các nhận định (1), (2) và (4)"
       ],
-      "correct": 1,
-      "explanation": "An toàn thông tin là bài toán tổng thể giữa Công nghệ – Quy trình – Con người; tấn công phi kỹ thuật (Social Engineering) đi vòng qua mọi tường lửa và hàm băm nếu thiếu xác thực quy trình và nhận thức.",
+      "correct": 3,
+      "explanation": "(1), (2), (4) đều đúng kiến trúc định tuyến; (3) sai vì đi qua nhiều nút trung gian và nhiều lớp mã hóa luôn làm tăng độ trễ.",
       "optionExplanations": [
-        "SAI: Tường lửa và mật mã vẫn là nền tảng bắt buộc chống tấn công kỹ thuật, không thể loại bỏ.",
-        "ĐÚNG: Con người là mắt xích dễ bị khai thác nhất; bảo vệ hiệu quả phải kết hợp phòng thủ kỹ thuật với quy trình xác minh và đào tạo nhân sự.",
-        "SAI: Tập đoàn càng lớn, giá trị giao dịch càng cao càng là mục tiêu hấp dẫn của Social Engineering có chủ đích.",
-        "SAI: Cấm hoàn toàn email sẽ tê liệt hoạt động kinh doanh, vi phạm yêu cầu cân bằng giữa bảo mật và tính sẵn sàng."
+        "SAI: Nhận định (3) sai vì xếp chồng VPN và Tor làm tăng độ trễ và giảm tốc độ truyền tải.",
+        "SAI: Chứa nhận định (3) sai vì thêm lớp định tuyến và mã hóa không thể làm giảm độ trễ đường truyền.",
+        "SAI: Chứa nhận định (3) sai và bỏ sót nhận định (1) đúng.",
+        "ĐÚNG: Ba nhận định (1), (2) và (4) mô tả chính xác cơ chế Proxy Chaining, VPN-to-Tor và Tor-to-VPN."
       ]
     },
     {
       "id": "c2_q60",
       "level": "expert",
       "tag": "Kinh tế - Xã hội",
-      "question": "Nhận định nào sau đây là SAI khi phân tích về chợ đen dữ liệu trực tuyến và bài toán kinh tế của tội phạm mạng hiện đại?",
+      "question": "Phân tích bài toán kinh tế của tội phạm mạng hiện đại và thị trường chợ đen trực tuyến, nhận định nào sau đây là SAI?",
       "options": [
-        "Chợ đen trên mạng tạo ra chuỗi cung ứng ngầm cho phép mua bán tài khoản bị đánh cắp, lỗ hổng zero-day và dịch vụ tấn công",
-        "Động cơ tài chính thúc đẩy tội phạm mạng liên tục tìm kiếm dữ liệu thẻ thanh toán, bí mật hợp đồng và thực hiện tống tiền trực tuyến",
-        "Việc lưu hành các công cụ tự động hóa và mạng botnet làm giảm chi phí thực hiện tấn công nhưng đẩy chi phí phòng thủ của doanh nghiệp lên cao",
-        "Một doanh nghiệp nhỏ không nắm giữ bí mật quân sự hay công nghệ lõi thì hoàn toàn miễn nhiễm trước các tổ chức tội phạm mạng"
+        "Chợ đen trực tuyến vận hành như chuỗi cung ứng ngầm mua bán dữ liệu đánh cắp, lỗ hổng và dịch vụ tấn công",
+        "Công cụ tự động hóa và mạng botnet tạo bất đối xứng khi giảm chi phí tấn công nhưng đẩy cao chi phí phòng thủ",
+        "Doanh nghiệp nhỏ không nắm giữ bí mật công nghệ lõi thường nằm ngoài tầm ngắm của các chiến dịch tấn công đại trà",
+        "Động cơ kinh tế thúc đẩy hành vi đánh cắp dữ liệu thanh toán, bí mật hợp đồng và tống tiền trực tuyến đối với tổ chức"
       ],
-      "correct": 3,
-      "explanation": "Đây là câu hỏi tìm nhận định SAI: doanh nghiệp nhỏ vẫn là mục tiêu phổ biến vì họ có dữ liệu khách hàng, tài khoản ngân hàng, hoặc dễ bị chiếm làm bàn đạp/botnet với chi phí tấn công rất thấp.",
+      "correct": 2,
+      "explanation": "Doanh nghiệp nhỏ vẫn có tài sản tài chính, dữ liệu khách hàng và hàng rào bảo mật mỏng nên thường xuyên là mục tiêu của tấn công tự động đại trà.",
       "optionExplanations": [
-        "SAI: Nhận định này đúng với thực tế vì chợ đen trực tuyến thực sự vận hành như một thị trường ngầm giao dịch dữ liệu và công cụ bất hợp pháp.",
-        "SAI: Nhận định này đúng với thực tế vì lợi ích kinh tế là động cơ hàng đầu thúc đẩy đánh cắp dữ liệu tài chính và tống tiền mạng.",
-        "SAI: Nhận định này đúng với thực tế vì tính bất đối xứng kinh tế khiến kẻ tấn công tốn ít chi phí nhờ botnet/công cụ tự động trong khi bên phòng thủ phải bảo vệ mọi điểm yếu.",
-        "ĐÚNG: Đây là nhận định sai cần chọn, bởi doanh nghiệp nhỏ vẫn có tài sản tài chính, dữ liệu khách hàng và thường có hàng rào bảo mật yếu nên vẫn bị tấn công đại trà hoặc dùng làm bàn đạp."
+        "SAI: Nhận định này đúng vì chợ đen mạng thực sự thương mại hóa dữ liệu lộ và công cụ tấn công.",
+        "SAI: Nhận định này đúng vì sự bất đối xứng chi phí là thách thức kinh tế cốt lõi của an toàn thông tin.",
+        "ĐÚNG: Đây là nhận định sai cần chọn, vì doanh nghiệp nhỏ vẫn bị nhắm tới đại trà để trục lợi hoặc làm bàn đạp.",
+        "SAI: Nhận định này đúng vì lợi ích tài chính là động lực chủ đạo của tội phạm mạng hiện đại."
       ]
     },
     {
       "id": "c2_q61",
       "level": "expert",
       "tag": "Thực tiễn",
-      "question": "Một chuyên gia phát hiện lỗ hổng nghiêm trọng trên cổng thanh toán của một ngân hàng mà không có hợp đồng kiểm thử trước. Chuyên gia đó không đánh cắp tiền nhưng tự ý xâm nhập vào máy chủ cơ sở dữ liệu, trích xuất 500 bản ghi khách hàng để 'làm bằng chứng' rồi đăng lên mạng xã hội cảnh báo ngân hàng. Theo phân loại Chương 2 và chuẩn mực pháp lý - xã hội, hành vi này thể hiện điều gì?",
+      "question": "Một cá nhân không có hợp đồng kiểm thử đã tự ý khai thác lỗ hổng trên cổng thanh toán của một doanh nghiệp, trích xuất 500 hồ sơ khách hàng làm \"bằng chứng\" rồi đăng lên mạng xã hội kèm lời khuyên vá lỗi. Đánh giá nào phản ánh ĐÚNG nhất phân loại hồ sơ và hệ quả của hành vi này?",
       "options": [
-        "Thuộc đặc trưng của Hacker mũ xám (xâm nhập trái phép, tỏ ra có ích) nhưng hành vi trích xuất và công khai dữ liệu vẫn vi phạm pháp luật và gây thiệt hại uy tín",
-        "Hoàn toàn là hành vi hợp pháp của Hacker mũ trắng vì mục đích cuối cùng là giúp ngân hàng vá lỗi",
-        "Thuộc hồ sơ Internet Scammer vì có liên quan đến thông tin khách hàng ngân hàng",
-        "Không gây ra bất kỳ rủi ro kinh tế hay pháp lý nào vì chưa phát sinh giao dịch rút tiền"
+        "Mang động cơ tỏ ra có ích của Hacker mũ xám, nhưng thiếu ủy quyền và làm lộ dữ liệu vẫn vi phạm pháp luật, hại uy tín",
+        "Thuộc phạm vi hành nghề hợp pháp của Hacker mũ trắng vì mục tiêu cuối cùng là giúp doanh nghiệp sớm phát hiện điểm yếu",
+        "Thuộc hồ sơ Internet Scammer do có hành vi khai thác thông tin cá nhân khách hàng trong lĩnh vực dịch vụ thanh toán",
+        "Không cấu thành rủi ro pháp lý hay kinh tế cho doanh nghiệp vì chưa phát sinh giao dịch chiếm đoạt tiền trực tiếp"
       ],
       "correct": 0,
-      "explanation": "Dù mang tâm lý 'có ích' của Hacker mũ xám, việc tự ý xâm nhập không ủy quyền, trích xuất trái phép và phát tán dữ liệu khách hàng vẫn vi phạm pháp luật bảo vệ dữ liệu và gây tổn hại nghiêm trọng uy tín tổ chức.",
+      "explanation": "Thiếu sự ủy quyền của chủ sở hữu cộng với việc trích xuất và công khai trái phép 500 hồ sơ khách hàng khiến hành vi mang tính mũ xám này vi phạm pháp luật và gây hại thực tế.",
       "optionExplanations": [
-        "ĐÚNG: Phản ánh chính xác ranh giới giữa mũ xám và mũ trắng: thiếu ủy quyền cộng với việc làm lộ 500 bản ghi khách hàng là hành vi vi phạm pháp luật và gây hại thực tế.",
-        "SAI: Hacker mũ trắng phải được công ty/khách hàng ủy quyền hợp pháp và tuân thủ quy trình bảo mật thông tin nghiêm ngặt.",
-        "SAI: Internet Scammer không dựa vào xâm nhập hệ thống mà lừa đảo trực tiếp nạn nhân để chiếm đoạt tiền.",
-        "SAI: Lộ dữ liệu cá nhân khách hàng gây thiệt hại nặng về danh tiếng, niềm tin và kéo theo chế tài tuân thủ pháp luật."
+        "ĐÚNG: Phân định chính xác ranh giới mũ xám - mũ trắng và chỉ rõ hệ quả pháp lý, uy tín khi công khai dữ liệu.",
+        "SAI: Hacker mũ trắng bắt buộc phải có ủy quyền hợp pháp và tuân thủ quy trình bảo mật thông tin khách hàng.",
+        "SAI: Internet Scammer lừa đảo phi kỹ thuật qua email, không xâm nhập hệ thống cơ sở dữ liệu.",
+        "SAI: Rò rỉ dữ liệu khách hàng gây tổn hại nghiêm trọng về uy tín và kéo theo chế tài tuân thủ pháp luật."
       ]
     },
     {
       "id": "c2_q62",
       "level": "expert",
       "tag": "Công cụ & Kỹ thuật",
-      "question": "Vì sao việc chỉ áp dụng một biện pháp đơn lẻ là 'yêu cầu người dùng đặt mật khẩu dài 12 ký tự phức tạp' vẫn KHÔNG đủ để ngăn chặn nguy cơ mất tài khoản trong thực tế?",
+      "question": "Một tổ chức chỉ siết chặt chính sách buộc nhân viên đặt mật khẩu dài 14 ký tự phức tạp và đổi định kỳ, nhưng không mã hóa đường truyền, không xác thực đa yếu tố và không bảo vệ phiên. Nhận định nào giải thích CHÍNH XÁC nhất giới hạn của chiến lược này?",
       "options": [
-        "Vì mật khẩu dài 12 ký tự luôn bị tấn công vét cạn giải mã trong dưới 1 giây trên máy tính cá nhân",
-        "Vì trình duyệt web hiện đại không thể lưu trữ mật khẩu dài quá 8 ký tự trong bộ nhớ",
-        "Vì mật khẩu dù rất mạnh vẫn có thể bị đánh cắp trực tiếp qua Keylogger, nghe lén trên kênh không mã hóa, Phishing/Pharming hoặc chiếm phiên (Session Hijacking)",
-        "Vì hàm băm mật mã chỉ hoạt động hiệu quả khi mật khẩu có độ dài ngắn hơn 6 ký tự"
+        "Mật khẩu dài 14 ký tự vượt quá khả năng xử lý của hàm băm một chiều nên máy chủ buộc phải cắt ngắn khi lưu",
+        "Chính sách này chống tốt vét cạn và từ điển, nhưng vô hiệu trước Keylogger, Phishing, Sniffing và chiếm phiên",
+        "Mật khẩu phức tạp 14 ký tự vẫn bị tấn công vét cạn ngoại tuyến giải mã nhanh chóng trong vài phút trên máy cá nhân",
+        "Chính sách độ dài mật khẩu chỉ bảo vệ tài khoản quản trị hệ điều hành mà không có tác dụng với ứng dụng web"
       ],
-      "correct": 2,
-      "explanation": "Mật khẩu mạnh giúp chống vét cạn và tấn công từ điển, nhưng kẻ tấn công có thể bỏ qua bước bẻ khóa bằng cách thu trực tiếp mật khẩu khi người dùng nhập (Keylogger, Phishing, Sniffing) hoặc chiếm phiên sau khi đăng nhập.",
+      "correct": 1,
+      "explanation": "Độ phức tạp mật khẩu chỉ chống tốt dò đoán (Brute-force/Dictionary), nhưng kẻ tấn công có thể thu trực tiếp qua Keylogger, Phishing, Sniffing hoặc chiếm phiên sau đăng nhập.",
       "optionExplanations": [
-        "SAI: Mật khẩu phức tạp 12 ký tự có không gian tổ hợp cực lớn, hoàn toàn không thể vét cạn trong 1 giây.",
-        "SAI: Trình duyệt và hệ thống hiện đại hỗ trợ mật khẩu rất dài mà không bị giới hạn ở 8 ký tự.",
-        "ĐÚNG: Đây là bẫy tư duy kinh điển: phòng thủ chỉ dựa vào độ phức tạp mật khẩu không chống được các kênh đánh cắp trực tiếp hoặc chiếm phiên.",
-        "SAI: Mật khẩu càng ngắn càng dễ bị phá; hàm băm hoạt động tốt trên mọi độ dài mật khẩu."
+        "SAI: Hàm băm mật mã nhận đầu vào độ dài tùy ý và không cắt ngắn mật khẩu 14 ký tự.",
+        "ĐÚNG: Chỉ ra chính xác điểm mù của phòng thủ đơn lớp: mật khẩu mạnh vẫn bị đánh cắp trực tiếp hoặc bị bỏ qua khi chiếm phiên.",
+        "SAI: Không gian tổ hợp của mật khẩu phức tạp 14 ký tự quá lớn để máy tính cá nhân vét cạn trong vài phút.",
+        "SAI: Mật khẩu mạnh áp dụng hiệu quả cho cả xác thực hệ điều hành lẫn ứng dụng web."
       ]
     },
     {
       "id": "c2_q63",
       "level": "expert",
       "tag": "Quy trình tấn công",
-      "question": "Khi đối chiếu mô hình 5 giai đoạn tấn công (Trinh sát – Dò quét – Truy cập – Duy trì truy cập – Xóa dấu vết) với mô hình 3 giai đoạn / 8 bước ở mục 1.4, nhận định ánh xạ nào sau đây là chính xác nhất?",
+      "question": "Khi đối chiếu mô hình 5 giai đoạn tấn công (Trinh sát – Dò quét – Truy cập – Duy trì truy cập – Xóa dấu vết) với mô hình 3 giai đoạn / 8 bước (mục 1.4), xét 4 ánh xạ sau:\n(1) Footprinting → Scanning → Enumeration thuộc Giai đoạn 1, tương ứng với Trinh sát và Dò quét hệ thống.\n(2) Gaining Access → Privilege Escalation → Pilfering thuộc Giai đoạn 2, tương ứng với Truy cập, nâng quyền và khai thác.\n(3) Enumeration nằm trong Giai đoạn 3 cùng Covering Tracks vì đều thực hiện kiểm kê tài nguyên sau xâm nhập.\n(4) Creating Backdoors → Covering Tracks thuộc Giai đoạn 3, tương ứng với Duy trì truy cập và Xóa dấu vết.\nTổ hợp ánh xạ ĐÚNG là:",
       "options": [
-        "Bước Enumeration (Điểm danh mạng) thuộc giai đoạn Xóa dấu vết vì cả hai đều kiểm kê tài nguyên",
-        "Bước Pilfering (Khai thác hệ thống) diễn ra trước bước Footprinting để xác định mục tiêu tấn công",
-        "Hai mô hình hoàn toàn mâu thuẫn nhau về trình tự kỹ thuật nên không thể ánh xạ giữa các giai đoạn",
-        "Giai đoạn 1 (Footprinting → Scanning → Enumeration) tương ứng với Trinh sát và Dò quét; Giai đoạn 2 (Gaining Access → Privilege Escalation → Pilfering) tương ứng với Truy cập, nâng quyền và khai thác; Giai đoạn 3 (Creating Backdoors → Covering Tracks) tương ứng với Duy trì truy cập và Xóa dấu vết"
+        "Các nhận định (1), (2) và (3)",
+        "Các nhận định (1), (3) và (4)",
+        "Cả bốn nhận định (1), (2), (3), (4)",
+        "Các nhận định (1), (2) và (4)"
       ],
       "correct": 3,
-      "explanation": "Hai mô hình thực chất mô tả cùng một vòng đời tấn công với mức độ chi tiết khác nhau: 3 giai đoạn lớn (8 bước chi tiết) ánh xạ chặt chẽ sang 5 giai đoạn chuẩn.",
+      "explanation": "Hai mô hình ánh xạ nhất quán qua (1), (2), (4); riêng (3) sai vì Enumeration nằm ở cuối Giai đoạn 1 trước khi đột nhập.",
       "optionExplanations": [
-        "SAI: Enumeration nằm ở cuối Giai đoạn 1 (thu thập thông tin chi tiết sau Scanning), không liên quan đến Xóa dấu vết.",
-        "SAI: Pilfering chỉ xảy ra ở Giai đoạn 2 sau khi đã đột nhập và nâng quyền thành công.",
-        "SAI: Hai mô hình bổ trợ cho nhau theo cùng một tiến trình từ thu thập thông tin đến xâm nhập, duy trì và xóa dấu vết.",
-        "ĐÚNG: Sự ánh xạ tương ứng 1-1 giữa 8 bước (3 giai đoạn) và 5 giai đoạn phản ánh nhất quán logic của toàn bộ quy trình tấn công mạng."
+        "SAI: Nhận định (3) sai vì Enumeration là bước điểm danh mạng ở Giai đoạn 1, không thuộc Giai đoạn 3.",
+        "SAI: Chứa nhận định (3) sai và bỏ sót nhận định (2) đúng.",
+        "SAI: Chứa nhận định (3) sai vì Enumeration diễn ra trước khi đột nhập chứ không thuộc Giai đoạn 3.",
+        "ĐÚNG: Phản ánh chính xác ánh xạ 3 giai đoạn (8 bước) sang 5 giai đoạn tấn công chuẩn."
       ]
     },
     {
       "id": "c2_q64",
       "level": "expert",
       "tag": "Thực tiễn",
-      "question": "Một tổ chức giáo dục phát hiện một máy chủ thư viện cũ ít được bảo trì đã bị kẻ xấu chiếm quyền, nhưng dữ liệu trên máy chủ đó không hề bị xóa hay mã hóa đòi tiền chuộc; thay vào đó, lưu lượng mạng từ máy chủ này liên tục gửi gói tin dò quét sang hệ thống tài chính nội bộ và phát tán hàng triệu thư rác ra ngoài. Phân tích nào sau đây phản ánh đúng chiến lược của kẻ tấn công?",
+      "question": "Một máy chủ thư viện cũ ít được giám sát bị xâm nhập nhưng dữ liệu không bị xóa hay mã hóa đòi tiền chuộc; thay vào đó, máy chủ này âm thầm gửi lưu lượng dò quét sang phân vùng kế toán nội bộ và phát tán lượng lớn thư rác ra ngoài. Chiến lược nào lý giải ĐÚNG nhất hành vi này?",
       "options": [
-        "Kẻ tấn công mắc lỗi cấu hình nên không thể mã hóa dữ liệu trên máy chủ thư viện",
-        "Kẻ tấn công chủ đích duy trì quyền kiểm soát âm thầm để biến máy chủ bị chiếm thành máy tính ma (Zombie/Botnet) và bàn đạp tấn công sâu hơn vào hệ thống giá trị cao hơn",
-        "Đây là hoạt động kiểm tra hiệu năng định kỳ của bộ phận bảo trì mạng nhà trường",
-        "Kẻ tấn công chỉ đang thực hiện trinh sát thụ động từ bên ngoài vào hệ thống thư viện"
+        "Kẻ tấn công đang thực hiện trinh sát thụ động từ bên ngoài nên chưa thể tác động trực tiếp vào dữ liệu máy chủ",
+        "Mã độc gặp lỗi cấu hình khi triển khai nên không thể hoàn tất quá trình mã hóa ổ cứng để tống tiền tổ chức",
+        "Kẻ tấn công duy trì truy cập ngầm để biến máy chủ thành máy tính ma (Zombie) và bàn đạp tấn công vùng trọng yếu",
+        "Hệ thống đang chạy quy trình kiểm thử tải định kỳ do quản trị viên kích hoạt để đánh giá tường lửa nội bộ"
       ],
-      "correct": 1,
-      "explanation": "Ở giai đoạn Duy trì truy cập, kẻ tấn công không nhất thiết phá hủy máy chủ ít giá trị mà giữ nó hoạt động bình thường để tránh bị chú ý, biến nó thành bot phát tán spam và bàn đạp tấn công vào vùng mạng trọng yếu.",
+      "correct": 2,
+      "explanation": "Giữ máy chủ ít giá trị hoạt động bình thường giúp kẻ tấn công ẩn náu lâu dài, khai thác làm Zombie phát tán spam và làm bàn đạp xâm nhập vùng tài chính.",
       "optionExplanations": [
-        "SAI: Việc không mã hóa dữ liệu là lựa chọn chiến thuật có chủ đích để giữ quyền kiểm soát ngầm, không phải lỗi cấu hình.",
-        "ĐÚNG: Tài liệu nêu rõ kẻ tấn công duy trì truy cập để khai thác tài nguyên (như mạng botnet) và dùng hệ thống đã kiểm soát làm bàn đạp tấn công hệ thống khác.",
-        "SAI: Hoạt động bảo trì hợp pháp không bao giờ phát tán hàng triệu thư rác ra Internet.",
-        "SAI: Máy chủ đã bị chiếm quyền và phát sinh lưu lượng tấn công chủ động sang hệ thống tài chính, vượt xa trinh sát thụ động."
+        "SAI: Trinh sát thụ động không xâm nhập máy chủ và không phát sinh lưu lượng dò quét từ bên trong mạng.",
+        "SAI: Không mã hóa dữ liệu là lựa chọn chiến thuật có chủ đích để tránh bị phát hiện sớm.",
+        "ĐÚNG: Phản ánh đúng mục tiêu giai đoạn Duy trì truy cập: tận dụng tài nguyên làm botnet và làm bàn đạp tấn công tiếp.",
+        "SAI: Hoạt động kiểm thử nội bộ hợp pháp không bao giờ phát tán lượng lớn thư rác ra Internet."
       ]
     },
     {
       "id": "c2_q65",
       "level": "expert",
       "tag": "Kinh tế - Xã hội",
-      "question": "Trong bối cảnh chuyển đổi số mạnh mẽ tại Việt Nam, khi đặt lên bàn cân giữa yêu cầu 'giao diện thân thiện, triển khai nhanh nhiều ứng dụng trên đám mây' và 'đảm bảo an toàn bảo mật, tuân thủ pháp luật', chiến lược quản trị tối ưu nhất cho doanh nghiệp là gì?",
+      "question": "Một tập đoàn đầu tư đồng bộ tường lửa thế hệ mới, băm mật khẩu mạnh và quét lỗ hổng định kỳ, nhưng vẫn thất thoát lớn do nhân sự chuyển tiền theo email giả mạo lãnh đạo, đồng thời chịu áp lực triển khai nhanh ứng dụng đám mây thân thiện. Chiến lược quản trị toàn diện nhất theo Chương 2 là gì?",
       "options": [
-        "Tích hợp bảo mật ngay từ khâu thiết kế và vận hành (phòng thủ nhiều lớp, kiểm thử định kỳ, tuân thủ pháp luật) để bảo vệ đồng thời uy tín, tính sẵn sàng và tốc độ tăng trưởng bền vững",
-        "Ưu tiên tối đa tính tiện lợi, tạm bỏ qua bảo mật cho đến khi xảy ra sự cố nghiêm trọng mới đầu tư khắc phục",
-        "Ngừng hoàn toàn việc chuyển đổi số và quay lại quản lý hồ sơ hoàn toàn bằng sổ sách giấy truyền thống",
-        "Chỉ bảo vệ dữ liệu tài chính mà không cần quan tâm đến danh tiếng hay tính sẵn sàng của dịch vụ khách hàng"
+        "Cắt giảm đầu tư tường lửa và mật mã để chuyển toàn bộ ngân sách sang mua bảo hiểm rủi ro tài chính doanh nghiệp",
+        "Tích hợp bảo mật nhiều lớp từ thiết kế kết hợp quy trình xác thực đa kênh và đào tạo chống Social Engineering",
+        "Ngừng triển khai ứng dụng đám mây và khóa toàn bộ hệ thống thư điện tử để triệt tiêu bề mặt tấn công mạng",
+        "Ưu tiên tối đa trải nghiệm thân thiện người dùng trước, chỉ bổ sung kiểm soát bảo mật khi sự cố xảy ra"
       ],
-      "correct": 0,
-      "explanation": "Phòng ngừa chủ động luôn có chi phí thấp hơn nhiều so với khắc phục khủng hoảng; tích hợp an toàn thông tin vào quá trình phát triển ứng dụng và hạ tầng giúp doanh nghiệp tăng trưởng số bền vững và tuân thủ pháp luật.",
+      "correct": 1,
+      "explanation": "An toàn thông tin đòi hỏi kết hợp đồng bộ Công nghệ (bảo mật từ thiết kế) – Quy trình (xác thực đa kênh) – Con người (nhận thức chống Social Engineering).",
       "optionExplanations": [
-        "ĐÚNG: Cân bằng giữa đổi mới công nghệ và bảo mật nhiều lớp giúp bảo vệ trọn vẹn cả 5 mục tiêu: hạ tầng IT, tài sản trí tuệ, tài chính, dịch vụ sẵn sàng và danh tiếng.",
-        "SAI: Đợi sự cố xảy ra mới khắc phục khiến doanh nghiệp hứng chịu thiệt hại kép về chi phí cơ hội, uy tín và chế tài pháp lý.",
-        "SAI: Từ bỏ chuyển đổi số làm mất hoàn toàn năng lực cạnh tranh trong nền kinh tế số hiện đại.",
-        "SAI: Danh tiếng và dịch vụ sẵn sàng gắn chặt với doanh thu và sự tồn vong của doanh nghiệp, không thể tách rời khỏi dữ liệu tài chính."
+        "SAI: Cắt giảm lớp phòng thủ kỹ thuật nền tảng sẽ mở rộng rủi ro xâm nhập trực tiếp vào hạ tầng.",
+        "ĐÚNG: Cân bằng giữa đổi mới số và phòng thủ chiều sâu cả kỹ thuật, quy trình lẫn nhận thức con người.",
+        "SAI: Đóng băng chuyển đổi số và khóa email làm tê liệt vận hành kinh doanh, mất tính sẵn sàng.",
+        "SAI: Khắc phục thụ động sau sự cố luôn gây thiệt hại lớn hơn nhiều về tài chính, uy tín và pháp lý."
       ]
     }
   ]

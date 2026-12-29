@@ -736,260 +736,260 @@ window.QUIZ_CHAPTERS.push({
       id: "c1_q37",
       level: "hard",
       tag: "Thực tiễn",
-      question: "Một cổng thanh toán trực tuyến vận hành liên tục trong tháng 30 ngày (720 giờ). Trong tháng đó, hệ thống bị gián đoạn tổng cộng 3,6 giờ do sự cố máy chủ và bảo trì khẩn cấp, thời gian còn lại hoạt động bình thường. Tỷ lệ sẵn dùng (Availability) của hệ thống trong tháng là bao nhiêu?",
+      question: "Một cổng thanh toán trực tuyến vận hành liên tục trong chu kỳ 30 ngày (720 giờ), ghi nhận 4 lần gián đoạn với tổng thời gian ngừng để khắc phục là 3,6 giờ (thời gian còn lại phục vụ bình thường). Tỷ lệ sẵn dùng (Availability) và thời gian trung bình sửa chữa (MTTR) của hệ thống trong chu kỳ này lần lượt là bao nhiêu?",
       options: [
-        "99,50%",
-        "99,95%",
-        "95,00%",
-        "99,64%"
+        "Tỷ lệ sẵn dùng A = 99,95% và thời gian sửa chữa trung bình MTTR = 54 phút.",
+        "Tỷ lệ sẵn dùng A = 99,50% và thời gian sửa chữa trung bình MTTR = 90 phút.",
+        "Tỷ lệ sẵn dùng A = 99,50% và thời gian sửa chữa trung bình MTTR = 54 phút.",
+        "Tỷ lệ sẵn dùng A = 99,64% và thời gian sửa chữa trung bình MTTR = 45 phút."
       ],
-      correct: 0,
-      explanation: "Tổng thời gian quan sát là Uptime + Downtime = 720 giờ; Uptime = 720 - 3,6 = 716,4 giờ. Áp dụng công thức A = 716,4 / 720 = 0,995 = 99,50%.",
+      correct: 2,
+      explanation: "Tổng thời gian quan sát là 720 giờ, Downtime = 3,6 giờ nên Uptime = 720 - 3,6 = 716,4 giờ. Tỷ lệ sẵn dùng A = 716,4 / 720 = 0,995 = 99,50%. Với 4 sự cố, thời gian sửa chữa trung bình MTTR = 3,6 giờ / 4 = 0,9 giờ = 54 phút.",
       optionExplanations: [
-        "ĐÚNG: Uptime = 720 - 3,6 = 716,4 giờ. Tỷ lệ sẵn dùng A = 716,4 / 720 = 0,995, tương đương 99,50%.",
-        "SAI: Mức 99,95% chỉ cho phép Downtime tối đa 0,36 giờ (21,6 phút) trong 720 giờ, nhỏ hơn gấp 10 lần so với 3,6 giờ.",
-        "SAI: Mức 95,00% tương ứng với Downtime lên tới 36 giờ (nhầm lẫn dịch dấu thập phân một chữ số).",
-        "SAI: Kết quả 99,64% là sai phép tính do lấy nhầm 100% trừ trực tiếp 0,36% mà không chia cho tổng số giờ 720."
+        "SAI: Mức A = 99,95% chỉ tương ứng tổng Downtime 0,36 giờ (nhỏ hơn 10 lần so với 3,6 giờ), dù giá trị MTTR = 54 phút là đúng.",
+        "SAI: Giá trị A = 99,50% đúng nhưng MTTR = 90 phút (1,5 giờ) là sai vì 3,6 giờ chia cho 4 sự cố bằng 0,9 giờ (54 phút).",
+        "ĐÚNG: A = (720 - 3,6) / 720 = 99,50% và MTTR = (3,6 × 60 phút) / 4 = 216 / 4 = 54 phút.",
+        "SAI: Kết quả A = 99,64% do trừ nhầm trực tiếp 0,36% vào 100%, đồng thời MTTR = 45 phút không khớp với tổng 216 phút chia 4."
       ]
     },
     {
       id: "c1_q38",
       level: "hard",
-      tag: "Kinh tế - Xã hội",
-      question: "Xét hai vụ án thực tế tại Việt Nam nêu trong bài giảng: nạn nhân ở TP.HCM mất hơn 2,1 tỷ đồng do chiêu lừa nâng cấp SIM và nạn nhân ở Đà Nẵng bị đối tượng giả danh công an chiếm đoạt hơn 5 tỷ đồng. Điểm yếu cốt lõi nhất bị kẻ xấu lợi dụng trong cả hai vụ việc này nằm ở đâu?",
+      tag: "Lý thuyết",
+      question: "Xét 4 nhận định sau về mối quan hệ giữa Điểm yếu (Weakness), Lỗ hổng (Vulnerability), Mối đe dọa (Threat) và Nguy cơ (Risk):\n(1) Mọi điểm yếu tồn tại trong mã nguồn đều tự động hình thành Nguy cơ ngay cả khi không có Mối đe dọa nào tiếp cận được hệ thống.\n(2) Lỗ hổng là bất kỳ điểm yếu nào trong hệ thống cho phép mối đe dọa có thể lợi dụng để gây tác hại.\n(3) Trong thực tế quản trị, tổ chức thường kiểm soát Nguy cơ bằng cách giảm thiểu Lỗ hổng thay vì tìm cách triệt tiêu toàn bộ Mối đe dọa.\n(4) Mối đe dọa là xác suất thống kê đo lường thiệt hại tài chính khi một lỗ hổng bảo mật bị tin tặc khai thác.\nTổ hợp nhận định nào là ĐÚNG?",
       options: [
-        "Lỗ hổng phần cứng của thiết bị định tuyến biên tại trụ sở chính ngân hàng.",
-        "Dữ liệu giao dịch ngân hàng bị truyền dưới dạng rõ (cleartext) không mã hóa trên hạ tầng cáp quang biển.",
-        "Yếu tố con người (vùng người dùng): thiếu nhận thức an toàn thông tin, tâm lý dễ bị thao túng và tiết lộ thông tin xác thực/quyền kiểm soát tài khoản.",
-        "Hỏng hóc vật lý trung tâm dữ liệu quốc gia khiến hệ thống xác thực sinh trắc học ngừng hoạt động."
+        "Nhận định (1) và (2).",
+        "Nhận định (2) và (3).",
+        "Nhận định (1) và (4).",
+        "Nhận định (3) và (4)."
       ],
-      correct: 2,
-      explanation: "Các chiêu lừa đảo nâng cấp SIM hay giả danh cơ quan công an đều đánh trực tiếp vào yếu tố con người (social engineering) — mắt xích dễ tổn thương nhất thuộc Vùng người dùng.",
+      correct: 1,
+      explanation: "Nguy cơ (Risk) chỉ hình thành khi có sự hiện diện đồng thời của Mối đe dọa và Lỗ hổng, còn Mối đe dọa (Threat) là hành động có thể gây hư hại đến tài nguyên hệ thống chứ không phải xác suất thống kê. Do đó chỉ (2) và (3) đúng.",
       optionExplanations: [
-        "SAI: Kẻ lừa đảo không xâm nhập thiết bị định tuyến của ngân hàng mà thao túng trực tiếp nạn nhân để chiếm quyền SIM hoặc thông tin tài khoản.",
-        "SAI: Ứng dụng ngân hàng hiện đại đều mã hóa kênh truyền; nguyên nhân mất tiền không đến từ lỗi truyền dữ liệu dạng rõ trên cáp quang.",
-        "ĐÚNG: Cả hai vụ việc minh họa rõ rủi ro từ yếu tố con người trong Vùng người dùng: thiếu cảnh giác và kỹ năng nhận diện thủ đoạn lừa đảo dẫn tới thiệt hại tài chính nghiêm trọng.",
-        "SAI: Không có sự cố hỏng hóc vật lý trung tâm dữ liệu nào trong hai vụ lừa đảo này."
+        "SAI: Nhận định (1) sai vì Nguy cơ không phát sinh nếu thiếu Mối đe dọa có khả năng khai thác điểm yếu.",
+        "ĐÚNG: Cả (2) và (3) đều phản ánh chính xác định nghĩa Lỗ hổng và nguyên tắc kiểm soát Nguy cơ trong tài liệu Chương 1.",
+        "SAI: Cả (1) và (4) đều sai bản chất định nghĩa Nguy cơ và Mối đe dọa.",
+        "SAI: Nhận định (4) sai vì Mối đe dọa là hành động có thể gây hư hại tài nguyên, không phải xác suất thống kê thiệt hại."
       ]
     },
     {
       id: "c1_q39",
       level: "hard",
       tag: "Thực tiễn",
-      question: "Một doanh nghiệp thương mại điện tử bị tấn công mã hóa dữ liệu tống tiền tương tự WannaCry khiến toàn bộ đơn hàng và dữ liệu kế toán bị khóa. Khi khôi phục, đội kỹ thuật phát hiện bản sao lưu cũng bị mã hóa vì đặt chung trên cùng mạng nội bộ với máy chủ chính. Sự cố này phản ánh sự thiếu hụt nghiêm trọng ở yếu tố nào?",
+      question: "Một doanh nghiệp thương mại điện tử đã trang bị tường lửa biên, hệ thống IPS và phần mềm chống mã độc máy trạm nhưng vẫn bị mã độc tống tiền dạng WannaCry mã hóa toàn bộ máy chủ đơn hàng cùng ổ đĩa sao lưu gắn trực tiếp trong mạng LAN. Nhận định nào phản ánh ĐÚNG NHẤT khiếm khuyết cốt lõi trong tình huống này?",
       options: [
-        "Chỉ thiếu hụt về Tính bí mật (Confidentiality) do dữ liệu bị rò rỉ ra báo chí công khai.",
-        "Thiếu hụt kỹ thuật Đảm bảo thông tin (Information Assurance) với sao lưu ngoại vi (offsite backup) tách biệt, dẫn tới phá vỡ Tính sẵn dùng (Availability) của hệ thống.",
-        "Chỉ thiếu hụt về thành phần Phần cứng (Hardware) trong mô hình CBIS do ổ cứng máy chủ có dung lượng nhỏ.",
-        "Thiếu hụt cơ chế cân bằng tải tại vùng WAN khiến khách hàng không truy cập được trang chủ do lưu lượng tăng đột biến."
+        "Thiếu chiến lược Đảm bảo thông tin với sao lưu ngoại vi tách biệt, khiến năng lực khôi phục tính sẵn dùng bị phá vỡ.",
+        "Thiếu cơ chế cân bằng tải lưu lượng tại vùng biên LAN-to-WAN, khiến máy chủ đơn hàng quá tải trước kết nối hợp pháp.",
+        "Thiếu kênh truyền mã hóa VPN trên môi trường công cộng WAN, khiến dữ liệu kế toán bị nghe trộm dưới dạng văn bản rõ.",
+        "Thiếu giải pháp xác thực sinh trắc học cho quản trị viên hệ thống, khiến tài khoản quản trị bị dò vét cạn qua Internet."
       ],
-      correct: 1,
-      explanation: "Information Assurance yêu cầu dự phòng ngoại vi/tách biệt (offsite backup) để dữ liệu vẫn khôi phục được khi hệ thống chính gặp thảm họa hoặc bị ransomware mã hóa toàn mạng nội bộ.",
+      correct: 0,
+      explanation: "Đặt bản sao lưu trực tiếp trên cùng mạng LAN khiến nó bị mã hóa cùng máy chủ chính khi ransomware bùng phát. Điều này cho thấy sự thiếu hụt ở lĩnh vực Đảm bảo thông tin (Information Assurance) với kỹ thuật sao lưu ngoại vi tách biệt (offsite backup), làm sụp đổ Tính sẵn dùng (Availability).",
       optionExplanations: [
-        "SAI: Trong kịch bản ransomware khóa dữ liệu tại chỗ, tác động trực tiếp nhất là mất khả năng sử dụng hệ thống và dữ liệu (Availability), không nhất thiết là rò rỉ ra báo chí.",
-        "ĐÚNG: Đặt bản sao lưu chung mạng nội bộ khiến nó bị mã hóa theo hệ thống chính, cho thấy thiếu chiến lược Information Assurance (offsite backup tách biệt) và gây mất Tính sẵn dùng nghiêm trọng.",
-        "SAI: Nguyên nhân mất khả năng khôi phục là kiến trúc sao lưu không tách biệt và lỗ hổng chống mã độc, không phải do dung lượng ổ cứng nhỏ.",
-        "SAI: Hệ thống gián đoạn vì dữ liệu bị mã hóa bởi ransomware, không phải vì quá tải lưu lượng hợp pháp cần cân bằng tải."
+        "ĐÚNG: Information Assurance nhấn mạnh bảo toàn dữ liệu trước sự cố phá hoại bằng dự phòng tách biệt/ngoại vi; thiếu yếu tố này làm mất khả năng khôi phục và phá vỡ Tính sẵn dùng.",
+        "SAI: Hệ thống bị gián đoạn do dữ liệu bị ransomware mã hóa, không phải do quá tải lưu lượng hợp pháp cần cân bằng tải.",
+        "SAI: Kịch bản đề cập tấn công mã hóa dữ liệu tống tiền trong mạng nội bộ, không phải sự cố nghe lén dữ liệu dạng rõ trên vùng WAN.",
+        "SAI: Dù xác thực mạnh là cần thiết, nguyên nhân trực tiếp khiến doanh nghiệp không thể khôi phục sau khi bị mã hóa là thiếu sao lưu ngoại vi tách biệt."
       ]
     },
     {
       id: "c1_q40",
       level: "hard",
       tag: "Lý thuyết",
-      question: "Giả sử kẻ xâm nhập truy cập trái phép vào cơ sở dữ liệu một bệnh viện và bí mật sửa đổi nhóm máu cùng kết quả dị ứng thuốc trong hồ sơ bệnh án điện tử, nhưng không làm sập hệ thống và không phát tán thông tin ra bên ngoài. Thuộc tính nào trong tam giác CIA bị xâm phạm trực tiếp và nguy hiểm nhất trong tình huống này?",
+      question: "Kẻ xâm nhập truy cập trái phép vào cơ sở dữ liệu một bệnh viện để âm thầm sửa đổi nhóm máu và tiền sử dị ứng thuốc trong hồ sơ bệnh án điện tử, nhưng không làm gián đoạn hệ thống và không phát tán dữ liệu ra bên ngoài. Phát biểu nào sau đây là SAI khi phân tích sự cố theo tam giác CIA?",
       options: [
-        "Tính sẵn dùng (Availability), vì bác sĩ không thể mở được phần mềm quản lý bệnh án.",
-        "Tính không thể chối bỏ (Non-repudiation), vì bệnh viện không biết máy tính nào đang hoạt động.",
-        "Chỉ xâm phạm chính sách vật lý, vì không có dữ liệu nào bị công khai lên mạng Internet.",
-        "Tính toàn vẹn (Integrity), vì dữ liệu y tế đã bị thay đổi trái phép làm mất tính chính xác và hợp lệ, đe dọa trực tiếp tính mạng bệnh nhân."
+        "Tính toàn vẹn bị xâm phạm nghiêm trọng do dữ liệu y tế đã mất đi tính chính xác và tính hợp lệ.",
+        "Tính bí mật vẫn bị xâm phạm vì đối tượng không có thẩm quyền đã truy nhập trái phép vào hồ sơ.",
+        "Hậu quả của vi phạm tính toàn vẹn trong ngữ cảnh y tế có thể đe dọa trực tiếp tính mạng bệnh nhân.",
+        "Tính sẵn dùng bị đánh sập trực tiếp do bác sĩ không còn truy xuất được phần mềm bệnh án điện tử."
       ],
       correct: 3,
-      explanation: "Mặc dù hệ thống vẫn chạy bình thường (Availability còn) và dữ liệu chưa phát tán công khai, việc sửa đổi trái phép hồ sơ đã phá hủy hoàn toàn Tính toàn vẹn (accuracy & validity).",
+      explanation: "Trong sự cố này, kẻ tấn công không làm gián đoạn dịch vụ nên Tính sẵn dùng (Availability) không bị đánh sập; ngược lại Tính toàn vẹn bị phá vỡ nghiêm trọng và Tính bí mật cũng bị vi phạm do hành vi truy nhập trái phép.",
       optionExplanations: [
-        "SAI: Đề bài nêu rõ hệ thống không bị sập, bác sĩ vẫn truy nhập được hồ sơ nên Tính sẵn dùng chưa bị đánh sập.",
-        "SAI: Vấn đề cốt lõi và nguy hiểm nhất ở đây là dữ liệu bị làm sai lệch chứ không đơn thuần là tính không thể chối bỏ.",
-        "SAI: Xâm nhập trái phép vào cơ sở dữ liệu và sửa đổi dữ liệu là vi phạm nghiêm trọng an toàn thông tin (cả tính bí mật khi truy nhập trái phép và đặc biệt là tính toàn vẹn).",
-        "ĐÚNG: Sửa đổi trái phép dữ liệu làm mất tính chính xác và hợp lệ là vi phạm điển hình đối với Tính toàn vẹn (Integrity), gây hậu quả đặc biệt nghiêm trọng trong y tế."
+        "SAI: Phát biểu này đúng với bản chất sự cố vì sửa đổi trái phép hồ sơ làm dữ liệu mất tính chính xác (accuracy) và hợp lệ (validity).",
+        "SAI: Phát biểu này đúng vì chỉ riêng hành vi truy nhập trái phép vào dữ liệu nhạy cảm của người không có thẩm quyền đã vi phạm Tính bí mật.",
+        "SAI: Phát biểu này đúng vì sai lệch nhóm máu và thông tin dị ứng thuốc có thể dẫn tới chỉ định điều trị nguy hiểm cho bệnh nhân.",
+        "ĐÚNG: Đây là phát biểu SAI vì đề bài nêu rõ hệ thống không bị gián đoạn, bác sĩ vẫn truy xuất được phần mềm nên Tính sẵn dùng chưa bị đánh sập."
       ]
     },
     {
       id: "c1_q41",
       level: "hard",
       tag: "Lý thuyết",
-      question: "Một nhân viên kinh doanh sắp nghỉ việc tại công ty chứng khoán đã cắm USB cá nhân vào máy tính làm việc để sao chép toàn bộ danh sách khách hàng VIP mang sang đối thủ. Để ngăn chặn triệt để kịch bản này theo Chương 1, tổ chức cần kết hợp đồng bộ các biện pháp thuộc những mức chính sách nào?",
+      question: "Để ngăn nhân viên sắp nghỉ việc sao chép danh sách khách hàng VIP ra USB cá nhân, một công ty chứng khoán triển khai đồng thời ba biện pháp:\n(I) Ban hành quy định phân loại dữ liệu và quy trình thu hồi quyền khi nhân sự nghỉ việc;\n(II) Khóa cổng USB trên máy trạm bằng phần mềm quản trị và thiết lập phân quyền truy xuất CSDL;\n(III) Kiểm soát mang thiết bị lưu trữ cá nhân ra vào khu vực làm việc.\nBa biện pháp (I), (II), (III) lần lượt thuộc các mức chính sách ATTT nào?",
       options: [
-        "Mức tổ chức (quy định bảo mật, phân loại dữ liệu, quy trình thu hồi quyền khi nghỉ việc), Mức vật lý (kiểm soát thiết bị ngoại vi/môi trường làm việc) và Mức logic (khóa cổng USB, điều khiển truy cập, giám sát sao chép dữ liệu).",
-        "Chỉ cần Mức logic bằng cách cài đặt tường lửa mạng biên ở vùng LAN-to-WAN.",
-        "Chỉ cần Mức vật lý bằng cách lắp đặt khóa cửa từ tại sảnh lễ tân và tăng cường nhân viên bảo vệ cổng.",
-        "Chỉ cần ký thỏa thuận miệng với nhân viên và yêu cầu đổi mật khẩu đăng nhập hàng tuần."
+        "(I) Mức tổ chức; (II) Mức vật lý; (III) Mức logic.",
+        "(I) Mức tổ chức; (II) Mức logic; (III) Mức vật lý.",
+        "(I) Mức logic; (II) Mức tổ chức; (III) Mức vật lý.",
+        "(I) Mức vật lý; (II) Mức logic; (III) Mức tổ chức."
       ],
-      correct: 0,
-      explanation: "Sự cố xuất phát từ Vùng người dùng và Vùng máy trạm đòi hỏi áp dụng đồng bộ cả 3 trụ cột chính sách ATTT: Tổ chức, Vật lý và Logic.",
+      correct: 1,
+      explanation: "Chính sách ATTT gồm 3 mức: Tổ chức (quy định, phân loại, quy trình nhân sự), Logic (cấu hình phần mềm, phân quyền, khóa cổng bằng công cụ kỹ thuật) và Vật lý (kiểm soát thiết bị và ra vào khu vực làm việc).",
       optionExplanations: [
-        "ĐÚNG: Sự kết hợp đầy đủ 3 trụ cột (Organisational, Physical, Logical) giúp kiểm soát từ quy trình nhân sự, thiết bị vật lý đến chặn kỹ thuật cổng USB và phân quyền truy cập.",
-        "SAI: Tường lửa biên LAN-to-WAN kiểm soát lưu lượng mạng ra Internet, hoàn toàn không chặn được hành vi sao chép trực tiếp qua cổng USB trên máy trạm nội bộ.",
-        "SAI: Nhân viên hợp pháp vẫn có quyền vào văn phòng nên kiểm soát cửa sảnh không ngăn được việc chép dữ liệu tại máy trạm.",
-        "SAI: Thỏa thuận miệng thiếu tính ràng buộc pháp lý, còn đổi mật khẩu không ngăn được chính người sở hữu tài khoản sao chép dữ liệu."
+        "SAI: Hoán đổi sai giữa (II) khóa cổng USB/phân quyền bằng phần mềm (mức logic) và (III) kiểm soát mang thiết bị ra vào khu vực (mức vật lý).",
+        "ĐÚNG: (I) quy định và quy trình nhân sự thuộc Mức tổ chức; (II) khóa cổng phần mềm và phân quyền thuộc Mức logic; (III) kiểm soát ra vào thiết bị tại khu vực làm việc thuộc Mức vật lý.",
+        "SAI: Ban hành quy định phân loại dữ liệu và quy trình thu hồi quyền là chính sách Mức tổ chức, không phải Mức logic.",
+        "SAI: Đảo ngược hoàn toàn giữa chính sách Mức vật lý và Mức tổ chức."
       ]
     },
     {
       id: "c1_q42",
       level: "hard",
       tag: "Lý thuyết",
-      question: "Một kiểm toán viên làm việc từ xa tại quán cà phê sử dụng Wi-Fi công cộng để đăng nhập bằng mật khẩu đơn giản vào hệ thống nội bộ không mã hóa đường truyền nhằm gửi báo cáo tài chính mật. Tình huống này kích hoạt đồng thời các nguy cơ của hai vùng hạ tầng nào và giải pháp khắc phục chuẩn là gì?",
+      question: "Một kiểm toán viên dùng Wi-Fi công cộng tại quán cà phê để đăng nhập cổng nội bộ công ty bằng mật khẩu đơn giản và gửi báo cáo tài chính mật không mã hóa. Chuỗi rủi ro phát sinh (nghe trộm dữ liệu dạng rõ, nguy cơ vét cạn mật khẩu đăng nhập và rò rỉ do vi phạm phân loại dữ liệu) thuộc trực tiếp hai vùng hạ tầng nào trong mô hình 7 vùng?",
       options: [
-        "Vùng máy trạm và Vùng hệ thống/ứng dụng; khắc phục bằng cách mua máy tính xách tay cấu hình cao hơn.",
-        "Vùng WAN (môi trường công cộng mở, dữ liệu dạng rõ dễ bị nghe trộm) và Vùng truy nhập từ xa (tấn công đăng nhập, đánh cắp thông tin bí mật từ xa, vi phạm phân loại dữ liệu); khắc phục bằng kênh mã hóa VPN, xác thực mạnh và tuân thủ quy định phân loại dữ liệu.",
-        "Vùng mạng LAN và Vùng LAN-to-WAN; khắc phục bằng cách thay đổi dây cáp mạng tại trụ sở chính của doanh nghiệp.",
-        "Chỉ riêng Vùng người dùng; khắc phục bằng cách cấm toàn bộ nhân viên sử dụng máy tính xách tay trong công việc."
+        "Vùng mạng LAN (LAN) và Vùng biên LAN-to-WAN.",
+        "Vùng máy trạm (Workstation) và Vùng mạng LAN.",
+        "Vùng biên LAN-to-WAN và Vùng hệ thống/ứng dụng.",
+        "Vùng mạng WAN (WAN) và Vùng truy nhập từ xa."
       ],
-      correct: 1,
-      explanation: "Truyền dữ liệu qua Wi-Fi công cộng Internet nằm trên Vùng WAN (dễ bị nghe trộm cleartext), đồng thời thao tác kết nối vào hệ thống công ty từ ngoài văn phòng nằm ở Vùng truy nhập từ xa.",
+      correct: 3,
+      explanation: "Môi trường Internet/Wi-Fi công cộng mở với dữ liệu dạng rõ (cleartext) dễ bị nghe trộm là đặc trưng của Vùng WAN; còn rủi ro tấn công vét cạn đăng nhập từ xa và vi phạm tiêu chuẩn phân loại dữ liệu thuộc Vùng truy nhập từ xa (Remote Access).",
       optionExplanations: [
-        "SAI: Nâng cấp cấu hình máy tính xách tay không giải quyết được vấn đề nghe lén trên mạng công cộng hay mật khẩu yếu.",
-        "ĐÚNG: Kịch bản này hội tụ đúng rủi ro của Vùng WAN và Vùng truy nhập từ xa; giải pháp chuẩn là mã hóa kênh truyền qua VPN, áp dụng xác thực mạnh và tuân thủ chuẩn phân loại dữ liệu.",
-        "SAI: Quán cà phê nằm ngoài mạng LAN vật lý của công ty nên thay dây cáp tại trụ sở chính không có tác dụng.",
-        "SAI: Dù có yếu tố ý thức người dùng, bản chất kỹ thuật của nguy cơ trải rộng trên Vùng WAN và Vùng truy nhập từ xa; cấm hoàn toàn laptop sẽ phá vỡ tính hữu dụng (Usability)."
+        "SAI: Quán cà phê nằm ngoài mạng nội bộ công ty, không thuộc phạm vi Vùng mạng LAN hay thiết bị biên LAN-to-WAN.",
+        "SAI: Vùng máy trạm và Vùng mạng LAN gắn với thiết bị và mạng cục bộ tại văn phòng, không phản ánh môi trường công cộng mở và kết nối từ xa.",
+        "SAI: Vùng LAN-to-WAN liên quan rà quét cổng trên router/firewall, còn Vùng hệ thống/ứng dụng gắn với trung tâm dữ liệu và máy chủ lõi.",
+        "ĐÚNG: Kịch bản kích hoạt trực tiếp nguy cơ nghe trộm cleartext trên Vùng WAN và nguy cơ vét cạn đăng nhập, vi phạm phân loại dữ liệu tại Vùng truy nhập từ xa."
       ]
     },
     {
       id: "c1_q43",
       level: "hard",
-      tag: "Kinh tế - Xã hội",
-      question: "Khi đánh giá tổn thất từ các sự cố lớn như vụ tấn công hai sân bay Nội Bài – Tân Sơn Nhất (2016) hoặc vụ lộ dữ liệu 500 triệu khách hàng của Hotel Marriott (2018), nhận định nào sau đây phản ánh đúng nhất tác động kinh tế - xã hội toàn diện?",
+      tag: "Lý thuyết",
+      question: "Trong mô hình 7 vùng cơ sở hạ tầng CNTT của Chương 1, cặp ghép giữa 'Vùng hạ tầng' và 'Nguy cơ đặc trưng' nào sau đây là KHÔNG CHÍNH XÁC?",
       options: [
-        "Thiệt hại chỉ giới hạn ở chi phí mua mới vài máy chủ bị nhiễm mã độc và hoàn toàn kết thúc ngay sau khi khôi phục hệ thống.",
-        "Chỉ có doanh nghiệp cung cấp dịch vụ chịu tổn thất tài chính, còn khách hàng và xã hội không bị ảnh hưởng lâu dài.",
-        "Ngoài chi phí khắc phục kỹ thuật và gián đoạn vận hành tức thời, sự cố còn gây thiệt hại gián tiếp rất lớn về uy tín thương hiệu, mất niềm tin khách hàng, rủi ro lừa đảo thứ cấp từ dữ liệu cá nhân bị đánh cắp và ảnh hưởng đến an ninh – trật tự xã hội.",
-        "Các sự cố lộ dữ liệu giúp doanh nghiệp được truyền thông nhắc tên nhiều hơn nên không gây tác động tiêu cực đến năng lực cạnh tranh."
+        "Vùng LAN: Truy nhập trái phép mạng LAN vật lý, giả mạo trong mạng không dây WLAN và sai chuẩn cấu hình máy chủ.",
+        "Vùng LAN-to-WAN: Thăm dò rà quét cổng dịch vụ, lỗ hổng bộ định tuyến/tường lửa và tải tệp không rõ nguồn gốc.",
+        "Vùng WAN: Truy nhập trái phép tủ cáp phòng máy, lỗ hổng môi trường ảo hóa đám mây và quản lý máy chủ sẵn dùng cao.",
+        "Vùng truy nhập từ xa: Tấn công vét cạn đăng nhập, tấn công điều khiển truy cập và rò rỉ dữ liệu do sai phân loại."
       ],
       correct: 2,
-      explanation: "Thiệt hại của sự cố ATTT giống như 'tảng băng chìm': phần nổi là chi phí sửa chữa và gián đoạn, phần chìm khổng lồ là uy tín, kiện tụng, phạt pháp lý và nguy cơ dữ liệu cá nhân bị tội phạm khai thác lâu dài.",
+      explanation: "Truy nhập trái phép trung tâm dữ liệu/phòng máy/tủ cáp, an ninh môi trường ảo hóa đám mây và quản lý máy chủ yêu cầu tính sẵn dùng cao là các nguy cơ đặc trưng của Vùng hệ thống/ứng dụng (Systems/Applications), không phải Vùng WAN.",
       optionExplanations: [
-        "SAI: Chi phí mua sắm phần cứng thường chỉ chiếm một tỷ lệ rất nhỏ so với tổng tổn thất do đình trệ kinh doanh, mất uy tín và xử lý hậu quả pháp lý.",
-        "SAI: Hàng trăm nghìn đến hàng trăm triệu khách hàng bị lộ dữ liệu cá nhân sẽ đối mặt lâu dài với nguy cơ lừa đảo tài chính, đánh cắp danh tính.",
-        "ĐÚNG: Phân tích toàn diện cho thấy tổn thất bao gồm cả trực tiếp (đình trệ hàng trăm chuyến bay, chi phí khắc phục) và gián tiếp (uy tín, niềm tin, rủi ro thứ cấp cho công dân và an ninh xã hội).",
-        "SAI: Tai tiếng do mất an toàn dữ liệu làm suy giảm nghiêm trọng uy tín và khiến khách hàng rời bỏ sang đối thủ cạnh tranh."
+        "SAI: Cặp ghép này hoàn toàn chính xác theo danh mục nguy cơ của Vùng mạng LAN trong tài liệu.",
+        "SAI: Cặp ghép này hoàn toàn chính xác vì router, firewall và rà quét cổng biên thuộc Vùng LAN-to-WAN.",
+        "ĐÚNG: Cặp ghép này KHÔNG CHÍNH XÁC vì cả ba nguy cơ nêu trên thuộc Vùng hệ thống/ứng dụng, còn Vùng WAN gắn với cleartext, nghe trộm, DoS/DDoS và email mã độc.",
+        "SAI: Cặp ghép này hoàn toàn chính xác theo danh mục nguy cơ của Vùng truy nhập từ xa (Remote Access)."
       ]
     },
     {
       id: "c1_q44",
       level: "hard",
       tag: "Lý thuyết",
-      question: "Một doanh nghiệp vận hành máy chủ web có lỗi bảo mật chưa được vá trên hệ điều hành (1). Kẻ tấn công bên ngoài liên tục rà quét cổng dịch vụ qua vùng LAN-to-WAN (2) để tìm cách chiếm quyền điều khiển máy chủ (3). Khả năng hệ thống bị chiếm quyền gây rò rỉ dữ liệu khách hàng là rất cao (4). Việc ánh xạ đúng 4 thành tố theo thứ tự khái niệm ATTT là gì?",
+      question: "Khi đánh giá an toàn cho một máy chủ web doanh nghiệp, nhóm kiểm thử ghi nhận ba yếu tố: (1) lỗi chưa được vá trên hệ điều hành máy chủ; (2) hành vi rà quét cổng dịch vụ và gửi mã khai thác trái phép từ Internet qua vùng LAN-to-WAN; (3) tiềm năng máy chủ bị chiếm quyền gây lộ cơ sở dữ liệu khách hàng. Thứ tự ánh xạ chuẩn cho (1), (2), (3) theo thuật ngữ ATTT là gì?",
       options: [
-        "(1) Mối đe dọa; (2) Điểm yếu; (3) Chính sách; (4) Tính toàn vẹn.",
-        "(1) Nguy cơ; (2) Lỗ hổng; (3) Mối đe dọa; (4) Đảm bảo thông tin.",
-        "(1) Tính sẵn dùng; (2) Nguy cơ; (3) Điểm yếu; (4) Mối đe dọa.",
-        "(1) Điểm yếu/Lỗ hổng (Weakness/Vulnerability); (2) và (3) Mối đe dọa (Threat); (4) Nguy cơ (Risk)."
+        "(1) Điểm yếu/Lỗ hổng; (2) Mối đe dọa; (3) Nguy cơ.",
+        "(1) Mối đe dọa; (2) Điểm yếu/Lỗ hổng; (3) Nguy cơ.",
+        "(1) Điểm yếu/Lỗ hổng; (2) Nguy cơ; (3) Mối đe dọa.",
+        "(1) Nguy cơ; (2) Mối đe dọa; (3) Điểm yếu/Lỗ hổng."
       ],
-      correct: 3,
-      explanation: "Lỗi hệ điều hành chưa vá là điểm yếu/lỗ hổng; hành vi rà quét và ý đồ chiếm quyền của kẻ tấn công là mối đe dọa; tiềm năng khai thác thành công gây lộ dữ liệu chính là nguy cơ (Risk).",
+      correct: 0,
+      explanation: "Lỗi hệ điều hành chưa vá là Điểm yếu/Lỗ hổng (Weakness/Vulnerability); hành vi rà quét và khai thác trái phép là Mối đe dọa (Threat); tiềm năng khai thác thành công gây rò rỉ dữ liệu là Nguy cơ (Risk).",
       optionExplanations: [
-        "SAI: Lỗi bảo mật trên hệ điều hành là điểm yếu/lỗ hổng, không phải mối đe dọa; hành vi rà quét là mối đe dọa chứ không phải điểm yếu.",
-        "SAI: Đảo lộn hoàn toàn định nghĩa giữa Nguy cơ (Risk) và Lỗ hổng (Vulnerability).",
-        "SAI: Lỗi chưa vá không phải tính sẵn dùng và hành vi rà quét không phải nguy cơ độc lập.",
-        "ĐÚNG: Chuỗi ánh xạ hoàn toàn khớp với định nghĩa chuẩn: (1) Weakness/Vulnerability, (2)-(3) Threat và (4) Risk."
+        "ĐÚNG: Ánh xạ khớp hoàn toàn với định nghĩa chuẩn trong Chương 1: (1) Weakness/Vulnerability, (2) Threat và (3) Risk.",
+        "SAI: Đảo lộn giữa Mối đe dọa (hành động gây hại) và Điểm yếu/Lỗ hổng (khiếm khuyết tồn tại trong hệ thống).",
+        "SAI: Hành vi rà quét cổng là Mối đe dọa chứ không phải Nguy cơ, còn tiềm năng lộ dữ liệu mới là Nguy cơ.",
+        "SAI: Lỗi chưa vá là Điểm yếu/Lỗ hổng chứ không phải Nguy cơ độc lập."
       ]
     },
     {
       id: "c1_q45",
       level: "hard",
       tag: "Kinh tế - Xã hội",
-      question: "Khi các đô thị chuyển dịch mạnh mẽ sang mô hình Thành phố thông minh (Smart City), Cộng đồng thông minh và Ngôi nhà thông minh (Smart Home) dựa trên IoT/IoE, tại sao rủi ro mất an toàn thông tin lại gia tăng nhanh chóng và tác động trực tiếp đến đời sống dân sinh?",
+      question: "Phân tích hai vụ án thực tế tại Việt Nam nêu trong bài giảng (chiêu lừa nâng cấp SIM gây thiệt hại hơn 2,1 tỷ đồng tại TP.HCM và vụ giả danh công an chiếm đoạt hơn 5 tỷ đồng tại Đà Nẵng), điểm chung bản chất nhất về mặt cấu trúc hạ tầng ATTT bị kẻ xấu lợi dụng là gì?",
       options: [
-        "Vì hàng loạt thiết bị đời sống, giao thông, y tế, năng lượng được kết nối mạng liên tục làm mở rộng mạnh bề mặt tấn công; sự cố số có thể chuyển hóa thành mất an toàn vật lý, gián đoạn dịch vụ thiết yếu và xâm phạm quyền riêng tư cư dân.",
-        "Vì các thiết bị IoT trong ngôi nhà thông minh không bao giờ sử dụng mạng không dây và chỉ chạy trên máy chủ trung tâm quốc gia.",
-        "Vì người dân sống trong thành phố thông minh không còn sử dụng tài khoản ngân hàng hay dữ liệu cá nhân trực tuyến.",
-        "Vì mô hình Smart City chỉ kết nối đèn chiếu sáng công cộng nên hoàn toàn không liên quan đến dữ liệu cá nhân hay hạ tầng trọng yếu."
+        "Kẻ tấn công khai thác lỗi cấu hình tường lửa ở Vùng LAN-to-WAN nhằm vượt qua lớp kiểm soát truy cập mạng lõi ngân hàng.",
+        "Kẻ tấn công khai thác điểm yếu tại Vùng người dùng bằng thao túng tâm lý để chiếm quyền kiểm soát xác thực và tài khoản.",
+        "Kẻ tấn công nghe lén dữ liệu văn bản rõ trên Vùng WAN do ứng dụng ngân hàng không mã hóa kênh truyền giao dịch trực tuyến.",
+        "Kẻ tấn công cài mã độc vào Vùng hệ thống/ứng dụng tại trung tâm dữ liệu nhà mạng để vô hiệu hóa cơ sở dữ liệu thuê bao."
       ],
-      correct: 0,
-      explanation: "IoT/IoE đưa kết nối mạng vào tận sinh hoạt gia đình và hạ tầng đô thị (y tế từ xa, giám sát an ninh, năng lượng, nông nghiệp tự động), khiến tấn công mạng có thể gây hậu quả thực thể ngay ngoài đời sống.",
+      correct: 1,
+      explanation: "Cả thủ đoạn lừa nâng cấp SIM lẫn giả danh công an đều không cần phá vỡ tường lửa hay trung tâm dữ liệu mà đánh trực tiếp vào yếu tố con người (Vùng người dùng) thông qua thao túng tâm lý để chiếm quyền SIM/xác thực.",
       optionExplanations: [
-        "ĐÚNG: Sự kết nối dày đặc của thiết bị cảm biến, y tế, năng lượng, camera và giao thông mở rộng diện tích tấn công, kéo theo nguy cơ gián đoạn dân sinh và xâm phạm đời tư.",
-        "SAI: Phần lớn thiết bị IoT trong Smart Home/Smart City kết nối qua mạng không dây (Wi-Fi, mạng cảm biến không dây, di động), đây chính là nguồn phát sinh nhiều rủi ro.",
-        "SAI: Ngược lại, trong thành phố thông minh, giao dịch số và dữ liệu cá nhân của công dân được tạo ra và trao đổi với mật độ dày đặc hơn nhiều.",
-        "SAI: Bài giảng minh họa IoT bao trùm từ y tế từ xa (telemedicine), quản lý tòa nhà, năng lượng, an ninh giám sát đến ngôi nhà thông minh."
+        "SAI: Kẻ lừa đảo không tấn công kỹ thuật vào tường lửa biên của ngân hàng mà lừa trực tiếp nạn nhân cung cấp thông tin hoặc chuyển tiền.",
+        "ĐÚNG: Cả hai vụ án minh họa rõ mắt xích dễ tổn thương nhất thuộc Vùng người dùng: thiếu nhận thức ATTT và bị thao túng tâm lý dẫn tới mất quyền kiểm soát xác thực.",
+        "SAI: Kênh giao dịch của ứng dụng ngân hàng hiện đại đều được mã hóa, nguyên nhân mất tiền không đến từ nghe lén cleartext trên vùng WAN.",
+        "SAI: Không có hành vi xâm nhập trung tâm dữ liệu nhà mạng trong hai vụ lừa đảo này; kẻ xấu lợi dụng chính nạn nhân để chiếm quyền SIM/tài khoản."
       ]
     },
     {
       id: "c1_q46",
       level: "hard",
       tag: "Lý thuyết",
-      question: "Trong sơ đồ phòng vệ nhiều lớp áp dụng cho hệ thống điều khiển công nghiệp (DCS/SCADA) ở cuối Chương 1, ba nhóm lớp bảo vệ chính từ ngoài vào trong là gì?",
+      question: "So sánh hai sơ đồ Phòng vệ nhiều lớp (Defense in Depth) trong Chương 1 gồm sơ đồ 7 lớp tổng quát và sơ đồ 3 cụm lớp bảo vệ hệ thống điều khiển công nghiệp (DCS/SCADA). Nhận định nào sau đây mô tả ĐÚNG cấu trúc từ ngoài vào trong của cả hai sơ đồ?",
       options: [
-        "Bảo mật trình duyệt → Bảo mật email → Bảo mật mạng xã hội.",
-        "An ninh nhà máy (Plant Security: vật lý, chính sách & BCM/DR) → An ninh mạng (Network Security: phân vùng DMZ, Firewall, VPN) → Toàn vẹn hệ thống (System Integrity: tăng cứng hệ thống, quản lý tài khoản, vá lỗi, chống mã độc & whitelisting).",
-        "Sao lưu băng từ → Quản lý nhân sự kinh doanh → Quảng bá sản phẩm trên nền tảng số.",
-        "Xác thực vân tay khách hàng → Mã hóa hóa đơn điện tử → Lưu trữ trên thiết bị USB cá nhân."
+        "Sơ đồ 7 lớp đi từ Chính sách/Nhận thức qua Vật lý, Biên, Mạng nội bộ, Host, Ứng dụng tới Dữ liệu; DCS/SCADA gồm Plant, Network Security và System Integrity.",
+        "Sơ đồ 7 lớp đi từ Vật lý qua Chính sách, Biên, Mạng nội bộ, Host, Ứng dụng tới Dữ liệu; DCS/SCADA gồm Network Security, Plant Security và System Integrity.",
+        "Sơ đồ 7 lớp đi từ Biên mạng qua Vật lý, Chính sách, Mạng nội bộ, Ứng dụng, Host tới Dữ liệu; DCS/SCADA gồm System Integrity, Network Security, Plant Security.",
+        "Sơ đồ 7 lớp đi từ Chính sách/Nhận thức qua Biên, Vật lý, Host, Mạng nội bộ, Dữ liệu tới Ứng dụng; DCS/SCADA gồm Plant Security, System Integrity, Network Security."
       ],
-      correct: 1,
-      explanation: "Slide cuối Chương 1 minh họa kiến trúc Defense in Depth bảo vệ lõi DCS/SCADA qua 3 cụm lớp: Plant Security, Network Security và System Integrity.",
+      correct: 0,
+      explanation: "Sơ đồ 7 lớp chuẩn xếp từ ngoài vào tâm Dữ liệu là Policies/Procedures/Awareness → Physical → Perimeter → Internal Network → Host → Application → Data. Sơ đồ DCS/SCADA gồm 3 cụm từ ngoài vào lõi: Plant Security → Network Security → System Integrity.",
       optionExplanations: [
-        "SAI: Đây là các ứng dụng văn phòng/cá nhân, không phải kiến trúc bảo vệ hệ thống điều khiển công nghiệp DCS/SCADA.",
-        "ĐÚNG: Sơ đồ bảo vệ DCS/SCADA trong bài giảng phân chia đúng 3 cụm lớp này nhằm ngăn chặn tấn công từ bên ngoài xuyên qua nhiều tầng trước khi chạm tới lõi điều khiển.",
-        "SAI: Quản lý nhân sự kinh doanh và quảng bá sản phẩm không nằm trong các lớp phòng vệ kỹ thuật của DCS/SCADA.",
-        "SAI: Hóa đơn điện tử và USB cá nhân không phải mô hình bảo vệ hạ tầng điều khiển công nghiệp; USB thậm chí còn là nguồn lây mã độc nguy hiểm."
+        "ĐÚNG: Cả thứ tự 7 lớp bảo vệ dữ liệu lõi lẫn thứ tự 3 cụm lớp bảo vệ hệ thống điều khiển công nghiệp DCS/SCADA đều khớp hoàn toàn với bài giảng.",
+        "SAI: Đảo sai vị trí giữa Chính sách với Vật lý ở sơ đồ 7 lớp và đảo sai giữa Plant Security với Network Security ở sơ đồ DCS/SCADA.",
+        "SAI: Đặt Biên mạng ra ngoài Vật lý/Chính sách và đặt System Integrity ở lớp ngoài cùng của DCS/SCADA là ngược hoàn toàn với kiến trúc chuẩn.",
+        "SAI: Đặt Dữ liệu ở ngoài Ứng dụng là sai vì Dữ liệu luôn là tài sản lõi ở tâm trong cùng, đồng thời đảo sai thứ tự hai lớp trong của DCS/SCADA."
       ]
     },
     {
       id: "c1_q47",
       level: "hard",
       tag: "Thực tiễn",
-      question: "Một sàn thương mại điện tử cam kết mức độ sẵn dùng (Availability) đạt 99,9% trong một năm không nhuận (8.760 giờ). Giả sử mỗi giờ hệ thống ngừng hoạt động gây tổn thất doanh thu trung bình 250 triệu đồng. Thời gian ngừng dịch vụ tối đa cho phép trong năm và mức tổn thất doanh thu tối đa tương ứng là bao nhiêu?",
+      question: "Một sàn thương mại điện tử hoạt động liên tục trong một năm không nhuận (8.760 giờ), mỗi giờ ngừng dịch vụ gây thiệt hại doanh thu trung bình 250 triệu đồng. Nếu doanh nghiệp nâng cam kết SLA từ mức sẵn dùng 99,9% lên 99,99%, thời gian ngừng tối đa giảm được và mức chênh lệch trần tổn thất doanh thu tránh được mỗi năm là bao nhiêu?",
       options: [
-        "Tối đa 87,6 giờ/năm và tổn thất tối đa 21,9 tỷ đồng.",
-        "Tối đa 0,876 giờ/năm và tổn thất tối đa 219 triệu đồng.",
-        "Tối đa 8,76 giờ/năm (khoảng 8 giờ 45 phút) và tổn thất tối đa 2,19 tỷ đồng.",
-        "Tối đa 4,38 giờ/năm và tổn thất tối đa 1,095 tỷ đồng."
+        "Giảm 8,760 giờ ngừng tối đa và tránh được trần tổn thất 2,190 tỷ đồng.",
+        "Giảm 0,876 giờ ngừng tối đa và tránh được trần tổn thất 0,219 tỷ đồng.",
+        "Giảm 7,884 giờ ngừng tối đa và tránh được trần tổn thất 1,971 tỷ đồng.",
+        "Giảm 4,380 giờ ngừng tối đa và tránh được trần tổn thất 1,095 tỷ đồng."
       ],
       correct: 2,
-      explanation: "Với A = 99,9%, tỷ lệ Downtime tối đa là 1 - 0,999 = 0,001 (0,1%). Downtime tối đa = 8.760 × 0,001 = 8,76 giờ; thiệt hại tối đa = 8,76 × 250 triệu = 2.190 triệu đồng = 2,19 tỷ đồng.",
+      explanation: "Ở mức 99,9%, Downtime tối đa = 8.760 × 0,1% = 8,76 giờ (tổn thất tối đa 2,19 tỷ). Ở mức 99,99%, Downtime tối đa = 8.760 × 0,01% = 0,876 giờ (tổn thất tối đa 0,219 tỷ). Phần chênh lệch giảm được là 8,76 - 0,876 = 7,884 giờ, tương ứng 2,19 - 0,219 = 1,971 tỷ đồng.",
       optionExplanations: [
-        "SAI: 87,6 giờ tương ứng mức sẵn dùng chỉ 99,0% (sai lệch một bậc thập phân), dẫn đến tính nhầm thiệt hại gấp 10 lần.",
-        "SAI: 0,876 giờ (~52,5 phút) tương ứng với mức cam kết cao hơn là 99,99% (bốn số chín), không phải 99,9%.",
-        "ĐÚNG: Downtime tối đa = 8.760 × 0,1% = 8,76 giờ (8 giờ 45 phút 36 giây); thiệt hại doanh thu tương ứng = 8,76 × 250 triệu = 2,19 tỷ đồng.",
-        "SAI: 4,38 giờ tương ứng mức sẵn dùng 99,95%, không khớp với giả thiết 99,9%."
+        "SAI: 8,760 giờ và 2,190 tỷ đồng là tổng trần Downtime và tổn thất ở mức SLA 99,9%, chưa trừ đi phần Downtime vẫn còn cho phép ở mức 99,99%.",
+        "SAI: 0,876 giờ và 0,219 tỷ đồng là trần Downtime và tổn thất còn lại ở mức SLA 99,99%, không phải phần chênh lệch giảm được.",
+        "ĐÚNG: Chênh lệch Downtime tối đa = 8,760 - 0,876 = 7,884 giờ; chênh lệch trần tổn thất doanh thu = 7,884 × 250 triệu = 1,971 tỷ đồng.",
+        "SAI: 4,380 giờ và 1,095 tỷ đồng tương ứng mức giảm một nửa (từ 99,9% lên 99,95%), không phải từ 99,9% lên 99,99%."
       ]
     },
     {
       id: "c1_q48",
       level: "hard",
       tag: "Lý thuyết",
-      question: "Một ngân hàng chi hàng chục tỷ đồng mua tường lửa thế hệ mới, hệ thống IPS và giải pháp mã hóa hiện đại, nhưng lại không xây dựng quy trình quản lý rủi ro, không rà soát theo chu trình PDCA và không đào tạo nhận thức cho nhân viên. Theo mô hình 4 thành phần của ATTT, hệ quả tất yếu nhất là gì?",
+      question: "Trong quá trình vận hành Hệ thống quản lý an toàn thông tin (ISMS) theo chu trình PDCA, một doanh nghiệp thực hiện bốn nhóm công việc:\n(1) Thiết lập tài liệu chính sách, phạm vi và mục tiêu ISMS;\n(2) Triển khai biện pháp kiểm soát và vận hành ISMS hàng ngày;\n(3) Duy trì, khắc phục sai lệch và cải tiến hiệu lực ISMS;\n(4) Giám sát vận hành và rà soát đánh giá định kỳ ISMS.\nThứ tự tương ứng với bốn bước Plan → Do → Check → Act là gì?",
       options: [
-        "Hệ thống vẫn đạt an toàn tuyệt đối vì công nghệ mạng và mã hóa đã thay thế hoàn toàn yếu tố con người.",
-        "Các thiết bị tường lửa và IPS sẽ tự động soạn thảo chính sách tổ chức và đào tạo nhân viên.",
-        "Ngân hàng sẽ giảm được 100% nguy cơ từ cả 7 vùng hạ tầng CNTT mà không cần kiểm tra định kỳ.",
-        "Xuất hiện lỗ hổng lớn ở khâu Quản lý ATTT và Vùng người dùng; kẻ tấn công vẫn có thể vượt qua lớp phòng vệ công nghệ bằng lừa đảo, sai sót cấu hình hoặc lạm dụng nội bộ."
+        "(1) → (2) → (3) → (4)",
+        "(1) → (4) → (2) → (3)",
+        "(2) → (1) → (4) → (3)",
+        "(1) → (2) → (4) → (3)"
       ],
       correct: 3,
-      explanation: "Công nghệ đơn lẻ không thể đảm bảo an toàn; 4 thành phần của ATTT phải hoạt động đồng bộ, trong đó Quản lý ATTT (quản lý rủi ro, chuẩn, chính sách, đào tạo) giữ vai trò điều phối.",
+      explanation: "Theo sơ đồ PDCA của ISMS trong bài giảng: Plan là thiết lập tài liệu ISMS (1); Do là triển khai và vận hành (2); Check là giám sát và rà soát (4); Act là duy trì và cải tiến hiệu lực (3).",
       optionExplanations: [
-        "SAI: Không tồn tại hệ thống an toàn tuyệt đối và công nghệ không thể tự bù đắp hoàn toàn cho sai sót của con người.",
-        "SAI: Thiết bị kỹ thuật không thể thay thế ban lãnh đạo xây dựng chính sách tổ chức hay đào tạo ý thức cho nhân sự.",
-        "SAI: Thiếu kiểm tra (Check) và cải tiến (Act) trong PDCA sẽ khiến cấu hình lỗi thời và rủi ro tích tụ theo thời gian.",
-        "ĐÚNG: Bỏ qua Quản lý ATTT tạo ra mắt xích yếu chí mạng ở Vùng người dùng và quy trình vận hành, làm suy giảm hiệu lực của cả khoản đầu tư công nghệ tốn kém."
+        "SAI: Đảo ngược thứ tự giữa bước Check (giám sát, rà soát) và bước Act (duy trì, cải tiến hiệu lực).",
+        "SAI: Đặt giám sát rà soát (4) trước khi triển khai vận hành (2) là sai quy trình vòng lặp PDCA.",
+        "SAI: Đặt triển khai vận hành (2) trước khi lập kế hoạch thiết lập tài liệu ISMS (1) là sai thứ tự chuẩn.",
+        "ĐÚNG: Thứ tự chuẩn của chu trình PDCA là Plan (1) → Do (2) → Check (4) → Act (3)."
       ]
     },
     {
       id: "c1_q49",
       level: "hard",
       tag: "Kinh tế - Xã hội",
-      question: "Khi các ngân hàng số tại Việt Nam áp dụng xác thực sinh trắc học khuôn mặt kết hợp mã OTP cho các giao dịch chuyển tiền giá trị lớn, giải pháp này thể hiện nguyên tắc nào trong Chương 1?",
+      question: "Các ngân hàng số tại Việt Nam áp dụng cơ chế xác thực phân tầng: giao dịch giá trị nhỏ dùng mã PIN hoặc OTP, còn giao dịch vượt ngưỡng giá trị lớn bắt buộc đối chiếu sinh trắc học khuôn mặt kết hợp OTP. Thiết kế này thể hiện trực tiếp nguyên tắc nào của Chương 1?",
       options: [
-        "Nguyên tắc cân bằng giữa An toàn (Security), Tính hữu dụng (Usability) và Chi phí (Cost) kết hợp xác thực mạnh: tăng lớp bảo vệ ở giao dịch rủi ro cao nhưng vẫn giữ sự thuận tiện cho giao dịch giá trị nhỏ.",
-        "Nguyên tắc đóng kín hoàn toàn hệ thống để đạt trạng thái an toàn tuyệt đối bất chấp trải nghiệm khách hàng.",
-        "Nguyên tắc loại bỏ hoàn toàn vai trò của an ninh mạng và chính sách tổ chức để chỉ dùng duy nhất sinh trắc học.",
-        "Nguyên tắc ưu tiên giảm chi phí đầu tư về mức tối thiểu bằng cách chuyển toàn bộ rủi ro lừa đảo sang phía khách hàng."
+        "Cân bằng giữa An toàn, Tính hữu dụng và Chi phí bằng cách tăng cường xác thực mạnh cho giao dịch rủi ro cao.",
+        "Thay thế vai trò của an ninh mạng và quản trị rủi ro bằng cơ chế xác thực sinh trắc học tại thiết bị đầu cuối.",
+        "Đóng kín kênh giao dịch điện tử để hệ thống thông tin ngân hàng đạt tới trạng thái an toàn tuyệt đối trước tin tặc.",
+        "Chuyển dịch nghĩa vụ bảo vệ tài sản số từ vùng hệ thống/ứng dụng ngân hàng sang trách nhiệm pháp lý của khách hàng."
       ],
       correct: 0,
-      explanation: "Phân tầng mức xác thực theo giá trị giao dịch giúp nâng cao rõ rệt mức độ an toàn chống chiếm đoạt tài sản lớn mà không gây phiền hà quá mức cho các giao dịch mua sắm nhỏ hàng ngày.",
+      explanation: "Áp dụng xác thực sinh trắc học mạnh cho giao dịch giá trị lớn trong khi vẫn giữ sự nhanh gọn cho giao dịch nhỏ minh họa rõ nguyên lý cân bằng tam giác Security – Usability – Cost.",
       optionExplanations: [
-        "ĐÚNG: Đây là minh họa thực tiễn điển hình cho việc áp dụng xác thực mạnh sinh trắc học một cách hợp lý theo tam giác cân bằng Security – Usability – Cost.",
-        "SAI: Ngân hàng số vẫn mở phục vụ 24/7 cho hàng chục triệu khách hàng, không hề đóng kín hệ thống.",
-        "SAI: Sinh trắc học chỉ là một lớp trong kiến trúc phòng vệ nhiều lớp, vẫn phải kết hợp chặt với an ninh mạng, mã hóa và quản trị rủi ro.",
-        "SAI: Triển khai hạ tầng đối chiếu sinh trắc học đòi hỏi chi phí đầu tư đáng kể với mục tiêu bảo vệ tài sản và quyền lợi của khách hàng."
+        "ĐÚNG: Phân tầng xác thực giúp nâng cao an toàn chống chiếm đoạt khoản tiền lớn mà không gây phiền hà quá mức cho các giao dịch nhỏ hàng ngày, thể hiện đúng tam giác Usability – Cost – Security.",
+        "SAI: Xác thực sinh trắc học chỉ là một lớp bảo vệ, không thể thay thế các lớp an ninh mạng, mã hóa và quản trị rủi ro.",
+        "SAI: Ngân hàng số vẫn phục vụ mở 24/7 và không tồn tại hệ thống thông tin an toàn tuyệt đối.",
+        "SAI: Việc đầu tư hạ tầng đối chiếu sinh trắc học nhằm tăng bảo vệ cho khách hàng và ngân hàng, không phải để né tránh trách nhiệm."
       ]
     },
 
@@ -998,120 +998,120 @@ window.QUIZ_CHAPTERS.push({
       id: "c1_q50",
       level: "expert",
       tag: "Kinh tế - Xã hội",
-      question: "Từ số liệu thiệt hại tội phạm mạng khoảng 883 triệu USD (~0,24% GDP Việt Nam) và 1.000 tỷ USD/năm (~1,18% GDP toàn cầu), nhận định chiến lược nào sau đây đúng nhất đối với doanh nghiệp và quốc gia trong kỷ nguyên chuyển đổi số?",
+      question: "Xét 4 nhận định sau về tác động kinh tế - xã hội và số liệu thực tiễn ATTT trong Chương 1:\n(1) Theo thống kê NCSC (2023), thiệt hại do tội phạm mạng ước tính khoảng 0,24% GDP Việt Nam (~883 triệu USD) và 1,18% GDP toàn cầu (~1.000 tỷ USD/năm).\n(2) Tổn thất của các sự cố lớn như vụ tấn công sân bay Nội Bài – Tân Sơn Nhất (2016) hay Marriott (2018) bao gồm cả thiệt hại gián tiếp về uy tín, niềm tin số và rủi ro lừa đảo thứ cấp.\n(3) Do tỷ lệ thiệt hại trên GDP của Việt Nam (0,24%) thấp hơn mức trung bình toàn cầu (1,18%), các doanh nghiệp vừa và nhỏ chưa cần ưu tiên đầu tư tuân thủ bảo mật.\n(4) Đầu tư bài bản cho ATTT là đầu tư chiến lược nhằm bảo vệ năng lực cạnh tranh, tính liên tục chuỗi cung ứng và thành quả tăng trưởng kinh tế số.\nTổ hợp nhận định nào là ĐÚNG?",
       options: [
-        "Chi phí cho an toàn thông tin chỉ là khoản chi tiêu hành chính thụ động nên cần cắt giảm tối đa để tăng lợi nhuận ngắn hạn.",
-        "Đầu tư bài bản vào an toàn thông tin là khoản đầu tư chiến lược giúp bảo vệ năng lực cạnh tranh, duy trì chuỗi cung ứng liên tục, củng cố niềm tin số và bảo vệ thành quả tăng trưởng kinh tế quốc gia.",
-        "Các nước đang phát triển có tỷ lệ thiệt hại trên GDP thấp hơn mức trung bình toàn cầu nên chưa cần ưu tiên hoàn thiện hành lang pháp lý và hạ tầng ATTT.",
-        "Chỉ các doanh nghiệp công nghệ lớn mới cần quan tâm đến ATTT, còn doanh nghiệp vừa và nhỏ không nằm trong tầm ngắm của tội phạm mạng."
+        "Nhận định (1), (2) và (3).",
+        "Nhận định (1), (2) và (4).",
+        "Nhận định (1), (3) và (4).",
+        "Nhận định (2), (3) và (4)."
       ],
       correct: 1,
-      explanation: "Trong kinh tế số, mọi hoạt động sản xuất, tài chính, thương mại và hành chính công đều dựa trên HTTT; do đó ATTT là điều kiện tiên quyết bảo vệ năng lực cạnh tranh và tăng trưởng bền vững.",
+      explanation: "Nhận định (1), (2) và (4) đều đúng với số liệu NCSC (2023) và bản chất chiến lược của ATTT; nhận định (3) sai vì mức 883 triệu USD đã rất lớn và doanh nghiệp vừa và nhỏ thường là mục tiêu dễ tổn thương nhất.",
       optionExplanations: [
-        "SAI: Cắt giảm đầu tư ATTT để tối ưu lợi nhuận ngắn hạn sẽ phơi bày doanh nghiệp trước rủi ro gián đoạn và tổn thất tài chính gấp nhiều lần chi phí phòng ngừa.",
-        "ĐÚNG: ATTT trực tiếp bảo vệ tài sản trí tuệ, niềm tin thị trường, tính liên tục của dịch vụ và ổn định kinh tế vĩ mô, nên phải được nhìn nhận là đầu tư chiến lược.",
-        "SAI: Tỷ lệ 0,24% GDP (~883 triệu USD) đã là con số tổn thất rất lớn và có xu hướng tăng nhanh cùng tốc độ chuyển đổi số nếu thiếu đầu tư và khung pháp lý kịp thời.",
-        "SAI: Doanh nghiệp vừa và nhỏ thường có phòng vệ yếu hơn và thường là mục tiêu dễ bị tấn công ransomware hoặc bị lợi dụng làm bàn đạp tấn công chuỗi cung ứng."
+        "SAI: Nhận định (3) sai vì doanh nghiệp vừa và nhỏ thường có phòng vệ yếu hơn và dễ bị tấn công ransomware hoặc bị lợi dụng làm bàn đạp chuỗi cung ứng.",
+        "ĐÚNG: Cả ba nhận định (1), (2) và (4) đều chính xác về số liệu thống kê, tác động đa chiều của sự cố và vai trò đầu tư chiến lược của ATTT.",
+        "SAI: Bao gồm nhận định (3) sai và bỏ sót nhận định (2) đúng về tổn thất gián tiếp của các sự cố lớn.",
+        "SAI: Bao gồm nhận định (3) sai và bỏ sót nhận định (1) đúng về số liệu NCSC (2023)."
       ]
     },
     {
       id: "c1_q51",
       level: "expert",
       tag: "Lý thuyết",
-      question: "Đánh giá tính đúng đắn của nhận định sau: 'Nếu một tổ chức áp dụng thành công mô hình Phòng vệ nhiều lớp (Defense in Depth) cùng hệ thống quản lý ISMS theo chu trình PDCA, tổ chức đó có thể triệt tiêu hoàn toàn mọi Mối đe dọa (Threat) và đưa Nguy cơ (Risk) về đúng bằng 0'.",
+      question: "Khi đánh giá hiệu lực của mô hình Phòng vệ nhiều lớp (Defense in Depth) kết hợp Hệ thống quản lý ATTT (ISMS) vận hành theo chu trình PDCA, nhận định nào sau đây là SAI về mặt nguyên lý?",
       options: [
-        "Đúng hoàn toàn, vì chu trình PDCA khi lặp lại đủ nhiều lần sẽ loại bỏ vĩnh viễn mọi tin tặc và thiên tai.",
-        "Đúng một phần, vì Defense in Depth không giảm được rủi ro nhưng ISMS có thể triệt tiêu hết mọi mối đe dọa.",
-        "Sai hoàn toàn, vì tổ chức không thể triệt tiêu mọi mối đe dọa khách quan và không tồn tại hệ thống thông tin an toàn tuyệt đối; mục tiêu của Defense in Depth và PDCA là giảm thiểu lỗ hổng và kiểm soát nguy cơ xuống mức chấp nhận được.",
-        "Sai, vì mô hình Defense in Depth và chu trình PDCA chỉ áp dụng cho hệ thống mạng nội bộ không kết nối Internet."
+        "Phòng vệ nhiều lớp bố trí nhiều tầng kiểm soát bổ trợ để khi một lớp bị vượt qua, các lớp kế tiếp vẫn ngăn chặn tấn công.",
+        "Chu trình PDCA giúp tổ chức giám sát, rà soát định kỳ và cải tiến liên tục hiệu lực kiểm soát trước rủi ro mới phát sinh.",
+        "Triển khai đồng bộ Defense in Depth và PDCA sẽ triệt tiêu mọi mối đe dọa khách quan bên ngoài và đưa nguy cơ về mức bằng 0.",
+        "Quản trị an toàn thông tin luôn hướng tới giảm thiểu lỗ hổng và đưa nguy cơ về ngưỡng chấp nhận được phù hợp với chi phí."
       ],
       correct: 2,
-      explanation: "Đây là câu hỏi kiểm tra tư duy bản chất: Threat (tin tặc, mã độc mới, thiên tai...) luôn tồn tại khách quan, nên Risk không bao giờ bằng 0 tuyệt đối mà chỉ được quản trị và giảm thiểu liên tục.",
+      explanation: "Chương 1 khẳng định rõ không thể triệt tiêu hết các mối đe dọa khách quan (tin tặc, mã độc mới, thiên tai) và không tồn tại hệ thống an toàn tuyệt đối; do đó nguy cơ không thể về bằng 0.",
       optionExplanations: [
-        "SAI: Không một hệ thống quản lý nào có thể xóa sổ hoàn toàn tin tặc toàn cầu hay ngăn chặn tuyệt đối thiên tai xảy ra.",
-        "SAI: Nhận định này sai cả hai vế: Defense in Depth giúp giảm mạnh rủi ro, còn ISMS không thể triệt tiêu mọi mối đe dọa.",
-        "ĐÚNG: Giáo trình khẳng định rõ hai chân lý nền tảng: không thể triệt tiêu hết các mối đe dọa và không tồn tại HTTT an toàn tuyệt đối; mọi mô hình phòng vệ và quản trị đều nhằm giảm lỗ hổng và đưa rủi ro về ngưỡng chấp nhận được.",
-        "SAI: Defense in Depth và PDCA được thiết kế đặc biệt hiệu quả cho các hệ thống mở, kết nối đa vùng hạ tầng bao gồm cả WAN và đám mây."
+        "SAI: Nhận định này đúng với nguyên tắc cốt lõi của Phòng vệ nhiều lớp (một lớp đơn lẻ không đủ đảm bảo an toàn).",
+        "SAI: Nhận định này đúng với chức năng của bước Check và Act trong vòng lặp cải tiến liên tục PDCA.",
+        "ĐÚNG: Đây là nhận định SAI vì tổ chức không thể triệt tiêu hết mối đe dọa khách quan và không tồn tại trạng thái nguy cơ bằng 0 tuyệt đối.",
+        "SAI: Nhận định này đúng vì mục tiêu thực tế của quản trị ATTT là giảm thiểu lỗ hổng và kiểm soát nguy cơ ở ngưỡng chấp nhận được."
       ]
     },
     {
       id: "c1_q52",
       level: "expert",
-      tag: "Lý thuyết",
-      question: "Một tập đoàn bán lẻ chuyển hệ thống quản trị khách hàng lên môi trường điện toán đám mây kết hợp làm việc từ xa (hybrid work). Khảo sát phát hiện 3 lỗ hổng đồng thời: (a) nhân viên tải dữ liệu nhạy cảm về máy cá nhân không theo tiêu chuẩn phân loại, (b) máy chủ ảo đám mây chưa áp dụng chuẩn cấu hình an toàn, và (c) dữ liệu truyền qua mạng công cộng không mã hóa. Kiến trúc khắc phục nào thể hiện đúng tinh thần Phòng vệ nhiều lớp (Defense in Depth) toàn diện nhất?",
+      tag: "Thực tiễn",
+      question: "Một tập đoàn bán lẻ vận hành hệ thống CRM trên đám mây kết hợp làm việc từ xa (hybrid work) phát hiện đồng thời 3 lỗ hổng: (a) nhân viên tải dữ liệu nhạy cảm về máy cá nhân sai chuẩn phân loại; (b) máy chủ ảo đám mây chưa chuẩn hóa cấu hình an toàn; (c) dữ liệu truyền qua mạng công cộng ở dạng rõ. Kiến trúc khắc phục nào thể hiện đúng nhất Phòng vệ nhiều lớp (Defense in Depth) đồng thời đảm bảo tính hữu dụng (Usability)?",
       options: [
-        "Chỉ mua thêm một thiết bị tường lửa đắt tiền đặt tại văn phòng chính để chặn toàn bộ lưu lượng truy cập từ xa.",
-        "Chỉ tổ chức một buổi tập huấn cho nhân viên và giữ nguyên cấu hình máy chủ ảo đám mây để tiết kiệm chi phí.",
-        "Đưa toàn bộ dữ liệu khách hàng trở lại lưu trữ trên một máy tính đơn lẻ không kết nối mạng tại phòng kế toán.",
-        "Triển khai đồng bộ đa lớp: ban hành chính sách phân loại dữ liệu và đào tạo (Policies/Awareness), mã hóa kênh truyền VPN cho vùng WAN và xác thực mạnh vùng Remote Access (Perimeter/Network), chuẩn hóa cấu hình và tăng cứng máy chủ ảo đám mây (Host/System), kết hợp mã hóa và kiểm soát truy cập ở lớp Ứng dụng và Dữ liệu."
+        "Đưa toàn bộ dữ liệu CRM về một máy chủ vật lý nội bộ ngắt kết nối Internet, đồng thời dừng toàn bộ cơ chế làm việc từ xa trên đám mây.",
+        "Nâng cấp tường lửa biên thế hệ mới tại trụ sở chính để kiểm soát vùng LAN-to-WAN và giữ nguyên cấu hình máy chủ ảo nhằm tránh gián đoạn.",
+        "Tổ chức tập huấn nhận thức phân loại dữ liệu cho nhân sự kết hợp yêu cầu đổi mật khẩu đăng nhập hàng tháng để tối ưu chi phí triển khai.",
+        "Kết hợp chính sách phân loại dữ liệu, đường hầm VPN kèm xác thực mạnh cho kết nối từ xa, chuẩn hóa cấu hình máy chủ ảo và phân quyền dữ liệu."
       ],
       correct: 3,
-      explanation: "Ba lỗ hổng trải dài trên Vùng người dùng, Vùng truy nhập từ xa, Vùng WAN và Vùng hệ thống/ứng dụng đòi hỏi giải pháp đa lớp đồng bộ từ Chính sách → Mạng → Máy chủ → Ứng dụng → Dữ liệu.",
+      explanation: "Ba lỗ hổng trải dài trên Vùng người dùng, Vùng truy nhập từ xa, Vùng WAN và Vùng hệ thống/ứng dụng nên đòi hỏi kiểm soát đa lớp đồng bộ từ Chính sách → Mạng/Biên → Máy chủ → Ứng dụng/Dữ liệu mà vẫn duy trì hybrid work.",
       optionExplanations: [
-        "SAI: Tường lửa tại văn phòng chính không bảo vệ được kết nối trực tiếp giữa nhân viên làm việc từ xa với máy chủ đám mây và làm mất tính hữu dụng.",
-        "SAI: Chỉ tập huấn mà bỏ mặc cấu hình máy chủ đám mây và kênh truyền cleartext vi phạm nguyên tắc 'một lớp phòng vệ đơn lẻ không đảm bảo an toàn'.",
-        "SAI: Cô lập hoàn toàn lên một máy đơn lẻ phá hủy mô hình kinh doanh đa chi nhánh và tính hữu dụng (Usability) của hệ thống.",
-        "ĐÚNG: Giải pháp bao phủ chính xác cả 3 nhóm lỗ hổng theo đúng kiến trúc đa lớp của Defense in Depth và cân bằng với nhu cầu vận hành hybrid work."
+        "SAI: Cô lập dữ liệu lên máy chủ không kết nối Internet phá vỡ hoàn toàn mô hình vận hành đa chi nhánh và Tính hữu dụng (Usability).",
+        "SAI: Tường lửa tại trụ sở chính không bảo vệ kết nối trực tiếp từ nhân viên làm việc từ xa tới máy chủ đám mây và bỏ mặc lỗ hổng cấu hình máy chủ ảo.",
+        "SAI: Tập huấn và đổi mật khẩu không xử lý được lỗ hổng truyền dữ liệu dạng rõ trên vùng WAN và cấu hình không an toàn của máy chủ ảo.",
+        "ĐÚNG: Giải pháp phủ đúng cả 3 nhóm lỗ hổng theo kiến trúc đa lớp của Defense in Depth, vừa bảo vệ dữ liệu lõi vừa duy trì hiệu quả hybrid work."
       ]
     },
     {
       id: "c1_q53",
       level: "expert",
-      tag: "Kinh tế - Xã hội",
-      question: "Liên hệ giữa các vụ lộ dữ liệu hàng loạt (411.000 thông tin hành khách hàng không, 5,4 triệu khách hàng bán lẻ tại Việt Nam, 500 triệu khách hàng Marriott) với yêu cầu tuân thủ pháp luật và phát triển kinh tế số, phân tích nào sau đây sâu sắc và chính xác nhất?",
+      tag: "Thực tiễn",
+      question: "Một hệ thống ngân hàng trực tuyến có thời gian trung bình giữa các sự cố MTBF = 199 giờ và thời gian sửa chữa trung bình MTTR = 1 giờ. Biết tỷ lệ sẵn dùng lý thuyết được xác định theo công thức A = MTBF / (MTBF + MTTR). Nếu cam kết SLA yêu cầu mức sẵn dùng tối thiểu 99,9% trong một năm 8.760 giờ, đánh giá nào sau đây là CHÍNH XÁC?",
       options: [
-        "Rò rỉ dữ liệu cá nhân không chỉ là sự cố kỹ thuật làm mất Tính bí mật mà còn làm xói mòn 'niềm tin số' của công dân, kéo theo trách nhiệm pháp lý ngày càng nghiêm khắc và có thể kìm hãm tốc độ chuyển đổi số của toàn ngành.",
-        "Khi dữ liệu cá nhân đã bị lộ với quy mô lớn, người tiêu dùng sẽ quen dần nên uy tín doanh nghiệp không bị suy giảm theo thời gian.",
-        "Pháp luật về bảo mật thông tin chỉ đặt trách nhiệm lên cơ quan nhà nước, còn doanh nghiệp thương mại không chịu nghĩa vụ bảo vệ dữ liệu khách hàng.",
-        "Để tránh vi phạm pháp luật bảo vệ dữ liệu cá nhân, giải pháp tốt nhất là ngừng cung cấp mọi dịch vụ trực tuyến và quay về giao dịch giấy tờ truyền thống."
+        "Hệ thống đạt A = 99,50% với khoảng 43,8 giờ ngừng mỗi năm, không đáp ứng cam kết SLA 99,9% (tối đa 8,76 giờ/năm).",
+        "Hệ thống đạt A = 99,95% với khoảng 4,38 giờ ngừng mỗi năm, đáp ứng vượt mức cam kết SLA 99,9% (tối đa 8,76 giờ/năm).",
+        "Hệ thống đạt A = 99,50% với khoảng 8,76 giờ ngừng mỗi năm, vừa đủ đáp ứng cam kết SLA 99,9% trong năm tiêu chuẩn.",
+        "Hệ thống đạt A = 99,90% với khoảng 8,76 giờ ngừng mỗi năm, vừa đủ đáp ứng cam kết SLA 99,9% mà chưa cần nâng cấp."
       ],
       correct: 0,
-      explanation: "Niềm tin số (digital trust) là nền tảng của thương mại điện tử và dịch vụ công trực tuyến; bảo vệ dữ liệu cá nhân vừa là yêu cầu kỹ thuật (Confidentiality), vừa là nghĩa vụ pháp lý và điều kiện phát triển kinh tế số.",
+      explanation: "Tỷ lệ sẵn dùng A = 199 / (199 + 1) = 199 / 200 = 0,995 = 99,50%. Tỷ lệ ngừng hoạt động là 0,5%, tương ứng 8.760 × 0,005 = 43,8 giờ/năm, vượt xa trần 8,76 giờ/năm của SLA 99,9%.",
       optionExplanations: [
-        "ĐÚNG: Phân tích kết nối chặt chẽ ba chiều kỹ thuật (mất Confidentiality), pháp lý (tuân thủ quy định bảo vệ dữ liệu) và kinh tế - xã hội (niềm tin số và tốc độ chuyển đổi số).",
-        "SAI: Thực tế thị trường cho thấy các vụ lộ dữ liệu lớn làm khách hàng mất niềm tin, chuyển sang đối thủ và dẫn tới nhiều án phạt hành chính, bồi thường dân sự nặng nề.",
-        "SAI: Mọi tổ chức, doanh nghiệp thu thập và xử lý dữ liệu khách hàng đều phải tuân thủ nghiêm ngặt pháp luật về an toàn thông tin và bảo vệ dữ liệu cá nhân.",
-        "SAI: Quay về giao dịch giấy tờ là giải pháp cực đoan làm mất hoàn toàn tính hữu dụng và năng lực cạnh tranh trong nền kinh tế số."
+        "ĐÚNG: A = 199 / 200 = 99,50%; tổng Downtime dự kiến = 8.760 × 0,5% = 43,8 giờ/năm, không đạt ngưỡng 99,9% (chỉ cho phép tối đa 8,76 giờ/năm).",
+        "SAI: Tính nhầm A = 99,95% (lệch một chữ số thập phân), dẫn tới kết luận sai là hệ thống đạt SLA.",
+        "SAI: Dù tính đúng A = 99,50%, mức Downtime 8,76 giờ/năm là của SLA 99,9% chứ không phải của mức 99,50% (43,8 giờ/năm).",
+        "SAI: Tỷ số 199 / 200 bằng 99,50%, không phải 99,90% (muốn đạt 99,90% với MTTR = 1 giờ thì MTBF phải đạt 999 giờ)."
       ]
     },
     {
       id: "c1_q54",
       level: "expert",
       tag: "Lý thuyết",
-      question: "Xét mô hình Hệ thống thông tin dựa trên máy tính (CBIS) gồm 5 thành phần và mô hình quản trị ISMS (PDCA). Nếu một tổ chức bảo vệ rất tốt Phần cứng, Phần mềm, Cơ sở dữ liệu và Mạng nhưng lại xem nhẹ thành phần thứ 5 là Các thủ tục/quy trình (Procedures) và cơ chế Phản hồi (Feedback), rủi ro hệ thống sẽ bộc phát theo cơ chế nào?",
+      question: "Xét mô hình Hệ thống thông tin dựa trên máy tính (CBIS) gồm 5 thành phần kết hợp vòng Phản hồi (Feedback) và chu trình PDCA. Nếu một tổ chức đầu tư mạnh vào 4 thành phần kỹ thuật (Hardware, Software, Databases, Networks) nhưng xem nhẹ thành phần Procedures (thủ tục/quy trình) và cơ chế Feedback, rủi ro hệ thống sẽ phát sinh theo cơ chế nào?",
       options: [
-        "Không có rủi ro nào bộc phát vì 4 thành phần kỹ thuật đã tự động vận hành chính xác mà không cần quy trình kết hợp.",
-        "Các thành phần kỹ thuật bị vận hành rời rạc, thiếu chuẩn cấu hình và quy trình ứng phó thống nhất; khi môi trường và mối đe dọa thay đổi, hệ thống không có vòng phản hồi (Feedback/Check-Act) để phát hiện sai lệch và cải tiến kịp thời.",
-        "Chỉ phát sinh rủi ro mất điện vật lý tại trung tâm dữ liệu, còn mọi hoạt động bảo mật logic vẫn duy trì hiệu quả tối đa.",
-        "Dữ liệu tự động bị nén sai định dạng do phần cứng không thể hoạt động khi thiếu văn bản thủ tục."
+        "Các lớp kỹ thuật vẫn tự đồng bộ cấu hình an toàn, rủi ro phát sinh chủ yếu giới hạn ở nguy cơ gián đoạn nguồn điện vật lý.",
+        "Dữ liệu trong cơ sở dữ liệu tự hỏng định dạng lưu trữ do phần cứng máy chủ không thực thi được truy xuất khi thiếu quy trình.",
+        "Các thành phần kỹ thuật vận hành rời rạc thiếu chuẩn chung, đồng thời hệ thống mất vòng kiểm tra và cải tiến khi rủi ro đổi mới.",
+        "Tính bí mật trên đường truyền WAN vẫn bảo toàn tối đa, nhưng năng lực tính toán của bộ vi xử lý máy chủ sẽ suy giảm dần."
       ],
-      correct: 1,
-      explanation: "Procedures là chất kết dính kết hợp Hardware, Software, Databases và Networks tạo ra kết quả mong muốn; còn Feedback (tương ứng Check-Act trong PDCA) giúp hệ thống thích ứng trước rủi ro mới.",
+      correct: 2,
+      explanation: "Procedures là thành phần gắn kết Hardware, Software, Databases và Networks vận hành nhất quán; còn Feedback (tương ứng Check–Act trong PDCA) giúp phát hiện sai lệch và thích ứng trước mối đe dọa mới.",
       optionExplanations: [
-        "SAI: Phần cứng, phần mềm và mạng không thể tự phối hợp an toàn nếu thiếu quy trình cấu hình, phân quyền, sao lưu và xử lý sự cố (Procedures).",
-        "ĐÚNG: Thiếu Procedures làm đứt gãy sự phối hợp giữa các thành phần kỹ thuật, còn thiếu Feedback khiến hệ thống 'mù' trước sai lệch vận hành và không thể tự cải tiến theo vòng PDCA.",
-        "SAI: Rủi ro phát sinh rộng khắp từ cấu hình sai máy chủ LAN, quản lý tài khoản lỏng lẻo đến chậm vá lỗ hổng, không chỉ giới hạn ở nguồn điện.",
-        "SAI: Phần cứng vẫn chạy bình thường về mặt vật lý, vấn đề nằm ở sai lệch nghiệp vụ và lỗ hổng quản trị an toàn thông tin."
+        "SAI: Thiết bị kỹ thuật không thể tự xây dựng chuẩn cấu hình, phân quyền hay quy trình ứng phó sự cố nếu thiếu Procedures.",
+        "SAI: Phần cứng và CSDL vẫn hoạt động về mặt kỹ thuật, vấn đề nằm ở lỗ hổng quản trị, cấu hình sai và thiếu phản hồi điều chỉnh.",
+        "ĐÚNG: Thiếu Procedures làm rời rạc 4 thành phần kỹ thuật, còn thiếu Feedback làm đứt gãy cơ chế giám sát – cải tiến (Check–Act) trước bối cảnh mối đe dọa thay đổi.",
+        "SAI: Thiếu quy trình quản trị khóa, chứng chỉ và phân loại dữ liệu sẽ làm suy yếu cả tính bí mật trên WAN chứ không làm suy giảm xung nhịp CPU."
       ]
     },
     {
       id: "c1_q55",
       level: "expert",
       tag: "Kinh tế - Xã hội",
-      question: "Trong bối cảnh Internet of Everything (People – Process – Data – Things) gắn liền với hạ tầng trọng yếu quốc gia (như hàng không, năng lượng dùng DCS/SCADA và tài chính – ngân hàng), tại sao một sự cố nhỏ ở Vùng người dùng hoặc thiết bị IoT đầu cuối lại có thể tạo hiệu ứng domino đe dọa đồng thời cả 3 thuộc tính CIA và ổn định kinh tế - xã hội?",
+      question: "Trong mô hình Internet of Everything (People – Process – Data – Things) tích hợp sâu vào hạ tầng trọng yếu quốc gia (hàng không, năng lượng DCS/SCADA, ngân hàng), vì sao một lỗ hổng nhỏ tại thiết bị IoT đầu cuối hoặc Vùng người dùng có thể kích hoạt hiệu ứng domino đe dọa đồng thời cả tam giác CIA và ổn định kinh tế - xã hội?",
       options: [
-        "Vì tất cả các hệ thống hạ tầng trọng yếu quốc gia đều dùng chung một mật khẩu mặc định duy nhất và không có tường lửa.",
-        "Vì thiết bị IoT luôn có công suất tính toán mạnh hơn siêu máy tính nên chỉ một thiết bị cũng đủ phá hủy mạng lưới điện quốc gia.",
-        "Vì các hệ thống kết nối liên thông cao: kẻ tấn công có thể mượn điểm yếu ở người dùng/thiết bị đầu cuối làm bàn đạp xâm nhập sâu vào mạng lõi, vừa đánh cắp dữ liệu (mất Bí mật), vừa sửa đổi lệnh điều khiển/giao dịch (mất Toàn vẹn), vừa đánh sập dịch vụ thiết yếu (mất Sẵn dùng), gây đình trệ dây chuyền nhiều ngành kinh tế.",
-        "Vì khi một cảm biến IoT hỏng pin, toàn bộ mạng Internet toàn cầu sẽ tự động ngắt kết nối theo giao thức bảo vệ khẩn cấp."
+        "Vì mọi hạ tầng trọng yếu quốc gia đều dùng chung một mật khẩu quản trị mặc định và không triển khai phân vùng mạng DMZ.",
+        "Vì sự liên thông cao cho phép kẻ tấn công leo thang từ điểm yếu đầu cuối vào mạng lõi, phá vỡ cả CIA và gây đình trệ dây chuyền.",
+        "Vì thiết bị IoT đầu cuối có năng lực tính toán vượt trội máy chủ lõi nên có thể trực tiếp phá hủy phần cứng trạm biến áp từ xa.",
+        "Vì theo giao thức chuẩn của IoE, khi một cảm biến đầu cuối ngừng hoạt động thì toàn bộ mạng WAN phải tự động ngắt kết nối khẩn cấp."
       ],
-      correct: 2,
-      explanation: "Tính liên kết chặt chẽ của IoE và chuỗi giá trị số khiến rủi ro không còn bị cô lập ở một thiết bị đơn lẻ mà có thể lan truyền xuyên vùng hạ tầng, tác động đồng thời cả 3 trụ cột CIA và gây hiệu ứng domino kinh tế - xã hội.",
+      correct: 1,
+      explanation: "Tính liên thông dày đặc giữa Con người – Quy trình – Dữ liệu – Vạn vật khiến kẻ tấn công có thể dùng một thiết bị IoT hoặc tài khoản người dùng bị xâm nhập làm bàn đạp thâm nhập lõi nghiệp vụ/DCS-SCADA, gây mất Bí mật, Toàn vẹn, Sẵn dùng và lan tỏa tổn thất ra nền kinh tế.",
       optionExplanations: [
-        "SAI: Hạ tầng trọng yếu quốc gia được bảo vệ nghiêm ngặt bằng nhiều lớp kỹ thuật chứ không dùng chung một mật khẩu mặc định duy nhất.",
-        "SAI: Ngược lại, thiết bị IoT thường có tài nguyên tính toán hạn chế nên hay thiếu cơ chế bảo mật mạnh, từ đó dễ bị chiếm quyền làm bàn đạp tấn công.",
-        "ĐÚNG: Chính sự liên thông giữa Con người – Quy trình – Dữ liệu – Vạn vật tạo điều kiện cho tấn công leo thang từ mắt xích yếu nhất xuyên vào lõi nghiệp vụ/DCS-SCADA, phá vỡ đồng thời CIA và lan tỏa tổn thất ra nền kinh tế.",
-        "SAI: Không tồn tại cơ chế tự động ngắt Internet toàn cầu khi một cảm biến IoT hết pin."
+        "SAI: Hạ tầng trọng yếu quốc gia luôn áp dụng nhiều tầng phòng vệ như Plant Security, DMZ và phân quyền chứ không dùng chung một mật khẩu mặc định.",
+        "ĐÚNG: Sự kết nối liên thông cao tạo đường dẫn leo thang tấn công từ mắt xích yếu nhất vào hệ thống lõi, gây tác động đồng thời lên CIA và hiệu ứng domino kinh tế - xã hội.",
+        "SAI: Thiết bị IoT thường có tài nguyên tính toán hạn chế nên dễ thiếu cơ chế bảo mật mạnh và bị lợi dụng làm bàn đạp, không phải vì tính toán mạnh hơn máy chủ lõi.",
+        "SAI: Không có quy chuẩn IoE nào yêu cầu tự động ngắt toàn bộ mạng diện rộng WAN khi một cảm biến đầu cuối ngừng hoạt động."
       ]
     }
   ]
