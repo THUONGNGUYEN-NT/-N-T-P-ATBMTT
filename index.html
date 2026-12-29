@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ôn Tập Trắc Nghiệm - An Toàn Bảo Mật Thông Tin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-orbs" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+    <span class="orb orb-4"></span>
+  </div>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand" id="brandHome" role="button" tabindex="0">
+        <span class="brand-logo">🛡️</span>
+        <div>
+          <div class="brand-title">Ôn Thi ATTT</div>
+          <div class="brand-sub">An toàn &amp; Bảo mật Thông tin</div>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button class="btn-icon" id="fontDecBtn" title="Giảm cỡ chữ">A-</button>
+        <button class="btn-icon" id="fontIncBtn" title="Tăng cỡ chữ">A+</button>
+        <button class="btn-icon" id="themeToggle" title="Đổi giao diện Sáng / Tối">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- HOME / DASHBOARD VIEW -->
+    <section id="homeView">
+      <div class="hero">
+        <div class="hero-left">
+          <div class="hero-badge">📚 Hệ thống ôn tập trắc nghiệm bậc thang • Kèm giải thích 4 đáp án</div>
+          <h1>Ôn Tập Môn An Toàn Bảo Mật Thông Tin</h1>
+          <p class="hero-desc">
+            Ngân hàng câu hỏi bao quát toàn bộ 7 chương học kết hợp tình huống thực tiễn &amp; kinh tế – xã hội, sắp xếp tăng dần từ <strong>Dễ → Trung bình → Khó → Vận dụng cao</strong>. Chọn đáp án để xem giải thích chi tiết cả phương án đúng và từng phương án sai.
+          </p>
+          <div class="hero-buttons">
+            <button class="btn btn-primary" id="btnMockExamAll">⚡ Thi thử tổng hợp (40 câu • 35 phút)</button>
+            <button class="btn btn-secondary" id="btnReviewWrong">❌ Ôn lại câu làm sai (<span id="globalWrongCount">0</span>)</button>
+            <button class="btn btn-secondary" id="btnReviewBookmarks">🔖 Câu đã đánh dấu (<span id="globalBookmarkCount">0</span>)</button>
+          </div>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-card">
+            <div class="stat-label">Tổng câu hỏi</div>
+            <div class="stat-value" id="statTotalQuestions">0</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Đã hoàn thành</div>
+            <div class="stat-value text-blue" id="statAnswered">0</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Tỷ lệ chính xác</div>
+            <div class="stat-value text-green" id="statAccuracy">0%</div>
+          </div>
+          <div class="stat-card stat-progress-card">
+            <div class="stat-label">Tiến độ toàn môn</div>
+            <div class="progress-bar">
+              <div class="progress-fill" id="globalProgressBar" style="width: 0%"></div>
+            </div>
+            <button class="btn-link-danger" id="btnResetAll">Đặt lại toàn bộ tiến độ</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-header">
+        <h2>Chọn chương để bắt đầu ôn tập</h2>
+        <div class="search-wrap">
+          <input type="text" id="searchInput" class="search-input" placeholder="🔍 Tìm nhanh từ khóa câu hỏi (vd: DES, CIA, Phishing, ISO 27001)..." />
+          <button class="btn btn-outline btn-sm" id="btnSearchQuestions">Tìm</button>
+        </div>
+      </div>
+
+      <div id="chapterGrid" class="chapter-grid"></div>
+    </section>
+
+    <!-- QUIZ VIEW -->
+    <section id="quizView" class="hidden">
+      <div class="quiz-toolbar">
+        <div class="toolbar-left">
+          <button class="btn btn-outline btn-sm" id="btnBackHome">← Trang chủ</button>
+          <div>
+            <div class="quiz-chapter-title" id="quizTitle">Chương 1</div>
+            <div class="quiz-mode-sub" id="quizSubtitle">Chế độ ôn tập bậc thang</div>
+          </div>
+        </div>
+        <div class="toolbar-right">
+          <div id="examTimerBox" class="timer-pill hidden">⏱️ <span id="examTimerText">20:00</span></div>
+          <select id="levelFilter" class="select-control" title="Lọc theo mức độ">
+            <option value="all">Tất cả (Dễ → Khó)</option>
+            <option value="easy">🟢 Mức 1: Dễ (Nhận biết)</option>
+            <option value="medium">🔵 Mức 2: Trung bình (Thông hiểu)</option>
+            <option value="hard">🟠 Mức 3: Khó (Vận dụng)</option>
+            <option value="expert">🟣 Mức 4: Vận dụng cao</option>
+            <option value="realworld">🌍 Kinh tế – Xã hội &amp; Thực tiễn</option>
+            <option value="wrong">❌ Chỉ câu làm sai</option>
+            <option value="bookmarked">🔖 Chỉ câu đã đánh dấu</option>
+          </select>
+          <button class="btn btn-outline btn-sm" id="btnShuffle" title="Trộn thứ tự câu hỏi">🔀 Trộn</button>
+          <button class="btn btn-primary btn-sm hidden" id="btnSubmitExam">📩 Nộp bài thi</button>
+        </div>
+      </div>
+
+      <div class="quiz-layout">
+        <!-- LEFT: QUESTION CARD -->
+        <div class="quiz-main">
+          <div id="emptyState" class="card empty-state hidden">
+            <div class="empty-icon">📭</div>
+            <h3>Không có câu hỏi nào phù hợp bộ lọc</h3>
+            <p>Thử chuyển bộ lọc về "Tất cả (Dễ → Khó)" để tiếp tục ôn tập.</p>
+            <button class="btn btn-primary" id="btnClearFilter">Xem tất cả câu hỏi</button>
+          </div>
+
+          <div id="questionCard" class="card question-card">
+            <div class="q-meta">
+              <div class="q-badges">
+                <span class="badge badge-num" id="qCounter">Câu 1 / 60</span>
+                <span class="badge" id="qLevelBadge">Dễ</span>
+                <span class="badge badge-tag" id="qTagBadge">Lý thuyết</span>
+              </div>
+              <button class="btn-bookmark" id="btnBookmark" title="Đánh dấu câu hỏi (Phím B)">☆ Lưu câu</button>
+            </div>
+
+            <div class="progress-bar thin">
+              <div class="progress-fill" id="quizProgressBar" style="width: 0%"></div>
+            </div>
+
+            <div class="q-text" id="qText">Nội dung câu hỏi...</div>
+
+            <div class="options-list" id="optionsList"></div>
+
+            <!-- EXPLANATION BOX -->
+            <div id="explanationBox" class="explanation-box hidden">
+              <div id="verdictBanner" class="verdict-banner"></div>
+              <div class="exp-summary">
+                <div class="exp-heading">💡 Giải thích trọng tâm</div>
+                <p id="expSummaryText"></p>
+              </div>
+              <div class="exp-breakdown">
+                <div class="exp-heading">📋 Phân tích chi tiết từng phương án (A, B, C, D)</div>
+                <div id="expOptionsList" class="exp-options-list"></div>
+              </div>
+            </div>
+
+            <div class="q-footer">
+              <button class="btn btn-outline" id="btnPrev">← Câu trước</button>
+              <button class="btn btn-outline btn-sm" id="btnRetryCurrent">↺ Làm lại câu này</button>
+              <button class="btn btn-primary" id="btnNext">Câu tiếp theo →</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT: NAVIGATOR SIDEBAR -->
+        <aside class="quiz-sidebar">
+          <div class="card sidebar-card">
+            <div class="sidebar-header">
+              <h3>Bảng câu hỏi</h3>
+              <button class="btn-link-danger small" id="btnResetChapter">Làm lại chương</button>
+            </div>
+            <div class="mini-stats">
+              <div class="mini-stat ok">Đúng: <strong id="sideCorrect">0</strong></div>
+              <div class="mini-stat bad">Sai: <strong id="sideWrong">0</strong></div>
+              <div class="mini-stat todo">Còn: <strong id="sideTodo">0</strong></div>
+            </div>
+            <div id="questionGrid" class="question-grid"></div>
+            <div class="legend">
+              <span><i class="dot dot-ok"></i>Đúng</span>
+              <span><i class="dot dot-bad"></i>Sai</span>
+              <span><i class="dot dot-mark"></i>Đã lưu</span>
+              <span><i class="dot dot-todo"></i>Chưa làm</span>
+            </div>
+            <div class="shortcuts-box">
+              <strong>Phím tắt nhanh:</strong><br />
+              <code>1</code>–<code>4</code> Chọn A/B/C/D &nbsp;•&nbsp; <code>←</code>/<code>→</code> Chuyển câu &nbsp;•&nbsp; <code>B</code> Lưu câu
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- EXAM RESULT MODAL -->
+  <div id="resultModal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2>🎯 Kết Quả Bài Thi Thử</h2>
+        <button class="btn-close" id="btnCloseModal">✕</button>
+      </div>
+      <div class="score-hero">
+        <div class="score-big" id="modalScore10">8.5 / 10</div>
+        <div class="score-sub" id="modalScoreDetail">Đúng 34 / 40 câu (85%)</div>
+      </div>
+      <div id="modalBreakdown" class="modal-breakdown"></div>
+      <div class="modal-actions">
+        <button class="btn btn-primary" id="btnReviewExamDetails">🔍 Xem chi tiết đáp án &amp; giải thích</button>
+        <button class="btn btn-outline" id="btnModalHome">Về trang chủ</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Load modular chapter data (works offline via file:// and online via Vercel!) -->
+  <script src="data/chapter1.js"></script>
+  <script src="data/chapter2.js"></script>
+  <script src="data/chapter3.js"></script>
+  <script src="data/chapter4.js"></script>
+  <script src="data/chapter5.js"></script>
+  <script src="data/chapter6.js"></script>
+  <script src="data/chapter7.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
